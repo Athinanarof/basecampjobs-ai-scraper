@@ -29,6 +29,15 @@ JOB_TYPES = {1: "Full-time (year-round)", 2: "Part-time (year-round)", 3: "Freel
              4: "Seasonal (part-time)", 5: "Internship/fellowship", 7: "Seasonal (full-time)"}
 EXPERIENCE = {1: "Entry-level", 2: "1+ years", 3: "3+ years", 4: "5+ years", 5: "10+ years", 6: "20+ years"}
 PERIODS = {1: "año", 2: "hora", 3: "semana", 4: "mes", 6: "día"}
+# Job platform by the posting URL's host, so scores can be read per platform.
+# rei.jobs is REI's iCIMS-backed site: each job page's data has "ats_code": "icims" and an
+# apply_url on retail-rei.icims.com with the same job ID.
+PLATFORMS = {"myworkdayjobs.com": "workday", "applytojob.com": "jazzhr", "rei.jobs": "icims"}
+
+
+def _platform(url):
+    host = (url or "").split("/")[2] if "://" in (url or "") else ""
+    return next((p for suffix, p in PLATFORMS.items() if host == suffix or host.endswith("." + suffix)), "unknown")
 
 
 def _salary_text(job):
@@ -65,9 +74,13 @@ def main():
         job = {**g["input"], **extract_salary(_salary_text(g["input"]))}
         got = _format(build_payload(job))
         for field in FIELDS:
-            rows.append({"id": g["id"], "company": g["company"], "title": g["title"], "url": g["input"]["url"],
+            rows.append({"id": g["id"], "company": g["company"], "platform": _platform(g["input"]["url"]),
+                         "title": g["title"], "url": g["input"]["url"],
                          "field": field, "expected": g["expected"][field], "got": got[field],
                          "reviewed": g["status"][field] != "proposed",
+                         # "target": a reviewed value a later phase is meant to reach. Reported, but
+                         # doesn't fail CI until that phase changes its status to "ok".
+                         "target": g["status"][field] == "target",
                          "pass": _norm(g["expected"][field]) == _norm(got[field])})
 
     os.makedirs(os.path.join(HERE, "results"), exist_ok=True)
@@ -80,15 +93,19 @@ def main():
     print(f"{passed}/{len(rows)} fields correct ({passed / len(rows):.1%}) · {reviewed}/{len(rows)} expected values reviewed\n")
     by_field = collections.Counter((r["field"], r["pass"]) for r in rows)
     by_company = collections.Counter((r["company"], r["pass"]) for r in rows)
-    for name, counter, keys in (("Field", by_field, FIELDS), ("Company", by_company, sorted({r["company"] for r in rows}))):
+    by_platform = collections.Counter((r["platform"], r["pass"]) for r in rows)
+    for name, counter, keys in (("Field", by_field, FIELDS), ("Company", by_company, sorted({r["company"] for r in rows})),
+                                ("Platform", by_platform, sorted({r["platform"] for r in rows}))):
         for k in keys:
             ok, total = counter[(k, True)], counter[(k, True)] + counter[(k, False)]
             print(f"  {name:8} {k:12} {ok:3}/{total}")
-    failures = [r for r in rows if not r["pass"]]
-    if failures:
-        print(f"\nFailures ({len(failures)}):")
-        for r in failures:
-            print(f"  [{r['field']}] {r['company']} · {r['title'][:45]}\n      expected: {r['expected']}\n      got:      {r['got']}")
+    failures = [r for r in rows if not r["pass"] and not r["target"]]
+    targets = [r for r in rows if not r["pass"] and r["target"]]
+    for label, group in (("Failures", failures), ("Targets not reached yet (don't fail CI)", targets)):
+        if group:
+            print(f"\n{label} ({len(group)}):")
+            for r in group:
+                print(f"  [{r['field']}] {r['company']} · {r['title'][:45]}\n      expected: {r['expected']}\n      got:      {r['got']}")
     print(f"\nResults: {out}")
     return 1 if failures else 0
 
