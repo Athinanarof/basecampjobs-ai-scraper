@@ -1,7 +1,7 @@
 """Run with: python -m unittest discover tests"""
 import unittest
 
-from scraper.location import location_line, parse_locations
+from scraper.location import resolve_locations
 from scraper.payload import build_payload
 
 
@@ -9,66 +9,36 @@ def _summary(locations):
     return [(l["city"], l["state"], l["country"]) for l in locations]
 
 
-class LocationLineTest(unittest.TestCase):
-    def test_patagonia_formats(self):
-        # Real lines from Patagonia postings, 2026-10-28
-        self.assertEqual(location_line("**Team:** Retail\n\n**Location:** Ventura, CA (Hybrid)\n\n"), "Ventura, CA (Hybrid)")
-        self.assertEqual(location_line("**Location**: Ventura, CA (Hybrid)"), "Ventura, CA (Hybrid)")
-        self.assertEqual(location_line("**Location: Kelowna, B.C. Canada Store**"), "Kelowna, B.C. Canada Store")
-        self.assertEqual(location_line("**Location:** **Nashville, TN Store**"), "Nashville, TN Store")
+class JsonLdFallbackTest(unittest.TestCase):
+    """JSON-LD is used only when the AI gives nothing usable (no AI locations here)."""
 
-    def test_no_line(self):
-        self.assertIsNone(location_line("## Store Sales Specialist\n\n- Santa Cruz, California"))
-        self.assertIsNone(location_line(""))
-
-
-class ParseLocationsTest(unittest.TestCase):
-    def assertLocations(self, line, struct, expected):
-        self.assertEqual(_summary(parse_locations(line, struct)), expected, (line, struct))
-
-    def test_text_line(self):
-        self.assertLocations("Ventura, CA (Hybrid)", None, [("Ventura", "CA", "US")])
-        self.assertLocations("Nashville, TN Store", None, [("Nashville", "TN", "US")])
-        self.assertLocations("Fletcher Chouinard Designs, Ventura CA Store", None, [("Ventura", "CA", "US")])
-        self.assertLocations("Chicago Mag Mile, IL Store", None, [("Chicago", "IL", "US")])
-        self.assertLocations("Kelowna, B.C. Canada Store", None, [("Kelowna", "BC", "CA")])
-
-    def test_several_locations(self):
-        self.assertLocations("Reno, NV or Verdi, NV, On-site", None, [("Reno", "NV", "US"), ("Verdi", "NV", "US")])
-
-    def test_text_line_wins_over_jsonld(self):
-        struct = {"city": "Reno Service Center, NV", "region": None, "country": "United States of America"}
-        self.assertLocations("Reno, NV or Verdi, NV, On-site", struct, [("Reno", "NV", "US"), ("Verdi", "NV", "US")])
+    def assertLocations(self, struct, expected):
+        self.assertEqual(_summary(resolve_locations(None, "", struct)), expected, struct)
 
     def test_jsonld(self):
-        self.assertLocations(None, {"city": "Newark", "region": "Delaware", "country": "United States"}, [("Newark", "DE", "US")])  # REI
-        self.assertLocations(None, {"city": "Boulder", "region": "CO", "country": None}, [("Boulder", "CO", "US")])  # Cotopaxi
-        self.assertLocations(None, {"city": "Santa Cruz, CA Store", "region": None, "country": "United States of America"}, [("Santa Cruz", "CA", "US")])
+        self.assertLocations({"city": "Newark", "region": "Delaware", "country": "United States"}, [("Newark", "DE", "US")])  # REI
+        self.assertLocations({"city": "Boulder", "region": "CO", "country": None}, [("Boulder", "CO", "US")])  # Cotopaxi
+        self.assertLocations({"city": "Santa Cruz, CA Store", "region": None, "country": "United States of America"}, [("Santa Cruz", "CA", "US")])
 
     def test_city_spelling_variants(self):
-        self.assertLocations(None, {"city": "St George", "region": "Utah"}, [("St George", "UT", "US")])  # REI
-        self.assertLocations(None, {"city": "St. George", "region": "Utah"}, [("St. George", "UT", "US")])
-        self.assertLocations(None, {"city": "Bailey's Crossroads", "region": "Virginia"}, [("Bailey's Crossroads", "VA", "US")])  # REI
-        self.assertLocations("Mt. Shasta, CA", None, [("Mt. Shasta", "CA", "US")])
+        self.assertLocations({"city": "St George", "region": "Utah"}, [("St George", "UT", "US")])  # REI
+        self.assertLocations({"city": "St. George", "region": "Utah"}, [("St. George", "UT", "US")])
+        self.assertLocations({"city": "Bailey's Crossroads", "region": "Virginia"}, [("Bailey's Crossroads", "VA", "US")])  # REI
 
     def test_unknown_city_keeps_state_only(self):
-        self.assertLocations("Zzyzx Outpost, NV", None, [(None, "NV", "US")])
+        self.assertLocations({"city": "Zzyzx Outpost", "region": "NV"}, [(None, "NV", "US")])
 
     def test_never_city_without_state(self):
-        self.assertLocations(None, {"city": "Ventura Headquarters", "region": None, "country": "United States of America"}, [])
-        self.assertLocations(None, None, [])
-        self.assertLocations("Remote", None, [])
+        self.assertLocations({"city": "Ventura Headquarters", "region": None, "country": "United States of America"}, [])
+        self.assertLocations(None, [])
 
     def test_full_fields(self):
-        [l] = parse_locations("Kelowna, B.C. Canada Store", None)
-        self.assertEqual((l["state_name"], l["country_name"]), ("British Columbia", "Canada"))
-        self.assertAlmostEqual(l["lat"], 49.88, places=1)
-        self.assertAlmostEqual(l["lng"], -119.49, places=1)
-        [l] = parse_locations(None, {"city": "Santa Cruz", "region": "California", "country": "United States"})
+        [l] = resolve_locations(None, "", {"city": "Santa Cruz", "region": "California", "country": "United States"})
         self.assertEqual((l["state"], l["state_name"], l["country_name"]), ("CA", "California", "United States"))
+        self.assertNotEqual((l["lat"], l["lng"]), (0, 0))
 
     def test_unknown_city_has_no_coordinates(self):
-        [l] = parse_locations("Zzyzx Outpost, NV", None)
+        [l] = resolve_locations(None, "", {"city": "Zzyzx Outpost", "region": "NV"})
         self.assertEqual((l["lat"], l["lng"]), (0, 0))
 
 
@@ -82,13 +52,68 @@ class PayloadLocationTest(unittest.TestCase):
         self.assertEqual((l["city"], l["stateOrProvince"], l["longStateOrProvince"], l["country"]), ("Santa Cruz", "CA", "California", "US"))
         self.assertNotEqual((l["lat"], l["lng"]), (0, 0))
 
-    def test_location_line_from_description(self):
+    def test_ai_locations_from_description(self):
         payload = build_payload({
             "url": "https://example.com/job",
             "raw_description": "**Location:** Reno, NV or Verdi, NV, On-site",
+            "locations": [
+                {"city": "Reno", "state_code": "NV", "country_code": "US", "quote": "Reno, NV or Verdi, NV"},
+                {"city": "Verdi", "state_code": "NV", "country_code": "US", "quote": "Reno, NV or Verdi, NV"},
+            ],
             "location_struct": {"city": "Reno Service Center, NV", "region": None, "country": "United States of America"},
         })
         self.assertEqual([l["city"] for l in payload["locations"]], ["Reno", "Verdi"])
+
+
+# Real Eastpak (VF Workday) text and JSON-LD, scraped 2026-12-01.
+EASTPAK_TEXT = "**Eastpak Global** is looking for an exceptional **Product Manager** to join our **Product** team based in **Antwerp, Belgium**."
+EASTPAK_JSONLD = {"city": "EMEA &gt; BEL &gt; Antwerp &gt; Antwerp - VF Europe Link 1", "region": None, "country": "Belgium"}
+EASTPAK_AI = {"city": "Antwerp", "state_code": "VAN", "state_name": "Antwerpen", "country_code": "BE",
+              "country_name": "Belgium", "lat": 51.22, "lng": 4.40, "quote": "based in Antwerp, Belgium"}
+
+
+class ResolveLocationsTest(unittest.TestCase):
+    def test_eastpak_ai_location(self):
+        [l] = resolve_locations([EASTPAK_AI], EASTPAK_TEXT, EASTPAK_JSONLD)
+        self.assertEqual((l["city"], l["state"], l["state_name"], l["country"], l["country_name"], l["lat"], l["lng"]),
+                         ("Antwerp", "VAN", "Antwerpen", "BE", "Belgium", 51.22, 4.40))
+
+    def test_missing_or_out_of_range_coordinates_become_zero(self):
+        for lat, lng in ((None, None), ("x", 4.4), (95, 4.4), (51.2, 200)):
+            [l] = resolve_locations([{**EASTPAK_AI, "lat": lat, "lng": lng}], EASTPAK_TEXT, None)
+            self.assertEqual((l["lat"], l["lng"]), (0, 0), (lat, lng))
+
+    def test_eastpak_jsonld_does_not_fit(self):
+        # The Workday path isn't a city and has no region, so nothing is sent.
+        self.assertEqual(resolve_locations([], EASTPAK_TEXT, EASTPAK_JSONLD), [])
+
+    def test_quote_not_in_posting_is_dropped(self):
+        made_up = {**EASTPAK_AI, "quote": "based in Antwerp, Belgium, near the harbour"}
+        self.assertEqual(resolve_locations([made_up], EASTPAK_TEXT, None), [])
+
+    def test_city_not_in_quote_is_dropped(self):
+        self.assertEqual(resolve_locations([{**EASTPAK_AI, "city": "Brussels"}], EASTPAK_TEXT, None), [])
+
+    def test_invalid_codes_are_dropped(self):
+        self.assertEqual(resolve_locations([{**EASTPAK_AI, "state_code": "ZZZ"}], EASTPAK_TEXT, None), [])
+        self.assertEqual(resolve_locations([{**EASTPAK_AI, "country_code": "ZZ"}], EASTPAK_TEXT, None), [])
+        self.assertEqual(resolve_locations([{**EASTPAK_AI, "state_code": ""}], EASTPAK_TEXT, None), [])
+
+    def test_failed_ai_value_falls_back_to_jsonld(self):
+        jsonld = {"city": "Santa Cruz", "region": "California", "country": "United States"}
+        [l] = resolve_locations([{**EASTPAK_AI, "quote": "not in the text"}], EASTPAK_TEXT, jsonld)
+        self.assertEqual((l["city"], l["state"]), ("Santa Cruz", "CA"))
+
+    def test_us_ai_location_keeps_ai_city_and_coordinates(self):
+        # The city table isn't used for AI values: its city and lat/lng are the AI's.
+        [l] = resolve_locations([{"city": "St. George", "state_code": "UT", "country_code": "US",
+                                  "lat": 37.1, "lng": -113.58, "quote": "St George, Utah"}],
+                                "- St George, Utah", None)
+        self.assertEqual((l["city"], l["state"], l["state_name"], l["lat"], l["lng"]), ("St. George", "UT", "Utah", 37.1, -113.58))
+
+    def test_jsonld_outside_us_fits_with_real_region(self):
+        [l] = resolve_locations([], "", {"city": "Antwerp", "region": "Antwerpen", "country": "Belgium"})
+        self.assertEqual((l["city"], l["state"], l["country"]), ("Antwerp", "VAN", "BE"))
 
 
 if __name__ == "__main__":

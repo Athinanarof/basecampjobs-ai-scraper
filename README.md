@@ -31,7 +31,7 @@ Daily timer (6am UTC)
 
 ## How Fields Are Resolved
 
-Job type, location, experience and salary are decided in code from three sources, so the same posting always gives the same result:
+Job type, experience and salary are decided in code from three sources, so the same posting always gives the same result. Location is read by the AI and checked in code (see the table).
 
 - **Posting text**: the description itself.
 - **JSON-LD**: structured data career sites embed for search engines, following the [schema.org JobPosting](https://schema.org/JobPosting) format ([Google's guide](https://developers.google.com/search/docs/appearance/structured-data/job-posting)). It's invisible to visitors and usually carries the job type (`employmentType`), location (`jobLocation`) and sometimes the experience level.
@@ -40,7 +40,7 @@ Job type, location, experience and salary are decided in code from three sources
 | Field | Rule | Code |
 |---|---|---|
 | Job type | `Job Type:` label → title or `Role:` line → AI reading of the text → JSON-LD → Part-time. Only the 6 types the web app shows are sent, never "Other". `TEMPORARY`, fixed-term and seasonal map to Seasonal | `scraper/job_type.py` |
-| Location | The text's `Location:` line, else JSON-LD. Store/facility names are reduced to a real city (`Chicago Mag Mile, IL Store` → Chicago, IL), the state is sent as a code (`CA`), every location is sent when there are several, and lat/lng come from a local [GeoNames](https://www.geonames.org/) table for candidate matching | `scraper/location.py`, `scraper/data/cities_us_ca.tsv` |
+| Location | The AI reads each location from the posting with the sentence it came from, plus lat/lng. Code keeps it only if that sentence is in the posting, the city is in it, and the country and state are real ISO codes; the state is sent without the country prefix (`CA`, Antwerp's `VAN`). Every location is sent when there are several. If the AI gives nothing usable, JSON-LD is used when it resolves to a real city and state: US/Canada through a local [GeoNames](https://www.geonames.org/) table (store names reduced to a real city, `Chicago Mag Mile, IL Store` → Chicago, IL, with lat/lng), elsewhere a real ISO region. Otherwise empty | `scraper/location.py`, `scraper/data/cities_us_ca.tsv` |
 | Experience | Years in the requirements; when several are listed, the lowest wins (`3-5 years` → 3+). Without years, the level (`Entry Level`). Left empty when the posting says nothing | `scraper/experience.py` |
 | Salary | Regex over the full text, preferring labeled pay (`Pay Range`, `Compensation`). Alternative rates (`$22.05 (day) or $24.05 (swing)`) become one range | `scraper/salary.py` |
 
@@ -176,7 +176,7 @@ python run_local.py --step enrich
 ```
 Runs Azure OpenAI enrichment on sample job data. Confirms AI keys are working and the output format is correct. Uses a small number of tokens.
 
-> Only the first 800 characters of each job's raw description are sent to the AI (`scraper/enrichment.py`), to keep token usage down. If a posting's relevant details sit further down the page than that, they won't reach the model.
+> The whole cleaned description is sent to the AI (`scraper/enrichment.py`). Each batch's token usage is saved on the jobs as `enrichment_usage`.
 
 ---
 

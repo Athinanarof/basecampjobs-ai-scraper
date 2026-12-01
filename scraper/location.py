@@ -1,11 +1,15 @@
 """
 Structured job locations (city, state code, country, lat/lng) for payload.py.
 
-Cities are looked up in scraper/data/cities_us_ca.tsv, which turns store names
-("Chicago Mag Mile, IL Store") into real cities and gives lat/lng for core's
-40 km candidate matching. States are codes ("CA") because web's job board and
-candidate matching compare codes. A city is never returned without a state,
-since web would render "City, null".
+The AI reads each location from the posting, with lat/lng for core's 40 km candidate
+matching. Code keeps it only when its quote is in the posting and its country and state
+are real ISO codes. States are codes without the country prefix ("CA", "VAN") because
+web's job board and candidate matching compare codes. A city is never returned without
+a state, since web would render "City, null".
+
+When the AI gives nothing usable, JSON-LD is the fallback. For US/Canada it's looked up
+in scraper/data/cities_us_ca.tsv, which turns store names ("Chicago Mag Mile, IL Store")
+into real cities with lat/lng.
 """
 import csv
 import logging
@@ -19,7 +23,6 @@ import pycountry
 _CITIES_FILE = os.path.join(os.path.dirname(__file__), "data", "cities_us_ca.tsv")
 _COUNTRIES = ("US", "CA")
 
-_LOCATION_LINE_RE = re.compile(r"^\s*Location\s*:\s*(.+?)\s*$", re.IGNORECASE)
 _ALTERNATIVES_RE = re.compile(r"\s+(?:and/or|or|and)\s+|\s*;\s*|\s+/\s+")
 _TOKEN_RE = re.compile(r"[A-Za-z][A-Za-z.'\-]*|,")
 
@@ -51,15 +54,6 @@ def _cities() -> Dict[Tuple[str, str], Tuple[float, float]]:
     with open(_CITIES_FILE, encoding="utf-8") as f:
         rows = csv.DictReader((line for line in f if not line.startswith("#")), delimiter="\t")
         return {(_city_key(r["city"]), r["state"]): (float(r["lat"]), float(r["lng"])) for r in rows}
-
-
-def location_line(description: Optional[str]) -> Optional[str]:
-    """Value of a "**Location:** ..." line in the posting text, if any."""
-    for line in (description or "").splitlines():
-        match = _LOCATION_LINE_RE.match(line.replace("*", ""))
-        if match:
-            return match.group(1)
-    return None
 
 
 def _find_state(tokens: List[str]) -> Optional[Tuple[int, Tuple[str, str, str]]]:
@@ -130,11 +124,81 @@ def _parse_text(text: str) -> List[Dict]:
     return locations
 
 
-def parse_locations(line: Optional[str], jsonld_struct: Optional[Dict]) -> List[Dict]:
-    """The "Location:" line wins when it names a state (it has real cities and every
-    location when there are several); JSON-LD is the fallback."""
-    locations = _parse_text(line) if line else []
-    if locations or not jsonld_struct:
-        return locations
+def _plain(text: str) -> str:
+    """Comparable text: no markdown emphasis, straight quotes, single spaces, lowercase."""
+    text = re.sub(r"[*_`]", "", text or "").replace("’", "'").replace("\xa0", " ")
+    return re.sub(r"\s+", " ", text).strip().lower()
+
+
+def _coordinate(value, limit: float) -> Optional[float]:
+    """A latitude (limit 90) or longitude (limit 180) as a float, None if missing or out of range."""
+    try:
+        number = float(value)
+    except (TypeError, ValueError):
+        return None
+    return number if -limit <= number <= limit else None
+
+
+def _ai_location(location: Dict, description: str) -> Optional[Dict]:
+    """One location the AI read, in Basecamp's format, or None when it fails a check:
+    its quote must be in the posting, the city must be in the quote, and the country and
+    state must be real ISO codes (state = ISO 3166-2 without the country prefix).
+    lat/lng are the AI's; 0/0 when missing or out of range."""
+    if not isinstance(location, dict):
+        return None
+    city = (location.get("city") or "").strip()
+    quote = location.get("quote") or ""
+    country = (location.get("country_code") or "").strip().upper()
+    state = (location.get("state_code") or "").strip().upper()
+    if not (city and quote and _plain(quote) in _plain(description) and _city_key(city) in _city_key(quote)):
+        return None
+    country_info = pycountry.countries.get(alpha_2=country) if country else None
+    subdivision = pycountry.subdivisions.get(code=f"{country}-{state}") if country and state else None
+    if not (country_info and subdivision):
+        return None
+    lat, lng = _coordinate(location.get("lat"), 90), _coordinate(location.get("lng"), 180)
+    if lat is None or lng is None:
+        lat = lng = 0
+    return {
+        "city": city,
+        "state": state,
+        "state_name": subdivision.name,
+        "country": country,
+        "country_name": country_info.name,
+        "lat": lat,
+        "lng": lng,
+    }
+
+
+def _jsonld_location(jsonld_struct: Optional[Dict]) -> List[Dict]:
+    """JSON-LD jobLocation, only when it fits Basecamp's values: a US/Canada city and state,
+    or elsewhere a country plus a region that is a real ISO subdivision of it."""
+    if not jsonld_struct:
+        return []
     city, region = jsonld_struct.get("city") or "", jsonld_struct.get("region") or ""
-    return _parse_text(f"{city}, {region}" if region else city)
+    found = _parse_text(f"{city}, {region}" if region else city)
+    if found or not region:
+        return found
+    try:
+        country = pycountry.countries.lookup(jsonld_struct.get("country") or "")
+    except LookupError:
+        return []
+    subdivision = next((s for s in pycountry.subdivisions.get(country_code=country.alpha_2) or []
+                        if region.lower() in (s.name.lower(), s.code.split("-")[1].lower())), None)
+    if not subdivision or not city:
+        return []
+    return [{"city": city, "state": subdivision.code.split("-")[1], "state_name": subdivision.name,
+             "country": country.alpha_2, "country_name": country.name, "lat": 0, "lng": 0}]
+
+
+def resolve_locations(ai_locations: Optional[List[Dict]], description: str,
+                      jsonld_struct: Optional[Dict]) -> List[Dict]:
+    """The AI's locations that pass the checks; if none do, JSON-LD when it fits; else []."""
+    locations = []
+    for raw in ai_locations or []:
+        location = _ai_location(raw, description)
+        if location and location not in locations:
+            locations.append(location)
+        elif raw and not location:
+            logging.info(f"Location: dropped AI value that failed the checks: {raw!r}")
+    return locations or _jsonld_location(jsonld_struct)

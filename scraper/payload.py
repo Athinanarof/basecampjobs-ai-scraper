@@ -19,7 +19,7 @@ from typing import Dict, List
 import markdown as _markdown
 from scraper.experience import resolve_experience
 from scraper.job_type import resolve_job_type, role_line, text_job_type
-from scraper.location import location_line, parse_locations
+from scraper.location import resolve_locations
 from scraper.urls import normalize_job_url
 
 # Basecamp's public enum JobType, minus Other (6): web has no entry for it and
@@ -75,8 +75,8 @@ def _salary_compensation(job: Dict) -> Dict:
 
 
 def _locations(job: Dict) -> List[Dict]:
-    # ATS sources (Greenhouse/Lever/SmartRecruiters) have no location_struct or
-    # "Location:" line, so they get [] here for now.
+    # The AI's locations (checked against the posting and ISO codes), else JSON-LD when
+    # it fits Basecamp's values, else [] (scraper/location.py: resolve_locations).
     description = job.get("description") or job.get("raw_description") or ""
     return [{
         "city": l["city"],
@@ -87,7 +87,7 @@ def _locations(job: Dict) -> List[Dict]:
         # 0/0 when the city isn't in the table; the job still matches by state/country.
         "lat": l["lat"],
         "lng": l["lng"],
-    } for l in parse_locations(location_line(description), job.get("location_struct"))]
+    } for l in resolve_locations(job.get("locations"), description, job.get("location_struct"))]
 
 
 def _description_html(text: str) -> str:

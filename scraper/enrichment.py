@@ -29,6 +29,10 @@ Each entry must have:
   title        (string)
   company       (string)
   location      (string or null)
+  locations     (array, one entry per place the posting says this job is based; [] if it names none. Never the company's headquarters or other offices unless the job is based there. Each entry:
+                 city (string), state_code (ISO 3166-2 subdivision code without the country prefix: California "CA", British Columbia "BC", Antwerp province in Belgium "VAN"), state_name (string), country_code (ISO 3166-1 alpha-2, e.g. "US", "BE"), country_name (string),
+                 lat, lng (the city's latitude and longitude in decimal degrees, e.g. Antwerp 51.22, 4.40),
+                 quote (the exact words from the posting that name this location, copied character for character))
   introduction  (string or null — a fresh 1-2 sentence plain-text summary of the role, written by you, not copied verbatim from the posting)
   employment_type ("full-time" | "part-time" | "freelance" | "seasonal-full-time" | "seasonal-part-time" | "internship" | "seasonal" | null — only what the posting text explicitly says, never guess; "freelance" only for 1099 / independent contractor / freelance work; a fixed-term or temporary contract with an end date is "seasonal", not "freelance"; "seasonal" covers seasonal/temporary work when hours aren't stated; null if the text doesn't say)
   remote_status ("onsite" | "hybrid" | "remote-in-region" | "remote-anywhere" | "on-the-road" | null — default to "onsite" if a physical work location is given and nothing suggests otherwise; "on-the-road" means travel is a core part of the job, e.g. field reps, regional roles requiring regular travel)
@@ -79,9 +83,8 @@ def _enrich_batch(batch: List[Dict]) -> Tuple[List[Dict], Optional[Dict]]:
     payload = "\n\n---\n\n".join(
         f"JOB {idx + 1}\nURL: {j['url']}\n"
         f"Title: {j.get('raw_title', '')}\n"
-        f"Company: {j.get('raw_company', '')}\n"
-        f"Location: {j.get('raw_location', '')}\n\n"
-        f"{j.get('raw_description', '')[:800]}"
+        f"Company: {j.get('raw_company', '')}\n\n"
+        f"{j.get('raw_description', '')}"
         for idx, j in enumerate(batch)
     )
 
