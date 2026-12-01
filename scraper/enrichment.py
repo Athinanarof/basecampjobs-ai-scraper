@@ -1,7 +1,7 @@
 import json
 import os
 import logging
-from typing import List, Dict
+from typing import Dict, List, Optional, Tuple
 from openai import OpenAI
 
 from scraper.salary import extract_salary
@@ -50,18 +50,32 @@ async def batch_enrich(jobs: List[Dict], batch_size: int = 20) -> List[Dict]:
 
     for i in range(0, len(jobs), batch_size):
         batch = jobs[i : i + batch_size]
-        results = _enrich_batch(batch)
+        results, usage = _enrich_batch(batch)
         for job, result in zip(batch, results):
             # Firecrawl jobs already carry salary (see scrape_job_url).
             salary = {} if "salary_period" in job else extract_salary(job.get("raw_description", ""))
             # Callers must not publish or mark-seen a failed job: its AI fields are
             # missing, and marking it seen would mean it's never retried.
-            enriched.append({**job, **result, **salary, "enrichment_failed": not result})
+            # enrichment_usage: the whole batch's token counts, to measure AI cost per job.
+            enriched.append({**job, **result, **salary, "enrichment_failed": not result, "enrichment_usage": usage})
 
     return enriched
 
 
-def _enrich_batch(batch: List[Dict]) -> List[Dict]:
+def _usage(response, batch_size: int) -> Dict:
+    """Token counts the API reports for one batch call. Reasoning tokens are part of
+    completion_tokens and billed as output."""
+    usage = getattr(response, "usage", None)
+    details = getattr(usage, "completion_tokens_details", None)
+    return {
+        "batch_size": batch_size,
+        "prompt_tokens": getattr(usage, "prompt_tokens", None),
+        "completion_tokens": getattr(usage, "completion_tokens", None),
+        "reasoning_tokens": getattr(details, "reasoning_tokens", None),
+    }
+
+
+def _enrich_batch(batch: List[Dict]) -> Tuple[List[Dict], Optional[Dict]]:
     payload = "\n\n---\n\n".join(
         f"JOB {idx + 1}\nURL: {j['url']}\n"
         f"Title: {j.get('raw_title', '')}\n"
@@ -88,12 +102,14 @@ def _enrich_batch(batch: List[Dict]) -> List[Dict]:
             # (finish_reason="length", empty content). Headroom needed for both.
             max_completion_tokens=8192,
         )
+        usage = _usage(response, len(batch))
+        logging.info(f"Enrichment batch usage: {usage}")
         data = json.loads(response.choices[0].message.content)
-        return _align_results(batch, data.get("jobs", []))
+        return _align_results(batch, data.get("jobs", [])), usage
 
     except Exception as e:
         logging.error(f"Enrichment batch failed: {e}")
-        return [{} for _ in batch]
+        return [{} for _ in batch], None
 
 
 def _align_results(batch: List[Dict], results: List[Dict]) -> List[Dict]:
