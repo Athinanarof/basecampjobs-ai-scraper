@@ -37,6 +37,7 @@ _JUNK_LINES = {
     "apply",  # Workday's standalone "[Apply](url)" link
     "share",  # JazzHR's standalone "[Share](url)" link
     "skip to job description",  # JazzHR's version of "skip to main content"
+    "read more",  # Workday's trailing "Read More" link
 }
 
 # Workday's metadata block right after the title: "{label}{value}" with no space,
@@ -76,6 +77,7 @@ _INVALID_POSTING_PATTERNS = [
     r"position has been filled",  # Vail Resorts
     r"doesn.t exist",          # Workday 404
     r"does not exist",
+    r"There are \d+ error\(s\)",  # Workday error page, titled "Sign In" (e.g. a Similar Jobs link with a doubled path)
 ]
 
 
@@ -110,6 +112,34 @@ def _clean_markdown(text: str) -> str:
         if _JAZZHR_METADATA_LINE.match(stripped):
             continue
         lines.append(line)
+    return re.sub(r"\n{3,}", "\n\n", "\n".join(lines)).strip()
+
+
+# Sections that aren't about the job: links to other jobs, the company profile, and
+# equal-opportunity / diversity statements. Headings seen in real postings (golden set):
+# Workday "Similar Jobs (2)" and "About Us" (VF, Patagonia), Patagonia "Equal Employment
+# Opportunity", VF "Free to Be, Inclusion & Diversity" / "VF Diversity Vision Statement".
+_BOILERPLATE_HEADING = re.compile(
+    r"^(?:similar jobs\b|about us$|equal (?:employment )?opportunity\b"
+    r"|.*inclusion\s*&\s*diversity|.*diversity vision statement|.*vision de .*diversit)",
+    re.IGNORECASE,
+)
+# A heading line: "### About Us", or a line that is only bold text, "**Hiring Range:**".
+_HEADING_LINE = re.compile(r"^\s*(?:#{1,6}\s+(.+?)|\*\*([^*]+?)\*\*:?)\s*$")
+
+
+def _strip_boilerplate_sections(markdown: str) -> str:
+    """Drop each boilerplate section, from its heading to the next heading that isn't
+    boilerplate. The first heading is never dropped: it's usually the job title."""
+    lines, skipping, first = [], False, True
+    for line in markdown.splitlines():
+        match = _HEADING_LINE.match(line)
+        if match:
+            heading = (match.group(1) or match.group(2)).strip(" *:")
+            skipping = not first and bool(_BOILERPLATE_HEADING.match(heading))
+            first = False
+        if not skipping:
+            lines.append(line)
     return re.sub(r"\n{3,}", "\n\n", "\n".join(lines)).strip()
 
 
@@ -330,7 +360,7 @@ def scrape_job_url(client: FirecrawlApp, url: str, company_name: str, company_id
         page_fields = _labeled_fields(raw_md)
         # before cleaning too: it strips JazzHR's "Job Compensation:" line
         salary = extract_salary(_strip_application_form(raw_md))
-        markdown = _strip_application_form(_clean_markdown(raw_md))
+        markdown = _strip_boilerplate_sections(_strip_application_form(_clean_markdown(raw_md)))
         metadata = result.metadata if hasattr(result, "metadata") else result.get("metadata", {})
         # "html" format strips <script> tags (drops the JSON-LD we need), so rawHtml
         html = getattr(result, "raw_html", None) or (result.get("rawHtml", "") if isinstance(result, dict) else "")
