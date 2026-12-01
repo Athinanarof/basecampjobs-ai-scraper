@@ -21,7 +21,19 @@
    "employment_type": null,
    "remote_status": "onsite",
    "is_outdoor_industry": true,
-   "is_remote_considered": false
+   "is_remote_considered": false,
+   "locations": [
+    {
+     "city": "Newark",
+     "state_code": "DE",
+     "state_name": "Delaware",
+     "country_code": "US",
+     "country_name": "United States",
+     "lat": 39.6837,
+     "lng": -75.7497,
+     "quote": "Newark, Delaware"
+    }
+   ]
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -58,7 +70,19 @@
    "employment_type": null,
    "remote_status": "onsite",
    "is_outdoor_industry": true,
-   "is_remote_considered": false
+   "is_remote_considered": false,
+   "locations": [
+    {
+     "city": "Santa Cruz",
+     "state_code": "CA",
+     "state_name": "California",
+     "country_code": "US",
+     "country_name": "United States",
+     "lat": 36.9741,
+     "lng": -122.0308,
+     "quote": "Santa Cruz, California"
+    }
+   ]
   },
   "expected": {
    "job_type": "Seasonal (part-time)",
@@ -95,7 +119,19 @@
    "employment_type": "full-time",
    "remote_status": "onsite",
    "is_outdoor_industry": true,
-   "is_remote_considered": false
+   "is_remote_considered": false,
+   "locations": [
+    {
+     "city": "Carle Place",
+     "state_code": "NY",
+     "state_name": "New York",
+     "country_code": "US",
+     "country_name": "United States",
+     "lat": 40.7376,
+     "lng": -73.6285,
+     "quote": "Carle Place, New York"
+    }
+   ]
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -132,7 +168,19 @@
    "employment_type": null,
    "remote_status": "onsite",
    "is_outdoor_industry": true,
-   "is_remote_considered": false
+   "is_remote_considered": false,
+   "locations": [
+    {
+     "city": "Denver",
+     "state_code": "CO",
+     "state_name": "Colorado",
+     "country_code": "US",
+     "country_name": "United States",
+     "lat": 39.7392,
+     "lng": -104.9903,
+     "quote": "Denver, Colorado"
+    }
+   ]
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -169,7 +217,19 @@
    "employment_type": null,
    "remote_status": "onsite",
    "is_outdoor_industry": true,
-   "is_remote_considered": false
+   "is_remote_considered": false,
+   "locations": [
+    {
+     "city": "Westbrook",
+     "state_code": "ME",
+     "state_name": "Maine",
+     "country_code": "US",
+     "country_name": "United States",
+     "lat": 43.6846,
+     "lng": -70.3496,
+     "quote": "Westbrook, Maine"
+    }
+   ]
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -206,7 +266,19 @@
    "employment_type": null,
    "remote_status": "onsite",
    "is_outdoor_industry": true,
-   "is_remote_considered": false
+   "is_remote_considered": false,
+   "locations": [
+    {
+     "city": "Colorado Springs",
+     "state_code": "CO",
+     "state_name": "Colorado",
+     "country_code": "US",
+     "country_name": "United States",
+     "lat": 38.8339,
+     "lng": -104.8214,
+     "quote": "- Colorado Springs, Colorado"
+    }
+   ]
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -243,7 +315,19 @@
    "employment_type": null,
    "remote_status": "onsite",
    "is_outdoor_industry": true,
-   "is_remote_considered": false
+   "is_remote_considered": false,
+   "locations": [
+    {
+     "city": "Kentwood",
+     "state_code": "MI",
+     "state_name": "Michigan",
+     "country_code": "US",
+     "country_name": "United States",
+     "lat": 42.8697,
+     "lng": -85.6441,
+     "quote": "- Kentwood, Michigan"
+    }
+   ]
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -280,7 +364,19 @@
    "employment_type": null,
    "remote_status": "onsite",
    "is_outdoor_industry": true,
-   "is_remote_considered": false
+   "is_remote_considered": false,
+   "locations": [
+    {
+     "city": "Albuquerque",
+     "state_code": "NM",
+     "state_name": "New Mexico",
+     "country_code": "US",
+     "country_name": "United States",
+     "lat": 35.0844,
+     "lng": -106.6504,
+     "quote": "- Albuquerque, New Mexico"
+    }
+   ]
   },
   "expected": {
    "job_type": "Seasonal (part-time)",
@@ -317,7 +413,19 @@
    "employment_type": "full-time",
    "remote_status": "onsite",
    "is_outdoor_industry": true,
-   "is_remote_considered": false
+   "is_remote_considered": false,
+   "locations": [
+    {
+     "city": "Goodyear",
+     "state_code": "AZ",
+     "state_name": "Arizona",
+     "country_code": "US",
+     "country_name": "United States",
+     "lat": 33.4353,
+     "lng": -112.3576,
+     "quote": "- Goodyear, Arizona"
+    }
+   ]
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -354,7 +462,19 @@
    "employment_type": null,
    "remote_status": "onsite",
    "is_outdoor_industry": true,
-   "is_remote_considered": false
+   "is_remote_considered": false,
+   "locations": [
+    {
+     "city": "Seattle",
+     "state_code": "WA",
+     "state_name": "Washington",
+     "country_code": "US",
+     "country_name": "United States",
+     "lat": 47.6062,
+     "lng": -122.3321,
+     "quote": "- Seattle, Washington"
+    }
+   ]
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -391,7 +511,19 @@
    "employment_type": null,
    "remote_status": "onsite",
    "is_outdoor_industry": true,
-   "is_remote_considered": false
+   "is_remote_considered": false,
+   "locations": [
+    {
+     "city": "Seattle",
+     "state_code": "WA",
+     "state_name": "Washington",
+     "country_code": "US",
+     "country_name": "United States",
+     "lat": 47.6062,
+     "lng": -122.3321,
+     "quote": "- Seattle, Washington"
+    }
+   ]
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -428,7 +560,19 @@
    "employment_type": null,
    "remote_status": "onsite",
    "is_outdoor_industry": true,
-   "is_remote_considered": false
+   "is_remote_considered": false,
+   "locations": [
+    {
+     "city": "Seattle",
+     "state_code": "WA",
+     "state_name": "Washington",
+     "country_code": "US",
+     "country_name": "United States",
+     "lat": 47.6062,
+     "lng": -122.3321,
+     "quote": "- Seattle, Washington"
+    }
+   ]
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -465,7 +609,19 @@
    "employment_type": "full-time",
    "remote_status": "onsite",
    "is_outdoor_industry": true,
-   "is_remote_considered": false
+   "is_remote_considered": false,
+   "locations": [
+    {
+     "city": "Goodyear",
+     "state_code": "AZ",
+     "state_name": "Arizona",
+     "country_code": "US",
+     "country_name": "United States",
+     "lat": 33.4357,
+     "lng": -112.3576,
+     "quote": "- Goodyear, Arizona"
+    }
+   ]
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -502,7 +658,19 @@
    "employment_type": "part-time",
    "remote_status": "onsite",
    "is_outdoor_industry": true,
-   "is_remote_considered": false
+   "is_remote_considered": false,
+   "locations": [
+    {
+     "city": "Marina Del Rey",
+     "state_code": "CA",
+     "state_name": "California",
+     "country_code": "US",
+     "country_name": "United States",
+     "lat": 33.9803,
+     "lng": -118.4517,
+     "quote": "- Marina Del Rey, California"
+    }
+   ]
   },
   "expected": {
    "job_type": "Part-time (year-round)",
@@ -539,7 +707,19 @@
    "employment_type": null,
    "remote_status": "onsite",
    "is_outdoor_industry": true,
-   "is_remote_considered": false
+   "is_remote_considered": false,
+   "locations": [
+    {
+     "city": "Spokane",
+     "state_code": "WA",
+     "state_name": "Washington",
+     "country_code": "US",
+     "country_name": "United States",
+     "lat": 47.6588,
+     "lng": -117.426,
+     "quote": "- Spokane, Washington"
+    }
+   ]
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -576,7 +756,19 @@
    "employment_type": null,
    "remote_status": "onsite",
    "is_outdoor_industry": true,
-   "is_remote_considered": false
+   "is_remote_considered": false,
+   "locations": [
+    {
+     "city": "Corte Madera",
+     "state_code": "CA",
+     "state_name": "California",
+     "country_code": "US",
+     "country_name": "United States",
+     "lat": 37.9158,
+     "lng": -122.5245,
+     "quote": "- Corte Madera, California"
+    }
+   ]
   },
   "expected": {
    "job_type": "Seasonal (part-time)",
@@ -613,7 +805,19 @@
    "employment_type": null,
    "remote_status": "onsite",
    "is_outdoor_industry": true,
-   "is_remote_considered": false
+   "is_remote_considered": false,
+   "locations": [
+    {
+     "city": "Brentwood",
+     "state_code": "TN",
+     "state_name": "Tennessee",
+     "country_code": "US",
+     "country_name": "United States",
+     "lat": 36.0331,
+     "lng": -86.7828,
+     "quote": "- Brentwood, Tennessee"
+    }
+   ]
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -650,7 +854,19 @@
    "employment_type": null,
    "remote_status": "onsite",
    "is_outdoor_industry": true,
-   "is_remote_considered": false
+   "is_remote_considered": false,
+   "locations": [
+    {
+     "city": "St George",
+     "state_code": "UT",
+     "state_name": "Utah",
+     "country_code": "US",
+     "country_name": "United States",
+     "lat": 37.0965,
+     "lng": -113.5684,
+     "quote": "- St George, Utah"
+    }
+   ]
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -687,7 +903,19 @@
    "employment_type": null,
    "remote_status": "onsite",
    "is_outdoor_industry": true,
-   "is_remote_considered": false
+   "is_remote_considered": false,
+   "locations": [
+    {
+     "city": "Tigard",
+     "state_code": "OR",
+     "state_name": "Oregon",
+     "country_code": "US",
+     "country_name": "United States",
+     "lat": 45.4317,
+     "lng": -122.7717,
+     "quote": "- Tigard, Oregon"
+    }
+   ]
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -724,7 +952,19 @@
    "employment_type": null,
    "remote_status": "onsite",
    "is_outdoor_industry": true,
-   "is_remote_considered": false
+   "is_remote_considered": false,
+   "locations": [
+    {
+     "city": "Seattle",
+     "state_code": "WA",
+     "state_name": "Washington",
+     "country_code": "US",
+     "country_name": "United States",
+     "lat": 47.6062,
+     "lng": -122.3321,
+     "quote": "- Seattle, Washington"
+    }
+   ]
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -761,7 +1001,19 @@
    "employment_type": null,
    "remote_status": "onsite",
    "is_outdoor_industry": true,
-   "is_remote_considered": false
+   "is_remote_considered": false,
+   "locations": [
+    {
+     "city": "Burbank",
+     "state_code": "CA",
+     "state_name": "California",
+     "country_code": "US",
+     "country_name": "United States",
+     "lat": 34.1808,
+     "lng": -118.3089,
+     "quote": "- Burbank, California"
+    }
+   ]
   },
   "expected": {
    "job_type": "Seasonal (part-time)",
@@ -798,7 +1050,19 @@
    "employment_type": null,
    "remote_status": "onsite",
    "is_outdoor_industry": true,
-   "is_remote_considered": false
+   "is_remote_considered": false,
+   "locations": [
+    {
+     "city": "College Station",
+     "state_code": "TX",
+     "state_name": "Texas",
+     "country_code": "US",
+     "country_name": "United States",
+     "lat": 30.62798,
+     "lng": -96.33441,
+     "quote": "- College Station, Texas"
+    }
+   ]
   },
   "expected": {
    "job_type": "Seasonal (part-time)",
@@ -835,7 +1099,19 @@
    "employment_type": null,
    "remote_status": "onsite",
    "is_outdoor_industry": true,
-   "is_remote_considered": false
+   "is_remote_considered": false,
+   "locations": [
+    {
+     "city": "St George",
+     "state_code": "UT",
+     "state_name": "Utah",
+     "country_code": "US",
+     "country_name": "United States",
+     "lat": 37.09653,
+     "lng": -113.56842,
+     "quote": "- St George, Utah"
+    }
+   ]
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -872,7 +1148,19 @@
    "employment_type": null,
    "remote_status": "onsite",
    "is_outdoor_industry": true,
-   "is_remote_considered": false
+   "is_remote_considered": false,
+   "locations": [
+    {
+     "city": "Reading",
+     "state_code": "MA",
+     "state_name": "Massachusetts",
+     "country_code": "US",
+     "country_name": "United States",
+     "lat": 42.5251,
+     "lng": -71.0789,
+     "quote": "- Reading, Massachusetts"
+    }
+   ]
   },
   "expected": {
    "job_type": "Seasonal (part-time)",
@@ -909,7 +1197,19 @@
    "employment_type": null,
    "remote_status": "onsite",
    "is_outdoor_industry": true,
-   "is_remote_considered": false
+   "is_remote_considered": false,
+   "locations": [
+    {
+     "city": "Framingham",
+     "state_code": "MA",
+     "state_name": "Massachusetts",
+     "country_code": "US",
+     "country_name": "United States",
+     "lat": 42.2796,
+     "lng": -71.4162,
+     "quote": "- Framingham, Massachusetts"
+    }
+   ]
   },
   "expected": {
    "job_type": "Seasonal (part-time)",
@@ -946,7 +1246,19 @@
    "employment_type": null,
    "remote_status": "onsite",
    "is_outdoor_industry": true,
-   "is_remote_considered": false
+   "is_remote_considered": false,
+   "locations": [
+    {
+     "city": "Sandy",
+     "state_code": "UT",
+     "state_name": "Utah",
+     "country_code": "US",
+     "country_name": "United States",
+     "lat": 40.5729,
+     "lng": -111.8623,
+     "quote": "- Sandy, Utah"
+    }
+   ]
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -983,7 +1295,19 @@
    "employment_type": null,
    "remote_status": "onsite",
    "is_outdoor_industry": true,
-   "is_remote_considered": false
+   "is_remote_considered": false,
+   "locations": [
+    {
+     "city": "Maple Grove",
+     "state_code": "MN",
+     "state_name": "Minnesota",
+     "country_code": "US",
+     "country_name": "United States",
+     "lat": 45.0986,
+     "lng": -93.4555,
+     "quote": "- Maple Grove, Minnesota"
+    }
+   ]
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -1020,7 +1344,19 @@
    "employment_type": null,
    "remote_status": "onsite",
    "is_outdoor_industry": true,
-   "is_remote_considered": false
+   "is_remote_considered": false,
+   "locations": [
+    {
+     "city": "Chesterfield",
+     "state_code": "MO",
+     "state_name": "Missouri",
+     "country_code": "US",
+     "country_name": "United States",
+     "lat": 38.6636,
+     "lng": -90.5771,
+     "quote": "- Chesterfield, Missouri"
+    }
+   ]
   },
   "expected": {
    "job_type": "Seasonal (part-time)",
@@ -1057,7 +1393,19 @@
    "employment_type": null,
    "remote_status": "onsite",
    "is_outdoor_industry": true,
-   "is_remote_considered": false
+   "is_remote_considered": false,
+   "locations": [
+    {
+     "city": "Kalispell",
+     "state_code": "MT",
+     "state_name": "Montana",
+     "country_code": "US",
+     "country_name": "United States",
+     "lat": 48.1958,
+     "lng": -114.312,
+     "quote": "- Kalispell, Montana"
+    }
+   ]
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -1094,7 +1442,19 @@
    "employment_type": null,
    "remote_status": "onsite",
    "is_outdoor_industry": true,
-   "is_remote_considered": false
+   "is_remote_considered": false,
+   "locations": [
+    {
+     "city": "Bailey's Crossroads",
+     "state_code": "VA",
+     "state_name": "Virginia",
+     "country_code": "US",
+     "country_name": "United States",
+     "lat": 38.8476,
+     "lng": -77.1301,
+     "quote": "- Bailey's Crossroads, Virginia"
+    }
+   ]
   },
   "expected": {
    "job_type": "Seasonal (part-time)",
@@ -1131,7 +1491,19 @@
    "employment_type": null,
    "remote_status": "onsite",
    "is_outdoor_industry": true,
-   "is_remote_considered": false
+   "is_remote_considered": false,
+   "locations": [
+    {
+     "city": "San Antonio",
+     "state_code": "TX",
+     "state_name": "Texas",
+     "country_code": "US",
+     "country_name": "United States",
+     "lat": 29.4241,
+     "lng": -98.4936,
+     "quote": "- San Antonio, Texas"
+    }
+   ]
   },
   "expected": {
    "job_type": "Seasonal (part-time)",
@@ -1168,7 +1540,19 @@
    "employment_type": null,
    "remote_status": "onsite",
    "is_outdoor_industry": true,
-   "is_remote_considered": false
+   "is_remote_considered": false,
+   "locations": [
+    {
+     "city": "Beachwood",
+     "state_code": "OH",
+     "state_name": "Ohio",
+     "country_code": "US",
+     "country_name": "United States",
+     "lat": 41.4646,
+     "lng": -81.4848,
+     "quote": "- Beachwood, Ohio"
+    }
+   ]
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -1205,7 +1589,19 @@
    "employment_type": null,
    "remote_status": "onsite",
    "is_outdoor_industry": true,
-   "is_remote_considered": false
+   "is_remote_considered": false,
+   "locations": [
+    {
+     "city": "Bellevue",
+     "state_code": "WA",
+     "state_name": "Washington",
+     "country_code": "US",
+     "country_name": "United States",
+     "lat": 47.6101,
+     "lng": -122.2015,
+     "quote": "- Bellevue, Washington"
+    }
+   ]
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -1242,7 +1638,19 @@
    "employment_type": null,
    "remote_status": "onsite",
    "is_outdoor_industry": true,
-   "is_remote_considered": false
+   "is_remote_considered": false,
+   "locations": [
+    {
+     "city": "Westbrook",
+     "state_code": "ME",
+     "state_name": "Maine",
+     "country_code": "US",
+     "country_name": "United States",
+     "lat": 43.6834,
+     "lng": -70.3964,
+     "quote": "- Westbrook, Maine"
+    }
+   ]
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -1279,7 +1687,19 @@
    "employment_type": null,
    "remote_status": "onsite",
    "is_outdoor_industry": true,
-   "is_remote_considered": false
+   "is_remote_considered": false,
+   "locations": [
+    {
+     "city": "North Conway",
+     "state_code": "NH",
+     "state_name": "New Hampshire",
+     "country_code": "US",
+     "country_name": "United States",
+     "lat": 44.0536,
+     "lng": -71.1218,
+     "quote": "- North Conway, New Hampshire"
+    }
+   ]
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -1316,7 +1736,19 @@
    "employment_type": null,
    "remote_status": "onsite",
    "is_outdoor_industry": true,
-   "is_remote_considered": false
+   "is_remote_considered": false,
+   "locations": [
+    {
+     "city": "Boulder",
+     "state_code": "CO",
+     "state_name": "Colorado",
+     "country_code": "US",
+     "country_name": "United States",
+     "lat": 40.01499,
+     "lng": -105.27055,
+     "quote": "Boulder, Colorado"
+    }
+   ]
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -1353,7 +1785,19 @@
    "employment_type": null,
    "remote_status": "onsite",
    "is_outdoor_industry": true,
-   "is_remote_considered": false
+   "is_remote_considered": false,
+   "locations": [
+    {
+     "city": "Dillon",
+     "state_code": "CO",
+     "state_name": "Colorado",
+     "country_code": "US",
+     "country_name": "United States",
+     "lat": 39.6264,
+     "lng": -106.0439,
+     "quote": "Dillon, Colorado"
+    }
+   ]
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -1396,7 +1840,19 @@
    "employment_type": "seasonal-part-time",
    "remote_status": "onsite",
    "is_outdoor_industry": true,
-   "is_remote_considered": false
+   "is_remote_considered": false,
+   "locations": [
+    {
+     "city": "Kelowna",
+     "state_code": "BC",
+     "state_name": "British Columbia",
+     "country_code": "CA",
+     "country_name": "Canada",
+     "lat": 49.888,
+     "lng": -119.496,
+     "quote": "Kelowna, B.C. Canada Store"
+    }
+   ]
   },
   "expected": {
    "job_type": "Seasonal (part-time)",
@@ -1439,7 +1895,19 @@
    "employment_type": "seasonal-part-time",
    "remote_status": "onsite",
    "is_outdoor_industry": true,
-   "is_remote_considered": false
+   "is_remote_considered": false,
+   "locations": [
+    {
+     "city": "Chicago",
+     "state_code": "IL",
+     "state_name": "Illinois",
+     "country_code": "US",
+     "country_name": "United States",
+     "lat": 41.8917,
+     "lng": -87.6243,
+     "quote": "Chicago Mag Mile, IL Store"
+    }
+   ]
   },
   "expected": {
    "job_type": "Seasonal (part-time)",
@@ -1481,7 +1949,19 @@
    "employment_type": null,
    "remote_status": "hybrid",
    "is_outdoor_industry": true,
-   "is_remote_considered": true
+   "is_remote_considered": true,
+   "locations": [
+    {
+     "city": "Ventura",
+     "state_code": "CA",
+     "state_name": "California",
+     "country_code": "US",
+     "country_name": "United States",
+     "lat": 34.2746,
+     "lng": -119.229,
+     "quote": "Ventura, CA (Hybrid)"
+    }
+   ]
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -1523,7 +2003,19 @@
    "employment_type": null,
    "remote_status": "hybrid",
    "is_outdoor_industry": true,
-   "is_remote_considered": true
+   "is_remote_considered": true,
+   "locations": [
+    {
+     "city": "Ventura",
+     "state_code": "CA",
+     "state_name": "California",
+     "country_code": "US",
+     "country_name": "United States",
+     "lat": 34.274649,
+     "lng": -119.229027,
+     "quote": "Location: Ventura, CA (Hybrid)"
+    }
+   ]
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -1566,7 +2058,19 @@
    "employment_type": "seasonal",
    "remote_status": "onsite",
    "is_outdoor_industry": true,
-   "is_remote_considered": false
+   "is_remote_considered": false,
+   "locations": [
+    {
+     "city": "Ventura",
+     "state_code": "CA",
+     "state_name": "California",
+     "country_code": "US",
+     "country_name": "United States",
+     "lat": 34.274649,
+     "lng": -119.229027,
+     "quote": "Location: Fletcher Chouinard Designs, Ventura CA Store"
+    }
+   ]
   },
   "expected": {
    "job_type": "Seasonal (part-time)",
@@ -1608,7 +2112,19 @@
    "employment_type": null,
    "remote_status": "hybrid",
    "is_outdoor_industry": true,
-   "is_remote_considered": true
+   "is_remote_considered": true,
+   "locations": [
+    {
+     "city": "Ventura",
+     "state_code": "CA",
+     "state_name": "California",
+     "country_code": "US",
+     "country_name": "United States",
+     "lat": 34.274649,
+     "lng": -119.229027,
+     "quote": "Ventura, CA (Hybrid)"
+    }
+   ]
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -1650,7 +2166,29 @@
    "employment_type": "seasonal",
    "remote_status": "onsite",
    "is_outdoor_industry": true,
-   "is_remote_considered": false
+   "is_remote_considered": false,
+   "locations": [
+    {
+     "city": "Reno",
+     "state_code": "NV",
+     "state_name": "Nevada",
+     "country_code": "US",
+     "country_name": "United States",
+     "lat": 39.5296,
+     "lng": -119.8138,
+     "quote": "Location: Reno, NV or Verdi, NV, On-site"
+    },
+    {
+     "city": "Verdi",
+     "state_code": "NV",
+     "state_name": "Nevada",
+     "country_code": "US",
+     "country_name": "United States",
+     "lat": 39.5521,
+     "lng": -119.9991,
+     "quote": "Location: Reno, NV or Verdi, NV, On-site"
+    }
+   ]
   },
   "expected": {
    "job_type": "Seasonal (full-time)",
@@ -1692,7 +2230,19 @@
    "employment_type": null,
    "remote_status": "onsite",
    "is_outdoor_industry": true,
-   "is_remote_considered": false
+   "is_remote_considered": false,
+   "locations": [
+    {
+     "city": "Reno",
+     "state_code": "NV",
+     "state_name": "Nevada",
+     "country_code": "US",
+     "country_name": "United States",
+     "lat": 39.5296,
+     "lng": -119.8138,
+     "quote": "Location: Reno, Nevada"
+    }
+   ]
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -1734,7 +2284,19 @@
    "employment_type": null,
    "remote_status": "hybrid",
    "is_outdoor_industry": true,
-   "is_remote_considered": true
+   "is_remote_considered": true,
+   "locations": [
+    {
+     "city": "Reno",
+     "state_code": "NV",
+     "state_name": "Nevada",
+     "country_code": "US",
+     "country_name": "United States",
+     "lat": 39.529633,
+     "lng": -119.813803,
+     "quote": "Location:Reno, NV"
+    }
+   ]
   },
   "expected": {
    "job_type": "Part-time (year-round)",
@@ -1776,7 +2338,19 @@
    "employment_type": null,
    "remote_status": "onsite",
    "is_outdoor_industry": true,
-   "is_remote_considered": false
+   "is_remote_considered": false,
+   "locations": [
+    {
+     "city": "Reno",
+     "state_code": "NV",
+     "state_name": "Nevada",
+     "country_code": "US",
+     "country_name": "United States",
+     "lat": 39.529633,
+     "lng": -119.813803,
+     "quote": "Onsite — Reno, NV (Reno Distribution Center)"
+    }
+   ]
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -1818,7 +2392,19 @@
    "employment_type": null,
    "remote_status": "hybrid",
    "is_outdoor_industry": true,
-   "is_remote_considered": true
+   "is_remote_considered": true,
+   "locations": [
+    {
+     "city": "Ventura",
+     "state_code": "CA",
+     "state_name": "California",
+     "country_code": "US",
+     "country_name": "United States",
+     "lat": 34.274644,
+     "lng": -119.229028,
+     "quote": "Ventura, CA (Hybrid)"
+    }
+   ]
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -1860,7 +2446,19 @@
    "employment_type": null,
    "remote_status": "onsite",
    "is_outdoor_industry": true,
-   "is_remote_considered": false
+   "is_remote_considered": false,
+   "locations": [
+    {
+     "city": "Reno",
+     "state_code": "NV",
+     "state_name": "Nevada",
+     "country_code": "US",
+     "country_name": "United States",
+     "lat": 39.529633,
+     "lng": -119.813803,
+     "quote": "Reno, NV (Onsite)"
+    }
+   ]
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -1902,7 +2500,19 @@
    "employment_type": null,
    "remote_status": "hybrid",
    "is_outdoor_industry": true,
-   "is_remote_considered": true
+   "is_remote_considered": true,
+   "locations": [
+    {
+     "city": "Ventura",
+     "state_code": "CA",
+     "state_name": "California",
+     "country_code": "US",
+     "country_name": "United States",
+     "lat": 34.274644,
+     "lng": -119.229028,
+     "quote": "Ventura, CA (Hybrid)"
+    }
+   ]
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -1944,7 +2554,19 @@
    "employment_type": null,
    "remote_status": "hybrid",
    "is_outdoor_industry": true,
-   "is_remote_considered": true
+   "is_remote_considered": true,
+   "locations": [
+    {
+     "city": "Ventura",
+     "state_code": "CA",
+     "state_name": "California",
+     "country_code": "US",
+     "country_name": "United States",
+     "lat": 34.2805,
+     "lng": -119.2921,
+     "quote": "Ventura, CA (Hybrid)"
+    }
+   ]
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -1986,7 +2608,19 @@
    "employment_type": null,
    "remote_status": "hybrid",
    "is_outdoor_industry": true,
-   "is_remote_considered": true
+   "is_remote_considered": true,
+   "locations": [
+    {
+     "city": "Ventura",
+     "state_code": "CA",
+     "state_name": "California",
+     "country_code": "US",
+     "country_name": "United States",
+     "lat": 34.2805,
+     "lng": -119.2921,
+     "quote": "Ventura, CA (Hybrid)"
+    }
+   ]
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -2028,7 +2662,19 @@
    "employment_type": null,
    "remote_status": "hybrid",
    "is_outdoor_industry": true,
-   "is_remote_considered": true
+   "is_remote_considered": true,
+   "locations": [
+    {
+     "city": "Ventura",
+     "state_code": "CA",
+     "state_name": "California",
+     "country_code": "US",
+     "country_name": "United States",
+     "lat": 34.2805,
+     "lng": -119.2921,
+     "quote": "Ventura, CA - Hybrid"
+    }
+   ]
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -2070,7 +2716,19 @@
    "employment_type": null,
    "remote_status": "hybrid",
    "is_outdoor_industry": true,
-   "is_remote_considered": true
+   "is_remote_considered": true,
+   "locations": [
+    {
+     "city": "Ventura",
+     "state_code": "CA",
+     "state_name": "California",
+     "country_code": "US",
+     "country_name": "United States",
+     "lat": 34.2805,
+     "lng": -119.2921,
+     "quote": "Ventura, CA(Hybrid)"
+    }
+   ]
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -2112,7 +2770,29 @@
    "employment_type": null,
    "remote_status": "hybrid",
    "is_outdoor_industry": true,
-   "is_remote_considered": true
+   "is_remote_considered": true,
+   "locations": [
+    {
+     "city": "Ventura",
+     "state_code": "CA",
+     "state_name": "California",
+     "country_code": "US",
+     "country_name": "United States",
+     "lat": 34.2805,
+     "lng": -119.2921,
+     "quote": "Ventura, CA or Reno, NV (Hybrid)"
+    },
+    {
+     "city": "Reno",
+     "state_code": "NV",
+     "state_name": "Nevada",
+     "country_code": "US",
+     "country_name": "United States",
+     "lat": 39.5296,
+     "lng": -119.8138,
+     "quote": "Ventura, CA or Reno, NV (Hybrid)"
+    }
+   ]
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -2151,10 +2831,22 @@
     "posted on": "Posted 30+ Days Ago",
     "job requisition id": "JOB-REQ-11378"
    },
-   "employment_type": null,
+   "employment_type": "seasonal",
    "remote_status": "onsite",
    "is_outdoor_industry": true,
-   "is_remote_considered": false
+   "is_remote_considered": false,
+   "locations": [
+    {
+     "city": "Ventura",
+     "state_code": "CA",
+     "state_name": "California",
+     "country_code": "US",
+     "country_name": "United States",
+     "lat": 34.2746,
+     "lng": -119.229,
+     "quote": "Location: Ventura, CA"
+    }
+   ]
   },
   "expected": {
    "job_type": "Seasonal (part-time)",
@@ -2197,7 +2889,19 @@
    "employment_type": "full-time",
    "remote_status": "onsite",
    "is_outdoor_industry": true,
-   "is_remote_considered": false
+   "is_remote_considered": false,
+   "locations": [
+    {
+     "city": "West Valley City",
+     "state_code": "UT",
+     "state_name": "Utah",
+     "country_code": "US",
+     "country_name": "United States",
+     "lat": 40.6916,
+     "lng": -112.001,
+     "quote": "West Valley City, UT"
+    }
+   ]
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -2240,7 +2944,19 @@
    "employment_type": "full-time",
    "remote_status": "onsite",
    "is_outdoor_industry": true,
-   "is_remote_considered": false
+   "is_remote_considered": false,
+   "locations": [
+    {
+     "city": "Salt Lake City",
+     "state_code": "UT",
+     "state_name": "Utah",
+     "country_code": "US",
+     "country_name": "United States",
+     "lat": 40.7608,
+     "lng": -111.891,
+     "quote": "Salt Lake City, UT"
+    }
+   ]
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -2283,7 +2999,19 @@
    "employment_type": "full-time",
    "remote_status": "onsite",
    "is_outdoor_industry": true,
-   "is_remote_considered": false
+   "is_remote_considered": false,
+   "locations": [
+    {
+     "city": "Jackson",
+     "state_code": "WY",
+     "state_name": "Wyoming",
+     "country_code": "US",
+     "country_name": "United States",
+     "lat": 43.4799,
+     "lng": -110.7624,
+     "quote": "Jackson, WY"
+    }
+   ]
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -2326,7 +3054,19 @@
    "employment_type": "part-time",
    "remote_status": "onsite",
    "is_outdoor_industry": true,
-   "is_remote_considered": false
+   "is_remote_considered": false,
+   "locations": [
+    {
+     "city": "San Francisco",
+     "state_code": "CA",
+     "state_name": "California",
+     "country_code": "US",
+     "country_name": "United States",
+     "lat": 37.7749,
+     "lng": -122.4194,
+     "quote": "San Francisco, CA"
+    }
+   ]
   },
   "expected": {
    "job_type": "Part-time (year-round)",
@@ -2366,10 +3106,22 @@
     "job location": "Cotopaxi Retail Store: Southcenter - Tukwila, WA",
     "job compensation": "$22.00/hr plus bonus potential"
    },
-   "employment_type": "seasonal-part-time",
+   "employment_type": "part-time",
    "remote_status": "onsite",
    "is_outdoor_industry": true,
-   "is_remote_considered": false
+   "is_remote_considered": false,
+   "locations": [
+    {
+     "city": "Tukwila",
+     "state_code": "WA",
+     "state_name": "Washington",
+     "country_code": "US",
+     "country_name": "United States",
+     "lat": 47.4625,
+     "lng": -122.257,
+     "quote": "Tukwila, WA"
+    }
+   ]
   },
   "expected": {
    "job_type": "Seasonal (part-time)",
@@ -2409,10 +3161,22 @@
     "job location": "Cotopaxi Retail Store: Settlers Green - North Conway, NH",
     "job compensation": "$19.00/hr plus bonus potential"
    },
-   "employment_type": "seasonal-part-time",
+   "employment_type": "part-time",
    "remote_status": "onsite",
    "is_outdoor_industry": true,
-   "is_remote_considered": false
+   "is_remote_considered": false,
+   "locations": [
+    {
+     "city": "North Conway",
+     "state_code": "NH",
+     "state_name": "New Hampshire",
+     "country_code": "US",
+     "country_name": "United States",
+     "lat": 44.0583,
+     "lng": -71.121,
+     "quote": "North Conway, NH"
+    }
+   ]
   },
   "expected": {
    "job_type": "Seasonal (part-time)",
@@ -2452,10 +3216,22 @@
     "job location": "Cotopaxi Retail Store: Castle Rock Outlets - Castle Rock, CO",
     "job compensation": "$20.00/hr plus bonus potential"
    },
-   "employment_type": "seasonal-part-time",
+   "employment_type": "part-time",
    "remote_status": "onsite",
    "is_outdoor_industry": true,
-   "is_remote_considered": false
+   "is_remote_considered": false,
+   "locations": [
+    {
+     "city": "Castle Rock",
+     "state_code": "CO",
+     "state_name": "Colorado",
+     "country_code": "US",
+     "country_name": "United States",
+     "lat": 39.3722,
+     "lng": -104.8561,
+     "quote": "Castle Rock, CO"
+    }
+   ]
   },
   "expected": {
    "job_type": "Seasonal (part-time)",
@@ -2498,7 +3274,19 @@
    "employment_type": "part-time",
    "remote_status": "onsite",
    "is_outdoor_industry": true,
-   "is_remote_considered": false
+   "is_remote_considered": false,
+   "locations": [
+    {
+     "city": "Jackson",
+     "state_code": "WY",
+     "state_name": "Wyoming",
+     "country_code": "US",
+     "country_name": "United States",
+     "lat": 43.4799,
+     "lng": -110.7624,
+     "quote": "Jackson, WY"
+    }
+   ]
   },
   "expected": {
    "job_type": "Part-time (year-round)",
@@ -2535,7 +3323,19 @@
    "employment_type": "full-time",
    "remote_status": "onsite",
    "is_outdoor_industry": true,
-   "is_remote_considered": false
+   "is_remote_considered": false,
+   "locations": [
+    {
+     "city": "Bend",
+     "state_code": "OR",
+     "state_name": "Oregon",
+     "country_code": "US",
+     "country_name": "United States",
+     "lat": 44.0582,
+     "lng": -121.3153,
+     "quote": "Bend, OR"
+    }
+   ]
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -2578,7 +3378,19 @@
    "employment_type": "full-time",
    "remote_status": "onsite",
    "is_outdoor_industry": true,
-   "is_remote_considered": false
+   "is_remote_considered": false,
+   "locations": [
+    {
+     "city": "Boise",
+     "state_code": "ID",
+     "state_name": "Idaho",
+     "country_code": "US",
+     "country_name": "United States",
+     "lat": 43.615,
+     "lng": -116.2023,
+     "quote": "Boise, ID"
+    }
+   ]
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -2621,7 +3433,19 @@
    "employment_type": "full-time",
    "remote_status": "onsite",
    "is_outdoor_industry": true,
-   "is_remote_considered": false
+   "is_remote_considered": false,
+   "locations": [
+    {
+     "city": "Tigard",
+     "state_code": "OR",
+     "state_name": "Oregon",
+     "country_code": "US",
+     "country_name": "United States",
+     "lat": 45.4316,
+     "lng": -122.7713,
+     "quote": "Tigard, OR"
+    }
+   ]
   },
   "expected": {
    "job_type": "Part-time (year-round)",
@@ -2663,7 +3487,19 @@
    "employment_type": null,
    "remote_status": "onsite",
    "is_outdoor_industry": false,
-   "is_remote_considered": false
+   "is_remote_considered": false,
+   "locations": [
+    {
+     "city": "Antwerp",
+     "state_code": "VAN",
+     "state_name": "Antwerp",
+     "country_code": "BE",
+     "country_name": "Belgium",
+     "lat": 51.2194,
+     "lng": 4.4025,
+     "quote": "Antwerp, Belgium"
+    }
+   ]
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -2673,7 +3509,7 @@
   },
   "status": {
    "job_type": "ok",
-   "location": "target",
+   "location": "ok",
    "experience": "ok",
    "salary": "target"
   }
