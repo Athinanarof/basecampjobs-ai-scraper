@@ -31,7 +31,7 @@ async def main():
 
     with open(GOLDEN, encoding="utf-8") as f:
         golden = json.load(f)
-    enriched = await batch_enrich([dict(g["input"]) for g in golden], batch_size=20)
+    enriched = await batch_enrich([dict(g["input"]) for g in golden])
 
     failed = [g["id"] for g, e in zip(golden, enriched) if e["enrichment_failed"]]
     if failed:

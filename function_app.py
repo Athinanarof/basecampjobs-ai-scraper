@@ -71,7 +71,7 @@ async def _run():
 
     await basecamp_client.match_skills_batch(new_jobs)
     await basecamp_client.match_focuses_batch(new_jobs)
-    enriched = await batch_enrich(new_jobs, batch_size=20)
+    enriched = await batch_enrich(new_jobs)
     failed = [j for j in enriched if j["enrichment_failed"]]
     enriched = [j for j in enriched if not j["enrichment_failed"]]
     logging.info(f"Enriched {len(enriched)} jobs")

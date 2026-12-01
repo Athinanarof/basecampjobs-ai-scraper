@@ -266,7 +266,7 @@ async def run_enrich(jobs=None):
     await basecamp_client.match_skills_batch(jobs)
     await basecamp_client.match_focuses_batch(jobs)
     print(f"Enriching {len(jobs)} jobs with Azure OpenAI...")
-    enriched = await batch_enrich(jobs, batch_size=20)
+    enriched = await batch_enrich(jobs)
 
     with_skills = sum(1 for j in enriched if j.get("skills"))
     outdoor = sum(1 for j in enriched if j.get("is_outdoor_industry"))
@@ -316,7 +316,7 @@ async def run_all(skip_ats: bool = False):
 
     await basecamp_client.match_skills_batch(to_enrich)
     await basecamp_client.match_focuses_batch(to_enrich)
-    enriched = await batch_enrich(to_enrich, batch_size=20)
+    enriched = await batch_enrich(to_enrich)
     failed = [j for j in enriched if j["enrichment_failed"]]
     if failed:
         # Kept out of jobs_output.json so --step push never sends unenriched jobs.
