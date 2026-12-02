@@ -11,6 +11,7 @@ Flags:
                        on basecamp-develop. Never runs as part of --step all.
   --step all          run everything end-to-end except push (default)
   --skip-ats          with --step all, skip the ATS fetch (Firecrawl + enrich only)
+  --verbose           print the pipeline's INFO logs, e.g. job URLs found per company
 
 Only --step all (the default) writes jobs_output.json. The other steps only
 write debug/step_N_*.json snapshots.
@@ -333,7 +334,41 @@ async def run_all(skip_ats: bool = False):
     print(f"[4/4] Done. {len(succeeded)} URLs marked as seen.")
 
 
+class _Tee:
+    """Writes to the terminal and to the run's log file at the same time."""
+
+    def __init__(self, stream, log_file):
+        self.stream, self.log_file = stream, log_file
+
+    def write(self, text):
+        self.stream.write(text)
+        self.log_file.write(text)
+        self.log_file.flush()
+
+    def flush(self):
+        self.stream.flush()
+
+
+def _start_run_log():
+    """Copies everything the run prints (output, warnings, errors) to debug/run_<date-time>.log."""
+    from datetime import datetime
+    os.makedirs(DEBUG_DIR, exist_ok=True)
+    path = os.path.join(DEBUG_DIR, f"run_{datetime.now().strftime('%Y-%m-%d_%H%M%S')}.log")
+    log_file = open(path, "w", encoding="utf-8")
+    sys.stdout, sys.stderr = _Tee(sys.stdout, log_file), _Tee(sys.stderr, log_file)
+    print(f"Log: {os.path.relpath(path)}  (args: {' '.join(sys.argv[1:]) or 'none'})")
+
+
 if __name__ == "__main__":
+    _start_run_log()
+    import logging
+    # The level leads each line ("WARNING ...", "ERROR ..."), so editors that color .log
+    # files by keyword (VS Code does) highlight them. INFO lines only with --verbose.
+    logging.basicConfig(level=logging.INFO if "--verbose" in sys.argv else logging.WARNING,
+                        format="%(levelname)s %(message)s")
+    # Their per-request logs bury the pipeline's own.
+    for noisy in ("httpx", "openai", "azure"):
+        logging.getLogger(noisy).setLevel(logging.WARNING)
     step = "all"
     if "--step" in sys.argv:
         idx = sys.argv.index("--step")
