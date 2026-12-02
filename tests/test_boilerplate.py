@@ -9,7 +9,7 @@ import unittest
 
 from scraper.firecrawl import _invalid_posting_reason, _is_invalid_posting, _strip_boilerplate_sections
 from scraper.payload import build_payload
-from scraper.salary import extract_salary
+from scraper.salary import resolve_salary
 
 GOLDEN = os.path.join(os.path.dirname(__file__), "golden", "golden_set.json")
 EASTPAK_ID = "7a01fed6ebc1"
@@ -73,7 +73,7 @@ class TestGoldenSetUnchanged(unittest.TestCase):
         payload = build_payload(job)
         return (payload["jobTypeId"], payload["locations"],
                 payload["qualifications"].get("yearsOfExperienceId"),
-                extract_salary(job.get("raw_description") or ""))
+                resolve_salary(job.get("salary"), job.get("raw_description") or ""))
 
     def test_extracted_values_unchanged(self):
         for g in _golden():

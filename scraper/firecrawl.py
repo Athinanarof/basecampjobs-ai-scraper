@@ -9,7 +9,6 @@ from firecrawl import FirecrawlApp
 from selectolax.lexbor import LexborHTMLParser as HTMLParser
 
 from storage.cache import filter_new
-from scraper.salary import extract_salary
 from scraper.urls import normalize_job_url
 
 # "/apply/" is included because JazzHR (Cotopaxi) uses it as the job's own URL,
@@ -122,7 +121,9 @@ def _clean_markdown(text: str) -> str:
             continue
         if _WORKDAY_METADATA_LINE.match(stripped):
             continue
-        if _JAZZHR_METADATA_LINE.match(stripped):
+        jazzhr = _JAZZHR_METADATA_LINE.match(stripped)
+        # The pay line stays: the AI reads pay from the description.
+        if jazzhr and jazzhr.group(1) != "Job Compensation":
             continue
         lines.append(line)
     return re.sub(r"\n{3,}", "\n\n", "\n".join(lines)).strip()
@@ -376,8 +377,6 @@ def scrape_job_url(client: FirecrawlApp, url: str, company_name: str, company_id
         # read before _clean_markdown strips the Workday/JazzHR labeled lines these need
         workday_location = _location_from_workday_text(raw_md)
         page_fields = _labeled_fields(raw_md)
-        # before cleaning too: it strips JazzHR's "Job Compensation:" line
-        salary = extract_salary(_strip_application_form(raw_md))
         markdown = _strip_boilerplate_sections(_strip_application_form(_clean_markdown(raw_md)))
         metadata = result.metadata if hasattr(result, "metadata") else result.get("metadata", {})
         # "html" format strips <script> tags (drops the JSON-LD we need), so rawHtml
@@ -408,7 +407,8 @@ def scrape_job_url(client: FirecrawlApp, url: str, company_name: str, company_id
             # not mapped to the payload yet
             "raw_experience": jobposting.get("experienceRequirements"),
             "page_fields": page_fields,
-            **salary,
+            # schema.org MonetaryAmount, the fallback when the AI finds no pay
+            "raw_base_salary": jobposting.get("baseSalary"),
         }
     except Exception as e:
         logging.warning(f"{company_name}: scrape failed [{url[:60]}] — {e}")

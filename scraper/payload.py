@@ -48,9 +48,8 @@ REMOTE_STATUS_MAP = {
 # real focus, confirmed against the live Focuses table.
 PLACEHOLDER_FOCUS = "Data"
 
-# Basecamp's public enum SalaryCompensation, keyed on the period scraper/salary.py
-# detects from the posting's own text (e.g. "per hour" -> "hour"). No entry covers
-# "ContractLength" (5), nothing in the scraped text maps to that today.
+# Basecamp's public enum SalaryCompensation, keyed on the pay period (scraper/salary.py).
+# No entry covers "ContractLength" (5).
 SALARY_COMPENSATION_MAP = {
     "year": 1,
     "hour": 2,
@@ -146,9 +145,9 @@ def build_payload(job: Dict) -> Dict:
 
         # salaryCompensationId is non-nullable server-side and has no "unknown" value.
         # Sending min/max without it shows as "undefined" in the UI (confirmed live), so
-        # only report a salary at all when scraper/salary.py could also determine the
-        # period (hour/year/etc). Omitting the id key entirely (rather than sending
-        # null) avoids the same null-to-non-nullable-enum crash we hit with jobTypeId.
+        # only report a salary at all when its period (hour/year/etc) is known. Omitting the
+        # id key entirely (rather than sending null) avoids the same null-to-non-nullable-enum
+        # crash we hit with jobTypeId.
         "salaryCompensation": _salary_compensation(job),
 
         "qualifications": {

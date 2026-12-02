@@ -68,8 +68,13 @@ class LabeledFieldsTest(unittest.TestCase):
     def test_cleaning_still_strips_labeled_lines(self):
         for md in (WORKDAY_MD, JAZZHR_MD):
             cleaned = _clean_markdown(md)
-            for value in _labeled_fields(md).values():
+            for label, value in _labeled_fields(md).items():
+                if label == "job compensation":
+                    continue
                 self.assertNotIn(value, cleaned.replace("**Role:** Warehouse Associate – Fixed-Term Contract", ""))
+
+    def test_pay_line_is_kept_for_the_ai(self):
+        self.assertIn("Job Compensation:$20.00/hr plus bonus potential", _clean_markdown(JAZZHR_MD))
         self.assertIn("Holiday Season", _clean_markdown(JAZZHR_MD))
         self.assertIn("Contract Duration", _clean_markdown(WORKDAY_MD))
 

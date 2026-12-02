@@ -1,87 +1,82 @@
-"""Run with: python -m unittest discover tests"""
+"""Run with: python -m unittest discover tests
+
+Pay: the AI's value is kept only when it passes the checks; otherwise JSON-LD, else empty.
+"""
 import unittest
 
-from scraper.salary import extract_salary
+from scraper.salary import EMPTY, resolve_salary
 
 
-def _result(text):
-    s = extract_salary(text)
-    return s["salary_min"], s["salary_max"], s["salary_period"]
+def _ai(low, high, period, quote, currency="USD"):
+    return {"min": low, "max": high, "period": period, "currency": currency, "quote": quote}
 
 
-class ExtractSalaryTest(unittest.TestCase):
-    def assertSalary(self, text, expected):
-        self.assertEqual(_result(text), expected, text)
+def _result(salary):
+    return salary["salary_min"], salary["salary_max"], salary["salary_period"]
+
+
+class AiSalaryTest(unittest.TestCase):
+    def assertKept(self, text, ai, expected):
+        self.assertEqual(_result(resolve_salary(ai, text)), expected, text)
 
     def test_formats_seen_in_scraped_postings(self):
-        self.assertSalary("Pay Range\n\n$22.00 - $28.00 per hour", (22.0, 28.0, "hour"))  # REI
-        self.assertSalary("Hiring Range: $66,000 to $74,000 USD Annual", (66000.0, 74000.0, "year"))  # Patagonia
-        self.assertSalary("Job Compensation: $18.00/hr plus bonus potential", (18.0, 18.0, "hour"))  # Cotopaxi
-        self.assertSalary("Job Compensation: $65-70k annually plus bonus potential", (65000.0, 70000.0, "year"))
+        self.assertKept("Pay Range\n\n$22.00 - $28.00 per hour",
+                        _ai(22, 28, "hour", "$22.00 - $28.00 per hour"), (22.0, 28.0, "hour"))  # REI
+        self.assertKept("Hiring Range: $66,000 to $74,000 USD Annual",
+                        _ai(66000, 74000, "year", "$66,000 to $74,000 USD Annual"), (66000.0, 74000.0, "year"))  # Patagonia
+        self.assertKept("Job Compensation: $18.00/hr plus bonus potential",
+                        _ai(18, 18, "hour", "Job Compensation: $18.00/hr"), (18.0, 18.0, "hour"))  # Cotopaxi
+        self.assertKept("Job Compensation: $65-70k annually plus bonus potential",
+                        _ai(65000, 70000, "year", "$65-70k annually"), (65000.0, 70000.0, "year"))
 
-    def test_units(self):
-        self.assertSalary("$17.84/hr", (17.84, 17.84, "hour"))
-        self.assertSalary("$20 an hour", (20.0, 20.0, "hour"))
-        self.assertSalary("$18.00 hourly", (18.0, 18.0, "hour"))
-        self.assertSalary("Salary Range: $95,000 - $115,000 USD per year", (95000.0, 115000.0, "year"))
-        self.assertSalary("Job Salary: $95k-$115k", (95000.0, 115000.0, "year"))
+    def test_non_usd(self):
+        text = "**Hiring Range:**\n\n€58,464.00 EUR - €73,080.00 EUR\n\nannually"  # Eastpak
+        salary = resolve_salary(_ai(58464, 73080, "year", "€58,464.00 EUR - €73,080.00 EUR", "EUR"), text)
+        self.assertEqual(_result(salary), (58464.0, 73080.0, "year"))
+        self.assertEqual(salary["salary_currency"], "EUR")
+        self.assertKept("zł73,920.00 PLN - zł92,400.00 PLN annually",
+                        _ai(73920, 92400, "year", "zł73,920.00 PLN - zł92,400.00 PLN", "PLN"), (73920.0, 92400.0, "year"))
+        self.assertKept("Salario: 58.464,00 € - 73.080,00 € al año",
+                        _ai(58464, 73080, "year", "58.464,00 € - 73.080,00 €", "EUR"), (58464.0, 73080.0, "year"))
 
-    def test_second_amount_without_dollar_sign(self):
-        self.assertSalary("Pay Range: $20 - 25 per hour", (20.0, 25.0, "hour"))
-        self.assertSalary("Salary: $95,000 - 2 openings available", (95000.0, 95000.0, "year"))
+    def test_quote_must_be_in_the_posting(self):
+        self.assertEqual(resolve_salary(_ai(22, 28, "hour", "$22 - $28 per hour"), "Pay: $22.00 - $28.00 hourly"), EMPTY)
 
-    def test_label_and_period_hint(self):
-        self.assertSalary("Hourly Rate: $21.00", (21.0, 21.0, "hour"))
-        self.assertSalary("**Compensation:**\n$95,000", (95000.0, 95000.0, "year"))
+    def test_amounts_must_be_in_the_quote(self):
+        text = "Pay Range: $22.00 - $28.00 per hour"
+        self.assertEqual(resolve_salary(_ai(22, 30, "hour", "$22.00 - $28.00 per hour"), text), EMPTY)
 
-    def test_alternative_rates_become_a_range(self):
-        self.assertSalary("**Compensation:** Hiring Rate: $22.05 (day) or $24.05 (swing)", (22.05, 24.05, "hour"))  # Patagonia
-        self.assertSalary("Pay: $20/hr or $24/hr with certification", (20.0, 24.0, "hour"))
-        self.assertSalary("Salary: $20/hr or $40,000 per year", (20.0, 20.0, "hour"))  # not comparable, not merged
+    def test_invalid_values_are_dropped(self):
+        text = "Pay Range: $22.00 - $28.00 per hour"
+        quote = "$22.00 - $28.00 per hour"
+        self.assertEqual(resolve_salary(_ai(28, 22, "hour", quote), text), EMPTY)  # min > max
+        self.assertEqual(resolve_salary(_ai(22, 28, "fortnight", quote), text), EMPTY)  # not a Basecamp period
+        self.assertEqual(resolve_salary(_ai(None, 28, "hour", quote), text), EMPTY)
 
-    def test_non_pay_figures_are_skipped(self):
-        self.assertSalary(
-            "You will manage a retail profit center of $5-$30 million in sales volume!\n\n"
-            "Pay Range\n\n$125,284.72 - $156,605.90 per year",
-            (125284.72, 156605.90, "year"),
-        )
-        self.assertSalary("Sign-on bonus of $1,000 - $2,000.\n\nPay Range: $22.00 - $28.00 per hour", (22.0, 28.0, "hour"))
-        self.assertSalary("We offer a $100/month phone stipend.\n\nSalary: $95,000", (95000.0, 95000.0, "year"))
-        self.assertSalary("Earn $20-$25 per hour! Benefits: competitive pay, $1,000 401(k) match.", (20.0, 25.0, "hour"))
-        self.assertSalary("Manage $5M in annual sales. Salary: $60,000", (60000.0, 60000.0, "year"))
-        self.assertSalary("Pay: $20/hr M-F", (20.0, 20.0, "hour"))
+    def test_unknown_currency_is_not_kept(self):
+        salary = resolve_salary(_ai(22, 28, "hour", "$22.00 - $28.00 per hour", "XYZ"), "Pay Range: $22.00 - $28.00 per hour")
+        self.assertEqual((_result(salary), salary["salary_currency"]), ((22.0, 28.0, "hour"), None))
 
-    def test_no_salary(self):
-        self.assertSalary("", (None, None, None))
-        self.assertSalary("Manage a store doing $5-$30 million in annual sales.", (None, None, None))
-        self.assertSalary("Gear typically costs $20-$50 at our shop.", (20.0, 50.0, None))
+    def test_no_pay(self):
+        self.assertEqual(resolve_salary(None, "No pay in this posting."), EMPTY)
 
 
-class KnownGapsTest(unittest.TestCase):
-    """Formats not handled yet. Remove expectedFailure once fixed."""
+class JsonLdFallbackTest(unittest.TestCase):
+    BASE = {"@type": "MonetaryAmount", "currency": "USD",
+            "value": {"@type": "QuantitativeValue", "minValue": 20, "maxValue": 25, "unitText": "HOUR"}}
 
-    @unittest.expectedFailure
-    def test_range_with_unit_on_each_amount(self):  # Epic Mountain Gear
-        self.assertEqual(_result("Starting wage: $20.00/hr - $23.00/hr"), (20.0, 23.0, "hour"))
+    def test_used_when_ai_has_nothing(self):
+        salary = resolve_salary(None, "", self.BASE)
+        self.assertEqual((_result(salary), salary["salary_currency"]), ((20.0, 25.0, "hour"), "USD"))
 
-    @unittest.expectedFailure
-    def test_second_amount_without_dollar_sign_or_unit(self):
-        self.assertEqual(_result("Salary: $65,000 - 75,000"), (65000.0, 75000.0, "year"))
+    def test_used_when_ai_fails_the_checks(self):
+        self.assertEqual(_result(resolve_salary(_ai(1, 2, "hour", "not in text"), "", self.BASE)), (20.0, 25.0, "hour"))
 
-    @unittest.expectedFailure
-    def test_pay_colon_label(self):
-        self.assertEqual(_result("Pay: $22"), (22.0, 22.0, "hour"))
-
-    @unittest.expectedFailure
-    def test_period_word_before_label(self):
-        self.assertEqual(_result("Annual Salary: $5,000 - $8,000"), (5000.0, 8000.0, "year"))
-
-    @unittest.expectedFailure
-    def test_unit_priced_perk_after_salary(self):
-        self.assertEqual(
-            _result("Salary: $120,000. We cover up to $100/month for your internet."),
-            (120000.0, 120000.0, "year"),
-        )
+    def test_single_value_and_bad_unit(self):
+        single = {"currency": "USD", "value": {"value": 70000, "unitText": "YEAR"}}
+        self.assertEqual(_result(resolve_salary(None, "", single)), (70000.0, 70000.0, "year"))
+        bad = {"currency": "USD", "value": {"minValue": 20, "maxValue": 25, "unitText": "SHIFT"}}
+        self.assertEqual(resolve_salary(None, "", bad), EMPTY)
 
 
 if __name__ == "__main__":
