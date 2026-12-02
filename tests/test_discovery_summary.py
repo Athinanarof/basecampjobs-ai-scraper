@@ -15,7 +15,8 @@ from scraper import firecrawl
 PAGES = {
     # A careers page whose only job link is the "Search jobs" button to another site.
     "https://www.yeti.com/yeti-careers.html": ["https://yeticoolers.wd5.myworkdayjobs.com/YETI"],
-    "https://rei.jobs/jobs": ["https://www.rei.jobs/jobs/30788/job"],
+    # The board links to itself; that link isn't a job.
+    "https://rei.jobs/jobs": ["https://www.rei.jobs/jobs/", "https://www.rei.jobs/jobs/30788/job"],
 }
 RATE_LIMITED = "https://www.outsideinc.com/openings/"
 
@@ -56,6 +57,12 @@ class DiscoverySummaryTest(unittest.TestCase):
         record = self._summary(self._run(), "Sources where discovery failed")
         self.assertEqual(record.levelname, "ERROR")
         self.assertTrue(record.getMessage().endswith(": Outside, Inc"))
+
+    def test_board_url_is_not_a_job(self, *_):
+        companies = [{"name": "REI Careers", "url": "https://rei.jobs/jobs"}]
+        with self.assertLogs(level="INFO") as logs:
+            asyncio.run(firecrawl.scrape_all(companies, set()))
+        self.assertIn("REI Careers: 1 job URLs found", "\n".join(logs.output))
 
     def test_pause_after_every_firecrawl_request(self, _client, _filter_new, sleep):
         self._run()

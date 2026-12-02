@@ -17,7 +17,8 @@ from scraper.urls import normalize_job_url
 JOB_URL_PATTERNS = ["/jobs/", "/job/", "/position/", "/opening/", "/posting/", "/careers/detail", "/apply/"]
 
 # sitemap.xml can contain "/jobs/" and slip through as a "job URL"
-EXCLUDE_PATTERNS = ["/search", "/category", "/location", "/department", "/filter", "sitemap", ".xml"]
+EXCLUDE_PATTERNS = ["/search", "/category", "/location", "/department", "/filter", "sitemap", ".xml",
+                    "/login", "/signin", "/sign-in", "/sign_in"]
 
 # Bare "apply" CTA (e.g. Workday's ".../Title_ReqID/apply") isn't its own job page.
 # Only exclude when "apply" is the trailing segment, so JazzHR's "/apply/{id}/{title}" still matches.
@@ -290,7 +291,9 @@ def _scrape_company_sync(company: Dict, known_urls: Set[str], report: Optional[D
         return []
     finally:
         time.sleep(FIRECRAWL_PAUSE_SECONDS)
-    job_urls = _filter_job_urls(all_links)
+    # The board's own URL is never one of its jobs.
+    board = normalize_job_url(career_url)
+    job_urls = [u for u in _filter_job_urls(all_links) if normalize_job_url(u) != board]
 
     logging.info(f"{name}: {len(job_urls)} job URLs found ({len(all_links)} links on the rendered board)")
 
@@ -412,9 +415,9 @@ def scrape_job_url(client: FirecrawlApp, url: str, company_name: str, company_id
         return None
 
 
-# A job ID passed as a parameter (?gh_jid=123). The name must mention "job" or "jid" and
-# the value must contain a digit, so ?job_board=acme isn't a job.
-_JOB_ID_PARAM = re.compile(r"[?&][a-z_]*(?:job|jid)[a-z_]*=([a-z0-9_-]*\d[a-z0-9_-]*)(?:&|#|$)")
+# A job ID passed as a parameter: gh_jid, jid, jobid or job_id, with a value that contains
+# a digit. Other "job" parameters are filters (?jobFamilyGroup=...), not a job.
+_JOB_ID_PARAM = re.compile(r"[?&](?:[a-z]+_)?(?:jid|job_?id)=([a-z0-9_-]*\d[a-z0-9_-]*)(?:&|#|$)")
 
 
 def _filter_job_urls(urls: List[str]) -> List[str]:

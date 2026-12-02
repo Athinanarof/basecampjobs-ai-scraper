@@ -33,6 +33,19 @@ class JobUrlFilterTest(unittest.TestCase):
             "https://example.com/careers?jobtype=fulltime",
         ]), [])
 
+    def test_login_pages_are_not_jobs(self):
+        self.assertEqual(_filter_job_urls([
+            "https://careers-rei.icims.com/jobs/login",
+            "https://internal-rei.icims.com/jobs/login",
+        ]), [])
+
+    def test_job_filter_parameters_are_not_job_ids(self):
+        board = ("https://vfc.wd5.myworkdayjobs.com/vfc_careers?q=The+North+Face+"
+                 "&jobFamilyGroup=fac9552bb6d910c0b5b01fa078b1a7bf&workerSubType=fac9552bb6d910c0b25bda0707d1fe7c")
+        self.assertEqual(_filter_job_urls([board]), [])
+        self.assertEqual(_filter_job_urls(["https://example.com/careers?jobId=4821"]),
+                         ["https://example.com/careers?jobId=4821"])
+
     def test_path_patterns_still_work(self):
         self.assertEqual(_filter_job_urls([
             "https://www.rei.jobs/jobs/30788/job",
