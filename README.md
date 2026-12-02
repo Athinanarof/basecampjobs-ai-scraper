@@ -327,7 +327,7 @@ Push to `main`, GitHub Actions deploys automatically.
 **Firecrawl credit breakdown: 1 credit = 1 page scraped (no multipliers).**
 
 Each Firecrawl company uses:
-- 1 credit to map the career page and discover job URLs
+- 1 credit to render the job board and take its job URLs (the newest jobs, as a browser shows them)
 - 1 credit per individual job page scraped
 
 | Company | Est. active jobs | Credits/month |

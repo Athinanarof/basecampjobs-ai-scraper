@@ -82,8 +82,19 @@ _INVALID_POSTING_PATTERNS = [
 ]
 
 
+def _invalid_posting_reason(markdown: str) -> Optional[str]:
+    """The rule that marks this page as not a real posting, with the text around the
+    match, e.g. 'matched "^Loading$": "...Loading..."'; None for a real posting."""
+    for pattern in _INVALID_POSTING_PATTERNS:
+        match = re.search(pattern, markdown, re.MULTILINE | re.IGNORECASE)
+        if match:
+            around = markdown[max(0, match.start() - 80):match.end() + 80].replace("\n", " ")
+            return f'matched "{pattern}": "...{around}..."'
+    return None
+
+
 def _is_invalid_posting(markdown: str) -> bool:
-    return any(re.search(p, markdown, re.MULTILINE | re.IGNORECASE) for p in _INVALID_POSTING_PATTERNS)
+    return _invalid_posting_reason(markdown) is not None
 
 
 _MD_LINK_LINE = re.compile(r"^\[([^\]]+)\]\([^)]*\)$")
@@ -219,9 +230,7 @@ def _get_client() -> FirecrawlApp:
     return _client
 
 
-# Seconds to wait after every Firecrawl request (map, fallback render, job page). The free
-# plan allows 10 requests/min (one per 6s); without the pause after maps, a discovery-only
-# run hit "Rate limit exceeded" from the 11th request (2026-12-01).
+# Seconds to wait after every Firecrawl request, to stay under the free plan's 10 requests/min.
 FIRECRAWL_PAUSE_SECONDS = 7
 
 
@@ -271,36 +280,21 @@ def _scrape_company_sync(company: Dict, known_urls: Set[str], report: Optional[D
     career_url = company["url"]
     name = company["name"]
 
-    # map_url() doesn't render JS, so a client-side job list (Patagonia, Cotopaxi)
-    # comes back empty even though the page has plenty. Checked after filtering,
-    # not the raw count — map_url can return junk like a sitemap.xml link that
-    # survives the raw count but filters down to zero real jobs.
-    all_links: List[str] = []
+    # Job links come from the board as it is now (its first page). Firecrawl's map isn't
+    # used: it answers from sitemaps and earlier crawls, which can list closed jobs.
     try:
-        map_result = client.map_url(career_url, search="job opening position")
-        raw_links = map_result.links if hasattr(map_result, "links") else (map_result if isinstance(map_result, list) else [])
-        all_links = [l.url if hasattr(l, "url") else str(l) for l in raw_links]
+        result = client.scrape_url(career_url, formats=["links"], wait_for=5000)
+        all_links = result.links if hasattr(result, "links") else (result.get("links", []) if isinstance(result, dict) else [])
     except Exception as e:
-        logging.error(f"{name}: map failed — {e}")
-    time.sleep(FIRECRAWL_PAUSE_SECONDS)
-
+        logging.error(f"{name}: job board render failed — {e}")
+        if report is not None:
+            report["failed"].append(name)
+        return []
+    finally:
+        time.sleep(FIRECRAWL_PAUSE_SECONDS)
     job_urls = _filter_job_urls(all_links)
 
-    if not job_urls:
-        logging.info(f"{name}: map_url found nothing, falling back to rendered scrape")
-        try:
-            result = client.scrape_url(career_url, formats=["links"], wait_for=5000)
-            all_links = result.links if hasattr(result, "links") else (result.get("links", []) if isinstance(result, dict) else [])
-        except Exception as e:
-            logging.error(f"{name}: fallback link discovery failed — {e}")
-            if report is not None:
-                report["failed"].append(name)
-            return []
-        finally:
-            time.sleep(FIRECRAWL_PAUSE_SECONDS)
-        job_urls = _filter_job_urls(all_links)
-
-    logging.info(f"{name}: {len(job_urls)} job URLs found ({len(all_links)} total links mapped)")
+    logging.info(f"{name}: {len(job_urls)} job URLs found ({len(all_links)} links on the rendered board)")
 
     if not job_urls:
         logging.warning(f"{name}: no job URLs matched after filtering")
@@ -392,8 +386,9 @@ def scrape_job_url(client: FirecrawlApp, url: str, company_name: str, company_id
             logging.warning(f"{company_name}: empty markdown for {url[:60]}")
             return None
 
-        if _is_invalid_posting(markdown):
-            logging.warning(f"{company_name}: not a real posting (shell/removed/filled) for {url[:60]}")
+        reason = _invalid_posting_reason(markdown)
+        if reason:
+            logging.warning(f"{company_name}: not a real posting (shell/removed/filled), {reason}, for {url}")
             return None
 
         jobposting = _extract_jobposting_jsonld(html)

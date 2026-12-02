@@ -7,7 +7,7 @@ import json
 import os
 import unittest
 
-from scraper.firecrawl import _is_invalid_posting, _strip_boilerplate_sections
+from scraper.firecrawl import _invalid_posting_reason, _is_invalid_posting, _strip_boilerplate_sections
 from scraper.payload import build_payload
 from scraper.salary import extract_salary
 
@@ -54,6 +54,12 @@ class TestBoilerplateSections(unittest.TestCase):
 
     def test_workday_error_page_is_invalid(self):
         self.assertTrue(_is_invalid_posting(WORKDAY_ERROR_PAGE))
+
+    def test_invalid_posting_reason_names_the_rule_and_text(self):
+        reason = _invalid_posting_reason(WORKDAY_ERROR_PAGE)
+        self.assertIn('matched "There are \\d+ error\\(s\\)"', reason)
+        self.assertIn("There are 1 error(s)", reason)
+        self.assertIsNone(_invalid_posting_reason(self.cleaned))
 
     def test_real_posting_is_not_invalid(self):
         self.assertFalse(_is_invalid_posting(self.cleaned))

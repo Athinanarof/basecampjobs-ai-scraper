@@ -22,9 +22,7 @@ RATE_LIMITED = "https://www.outsideinc.com/openings/"
 
 class FakeClient:
     def map_url(self, url, **kwargs):
-        if url == RATE_LIMITED:
-            raise RuntimeError("Rate Limit Exceeded")
-        return SimpleNamespace(links=PAGES[url])
+        raise AssertionError("discovery must use the rendered board, not map")
 
     def scrape_url(self, url, **kwargs):
         if url == RATE_LIMITED:
@@ -61,8 +59,7 @@ class DiscoverySummaryTest(unittest.TestCase):
 
     def test_pause_after_every_firecrawl_request(self, _client, _filter_new, sleep):
         self._run()
-        # YETI: map + fallback; REI: map; Outside: map + fallback (both failed).
-        self.assertEqual(sleep.call_count, 5)
+        self.assertEqual(sleep.call_count, 3)
         sleep.assert_called_with(firecrawl.FIRECRAWL_PAUSE_SECONDS)
 
 
