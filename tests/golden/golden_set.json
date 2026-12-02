@@ -33,7 +33,14 @@
      "lng": -75.7497,
      "quote": "Newark, Delaware"
     }
-   ]
+   ],
+   "salary": {
+    "min": 24.04,
+    "max": 30.02,
+    "period": "hour",
+    "currency": "USD",
+    "quote": "$24.04 - $30.02 per hour"
+   }
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -82,7 +89,14 @@
      "lng": -122.0308,
      "quote": "Santa Cruz, California"
     }
-   ]
+   ],
+   "salary": {
+    "min": 17.48,
+    "max": 19.8,
+    "period": "hour",
+    "currency": "USD",
+    "quote": "$17.48 - $19.80 per hour"
+   }
   },
   "expected": {
    "job_type": "Seasonal (part-time)",
@@ -127,11 +141,18 @@
      "state_name": "New York",
      "country_code": "US",
      "country_name": "United States",
-     "lat": 40.7376,
-     "lng": -73.6285,
+     "lat": 40.7506,
+     "lng": -73.6266,
      "quote": "Carle Place, New York"
     }
-   ]
+   ],
+   "salary": {
+    "min": 21.97,
+    "max": 26.35,
+    "period": "hour",
+    "currency": "USD",
+    "quote": "$21.97 - $26.35 per hour"
+   }
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -180,7 +201,14 @@
      "lng": -104.9903,
      "quote": "Denver, Colorado"
     }
-   ]
+   ],
+   "salary": {
+    "min": 125284.72,
+    "max": 156605.9,
+    "period": "year",
+    "currency": "USD",
+    "quote": "$125,284.72 - $156,605.90 per year"
+   }
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -225,11 +253,18 @@
      "state_name": "Maine",
      "country_code": "US",
      "country_name": "United States",
-     "lat": 43.6846,
-     "lng": -70.3496,
+     "lat": 43.6842,
+     "lng": -70.3467,
      "quote": "Westbrook, Maine"
     }
-   ]
+   ],
+   "salary": {
+    "min": 25.24,
+    "max": 31.58,
+    "period": "hour",
+    "currency": "USD",
+    "quote": "$25.24 - $31.58 per hour"
+   }
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -278,7 +313,14 @@
      "lng": -104.8214,
      "quote": "- Colorado Springs, Colorado"
     }
-   ]
+   ],
+   "salary": {
+    "min": 25.24,
+    "max": 31.58,
+    "period": "hour",
+    "currency": "USD",
+    "quote": "$25.24 - $31.58 per hour"
+   }
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -323,11 +365,18 @@
      "state_name": "Michigan",
      "country_code": "US",
      "country_name": "United States",
-     "lat": 42.8697,
+     "lat": 42.8719,
      "lng": -85.6441,
      "quote": "- Kentwood, Michigan"
     }
-   ]
+   ],
+   "salary": {
+    "min": 15.32,
+    "max": 17.36,
+    "period": "hour",
+    "currency": "USD",
+    "quote": "$15.32 - $17.36 per hour"
+   }
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -376,7 +425,14 @@
      "lng": -106.6504,
      "quote": "- Albuquerque, New Mexico"
     }
-   ]
+   ],
+   "salary": {
+    "min": 14.26,
+    "max": 16.14,
+    "period": "hour",
+    "currency": "USD",
+    "quote": "$14.26 - $16.14 per hour"
+   }
   },
   "expected": {
    "job_type": "Seasonal (part-time)",
@@ -421,11 +477,18 @@
      "state_name": "Arizona",
      "country_code": "US",
      "country_name": "United States",
-     "lat": 33.4353,
+     "lat": 33.4359,
      "lng": -112.3576,
      "quote": "- Goodyear, Arizona"
     }
-   ]
+   ],
+   "salary": {
+    "min": 17.84,
+    "max": 19.99,
+    "period": "hour",
+    "currency": "USD",
+    "quote": "$17.84 - $19.99 per hour"
+   }
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -474,7 +537,14 @@
      "lng": -122.3321,
      "quote": "- Seattle, Washington"
     }
-   ]
+   ],
+   "salary": {
+    "min": 85400,
+    "max": 136700,
+    "period": "year",
+    "currency": "USD",
+    "quote": "$85,400.00 - $136,700.00 per year"
+   }
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -523,7 +593,14 @@
      "lng": -122.3321,
      "quote": "- Seattle, Washington"
     }
-   ]
+   ],
+   "salary": {
+    "min": 125300,
+    "max": 212900,
+    "period": "year",
+    "currency": "USD",
+    "quote": "$125,300.00 - $212,900.00 per year"
+   }
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -572,7 +649,14 @@
      "lng": -122.3321,
      "quote": "- Seattle, Washington"
     }
-   ]
+   ],
+   "salary": {
+    "min": 125300,
+    "max": 212900,
+    "period": "year",
+    "currency": "USD",
+    "quote": "$125,300.00 - $212,900.00 per year"
+   }
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -617,11 +701,18 @@
      "state_name": "Arizona",
      "country_code": "US",
      "country_name": "United States",
-     "lat": 33.4357,
-     "lng": -112.3576,
+     "lat": 33.4358,
+     "lng": -112.3578,
      "quote": "- Goodyear, Arizona"
     }
-   ]
+   ],
+   "salary": {
+    "min": 23.32,
+    "max": 26.44,
+    "period": "hour",
+    "currency": "USD",
+    "quote": "$23.32 - $26.44 per hour"
+   }
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -670,7 +761,14 @@
      "lng": -118.4517,
      "quote": "- Marina Del Rey, California"
     }
-   ]
+   ],
+   "salary": {
+    "min": 17.48,
+    "max": 19.79,
+    "period": "hour",
+    "currency": "USD",
+    "quote": "$17.48 - $19.79 per hour"
+   }
   },
   "expected": {
    "job_type": "Part-time (year-round)",
@@ -719,7 +817,14 @@
      "lng": -117.426,
      "quote": "- Spokane, Washington"
     }
-   ]
+   ],
+   "salary": {
+    "min": 87087.73,
+    "max": 108909.74,
+    "period": "year",
+    "currency": "USD",
+    "quote": "$87,087.73 - $108,909.74 per year"
+   }
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -764,11 +869,18 @@
      "state_name": "California",
      "country_code": "US",
      "country_name": "United States",
-     "lat": 37.9158,
-     "lng": -122.5245,
+     "lat": 37.9251,
+     "lng": -122.5227,
      "quote": "- Corte Madera, California"
     }
-   ]
+   ],
+   "salary": {
+    "min": 19.46,
+    "max": 22.05,
+    "period": "hour",
+    "currency": "USD",
+    "quote": "$19.46 - $22.05 per hour"
+   }
   },
   "expected": {
    "job_type": "Seasonal (part-time)",
@@ -817,7 +929,14 @@
      "lng": -86.7828,
      "quote": "- Brentwood, Tennessee"
     }
-   ]
+   ],
+   "salary": {
+    "min": 14.26,
+    "max": 16.14,
+    "period": "hour",
+    "currency": "USD",
+    "quote": "$14.26 - $16.14 per hour"
+   }
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -866,7 +985,14 @@
      "lng": -113.5684,
      "quote": "- St George, Utah"
     }
-   ]
+   ],
+   "salary": {
+    "min": 20.9,
+    "max": 26.09,
+    "period": "hour",
+    "currency": "USD",
+    "quote": "$20.90 - $26.09 per hour"
+   }
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -911,11 +1037,18 @@
      "state_name": "Oregon",
      "country_code": "US",
      "country_name": "United States",
-     "lat": 45.4317,
-     "lng": -122.7717,
+     "lat": 45.4312,
+     "lng": -122.7715,
      "quote": "- Tigard, Oregon"
     }
-   ]
+   ],
+   "salary": {
+    "min": 20.87,
+    "max": 25.03,
+    "period": "hour",
+    "currency": "USD",
+    "quote": "$20.87 - $25.03 per hour"
+   }
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -964,7 +1097,14 @@
      "lng": -122.3321,
      "quote": "- Seattle, Washington"
     }
-   ]
+   ],
+   "salary": {
+    "min": 98300,
+    "max": 157400,
+    "period": "year",
+    "currency": "USD",
+    "quote": "$98,300.00 - $157,400.00 per year"
+   }
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -1010,10 +1150,17 @@
      "country_code": "US",
      "country_name": "United States",
      "lat": 34.1808,
-     "lng": -118.3089,
+     "lng": -118.30897,
      "quote": "- Burbank, California"
     }
-   ]
+   ],
+   "salary": {
+    "min": 19.19,
+    "max": 21.77,
+    "period": "hour",
+    "currency": "USD",
+    "quote": "$19.19 - $21.77 per hour"
+   }
   },
   "expected": {
    "job_type": "Seasonal (part-time)",
@@ -1062,7 +1209,14 @@
      "lng": -96.33441,
      "quote": "- College Station, Texas"
     }
-   ]
+   ],
+   "salary": {
+    "min": 14.26,
+    "max": 16.14,
+    "period": "hour",
+    "currency": "USD",
+    "quote": "$14.26 - $16.14 per hour"
+   }
   },
   "expected": {
    "job_type": "Seasonal (part-time)",
@@ -1111,7 +1265,14 @@
      "lng": -113.56842,
      "quote": "- St George, Utah"
     }
-   ]
+   ],
+   "salary": {
+    "min": 20.9,
+    "max": 26.09,
+    "period": "hour",
+    "currency": "USD",
+    "quote": "$20.90 - $26.09 per hour"
+   }
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -1156,11 +1317,18 @@
      "state_name": "Massachusetts",
      "country_code": "US",
      "country_name": "United States",
-     "lat": 42.5251,
-     "lng": -71.0789,
+     "lat": 42.5246,
+     "lng": -71.0788,
      "quote": "- Reading, Massachusetts"
     }
-   ]
+   ],
+   "salary": {
+    "min": 18.4,
+    "max": 20.83,
+    "period": "hour",
+    "currency": "USD",
+    "quote": "$18.40 - $20.83 per hour"
+   }
   },
   "expected": {
    "job_type": "Seasonal (part-time)",
@@ -1209,7 +1377,14 @@
      "lng": -71.4162,
      "quote": "- Framingham, Massachusetts"
     }
-   ]
+   ],
+   "salary": {
+    "min": 18.4,
+    "max": 20.83,
+    "period": "hour",
+    "currency": "USD",
+    "quote": "$18.40 - $20.83 per hour"
+   }
   },
   "expected": {
    "job_type": "Seasonal (part-time)",
@@ -1254,11 +1429,18 @@
      "state_name": "Utah",
      "country_code": "US",
      "country_name": "United States",
-     "lat": 40.5729,
-     "lng": -111.8623,
+     "lat": 40.5765,
+     "lng": -111.8625,
      "quote": "- Sandy, Utah"
     }
-   ]
+   ],
+   "salary": {
+    "min": 18.31,
+    "max": 21.96,
+    "period": "hour",
+    "currency": "USD",
+    "quote": "$18.31 - $21.96 per hour"
+   }
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -1303,11 +1485,18 @@
      "state_name": "Minnesota",
      "country_code": "US",
      "country_name": "United States",
-     "lat": 45.0986,
-     "lng": -93.4555,
+     "lat": 45.0726,
+     "lng": -93.4558,
      "quote": "- Maple Grove, Minnesota"
     }
-   ]
+   ],
+   "salary": {
+    "min": 18.01,
+    "max": 20.43,
+    "period": "hour",
+    "currency": "USD",
+    "quote": "$18.01 - $20.43 per hour"
+   }
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -1352,11 +1541,18 @@
      "state_name": "Missouri",
      "country_code": "US",
      "country_name": "United States",
-     "lat": 38.6636,
-     "lng": -90.5771,
+     "lat": 38.6639,
+     "lng": -90.6166,
      "quote": "- Chesterfield, Missouri"
     }
-   ]
+   ],
+   "salary": {
+    "min": 15.32,
+    "max": 17.36,
+    "period": "hour",
+    "currency": "USD",
+    "quote": "$15.32 - $17.36 per hour"
+   }
   },
   "expected": {
    "job_type": "Seasonal (part-time)",
@@ -1401,11 +1597,18 @@
      "state_name": "Montana",
      "country_code": "US",
      "country_name": "United States",
-     "lat": 48.1958,
-     "lng": -114.312,
+     "lat": 48.1953,
+     "lng": -114.3103,
      "quote": "- Kalispell, Montana"
     }
-   ]
+   ],
+   "salary": {
+    "min": 19.31,
+    "max": 21.96,
+    "period": "hour",
+    "currency": "USD",
+    "quote": "$19.31 - $21.96 per hour"
+   }
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -1451,10 +1654,17 @@
      "country_code": "US",
      "country_name": "United States",
      "lat": 38.8476,
-     "lng": -77.1301,
+     "lng": -77.1338,
      "quote": "- Bailey's Crossroads, Virginia"
     }
-   ]
+   ],
+   "salary": {
+    "min": 18.4,
+    "max": 20.83,
+    "period": "hour",
+    "currency": "USD",
+    "quote": "$18.40 - $20.83 per hour"
+   }
   },
   "expected": {
    "job_type": "Seasonal (part-time)",
@@ -1503,7 +1713,14 @@
      "lng": -98.4936,
      "quote": "- San Antonio, Texas"
     }
-   ]
+   ],
+   "salary": {
+    "min": 14.26,
+    "max": 16.14,
+    "period": "hour",
+    "currency": "USD",
+    "quote": "$14.26 - $16.14 per hour"
+   }
   },
   "expected": {
    "job_type": "Seasonal (part-time)",
@@ -1548,11 +1765,18 @@
      "state_name": "Ohio",
      "country_code": "US",
      "country_name": "United States",
-     "lat": 41.4646,
-     "lng": -81.4848,
+     "lat": 41.4642,
+     "lng": -81.5095,
      "quote": "- Beachwood, Ohio"
     }
-   ]
+   ],
+   "salary": {
+    "min": 25.24,
+    "max": 31.58,
+    "period": "hour",
+    "currency": "USD",
+    "quote": "$25.24 - $31.58 per hour"
+   }
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -1601,7 +1825,14 @@
      "lng": -122.2015,
      "quote": "- Bellevue, Washington"
     }
-   ]
+   ],
+   "salary": {
+    "min": 30.29,
+    "max": 37.89,
+    "period": "hour",
+    "currency": "USD",
+    "quote": "$30.29 - $37.89 per hour"
+   }
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -1647,10 +1878,17 @@
      "country_code": "US",
      "country_name": "United States",
      "lat": 43.6834,
-     "lng": -70.3964,
+     "lng": -70.3669,
      "quote": "- Westbrook, Maine"
     }
-   ]
+   ],
+   "salary": {
+    "min": 25.24,
+    "max": 31.58,
+    "period": "hour",
+    "currency": "USD",
+    "quote": "$25.24 - $31.58 per hour"
+   }
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -1695,11 +1933,18 @@
      "state_name": "New Hampshire",
      "country_code": "US",
      "country_name": "United States",
-     "lat": 44.0536,
-     "lng": -71.1218,
+     "lat": 44.057,
+     "lng": -71.121,
      "quote": "- North Conway, New Hampshire"
     }
-   ]
+   ],
+   "salary": {
+    "min": 81034.1,
+    "max": 101287.06,
+    "period": "year",
+    "currency": "USD",
+    "quote": "$81,034.10 - $101,287.06 per year"
+   }
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -1744,11 +1989,18 @@
      "state_name": "Colorado",
      "country_code": "US",
      "country_name": "United States",
-     "lat": 40.01499,
-     "lng": -105.27055,
+     "lat": 40.014986,
+     "lng": -105.270546,
      "quote": "Boulder, Colorado"
     }
-   ]
+   ],
+   "salary": {
+    "min": 28.77,
+    "max": 36.0,
+    "period": "hour",
+    "currency": "USD",
+    "quote": "$28.77 - $36.00 per hour"
+   }
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -1793,11 +2045,18 @@
      "state_name": "Colorado",
      "country_code": "US",
      "country_name": "United States",
-     "lat": 39.6264,
-     "lng": -106.0439,
+     "lat": 39.6269,
+     "lng": -106.0433,
      "quote": "Dillon, Colorado"
     }
-   ]
+   ],
+   "salary": {
+    "min": 19.4,
+    "max": 20.83,
+    "period": "hour",
+    "currency": "USD",
+    "quote": "$19.40 - $20.83 per hour"
+   }
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -1837,7 +2096,7 @@
     "time left to apply": "End Date: November 4, 2026 (6 days left to apply)",
     "job requisition id": "JOB-REQ-11903"
    },
-   "employment_type": "seasonal-part-time",
+   "employment_type": "seasonal",
    "remote_status": "onsite",
    "is_outdoor_industry": true,
    "is_remote_considered": false,
@@ -1852,7 +2111,14 @@
      "lng": -119.496,
      "quote": "Kelowna, B.C. Canada Store"
     }
-   ]
+   ],
+   "salary": {
+    "min": 20.4,
+    "max": 22.4,
+    "period": "hour",
+    "currency": "CAD",
+    "quote": "$20.40-$22.40 CAD per hour"
+   }
   },
   "expected": {
    "job_type": "Seasonal (part-time)",
@@ -1892,7 +2158,7 @@
     "time left to apply": "End Date: October 31, 2026 (2 days left to apply)",
     "job requisition id": "JOB-REQ-11899"
    },
-   "employment_type": "seasonal-part-time",
+   "employment_type": "seasonal",
    "remote_status": "onsite",
    "is_outdoor_industry": true,
    "is_remote_considered": false,
@@ -1904,10 +2170,17 @@
      "country_code": "US",
      "country_name": "United States",
      "lat": 41.8917,
-     "lng": -87.6243,
+     "lng": -87.6245,
      "quote": "Chicago Mag Mile, IL Store"
     }
-   ]
+   ],
+   "salary": {
+    "min": 20.75,
+    "max": 22.75,
+    "period": "hour",
+    "currency": "USD",
+    "quote": "$20.75-$22.75 USD per hour"
+   }
   },
   "expected": {
    "job_type": "Seasonal (part-time)",
@@ -1961,7 +2234,14 @@
      "lng": -119.229,
      "quote": "Ventura, CA (Hybrid)"
     }
-   ]
+   ],
+   "salary": {
+    "min": 102200,
+    "max": 109900,
+    "period": "year",
+    "currency": "USD",
+    "quote": "Target Hiring Range: $102,200-$109,900 USD Annual"
+   }
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -2011,11 +2291,18 @@
      "state_name": "California",
      "country_code": "US",
      "country_name": "United States",
-     "lat": 34.274649,
-     "lng": -119.229027,
+     "lat": 34.274647,
+     "lng": -119.229021,
      "quote": "Location: Ventura, CA (Hybrid)"
     }
-   ]
+   ],
+   "salary": {
+    "min": 99500,
+    "max": 111500,
+    "period": "year",
+    "currency": "USD",
+    "quote": "**Hiring range**: $99,500 - $111,500 USD Annual At Patagonia, pay ranges are assigned to a job based on the location specific market median of similar jobs, according to 3rd party salary benchmark surveys. Individual pay within that range can vary for several reasons including skills/capabilities, experience, and available budget."
+   }
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -2066,11 +2353,18 @@
      "state_name": "California",
      "country_code": "US",
      "country_name": "United States",
-     "lat": 34.274649,
-     "lng": -119.229027,
+     "lat": 34.274647,
+     "lng": -119.229021,
      "quote": "Location: Fletcher Chouinard Designs, Ventura CA Store"
     }
-   ]
+   ],
+   "salary": {
+    "min": 25.9,
+    "max": 27.9,
+    "period": "hour",
+    "currency": "USD",
+    "quote": "**Pay Range:** $25.90-$27.90 per hour"
+   }
   },
   "expected": {
    "job_type": "Seasonal (part-time)",
@@ -2120,11 +2414,18 @@
      "state_name": "California",
      "country_code": "US",
      "country_name": "United States",
-     "lat": 34.274649,
-     "lng": -119.229027,
-     "quote": "Ventura, CA (Hybrid)"
+     "lat": 34.274647,
+     "lng": -119.229021,
+     "quote": "Location: Ventura, CA (Hybrid)"
     }
-   ]
+   ],
+   "salary": {
+    "min": 114900,
+    "max": 128800,
+    "period": "year",
+    "currency": "USD",
+    "quote": "Hiring Range: $114,900 - $128,800 USD Annual"
+   }
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -2174,8 +2475,8 @@
      "state_name": "Nevada",
      "country_code": "US",
      "country_name": "United States",
-     "lat": 39.5296,
-     "lng": -119.8138,
+     "lat": 39.529631,
+     "lng": -119.813803,
      "quote": "Location: Reno, NV or Verdi, NV, On-site"
     },
     {
@@ -2184,11 +2485,18 @@
      "state_name": "Nevada",
      "country_code": "US",
      "country_name": "United States",
-     "lat": 39.5521,
-     "lng": -119.9991,
+     "lat": 39.573,
+     "lng": -119.993,
      "quote": "Location: Reno, NV or Verdi, NV, On-site"
     }
-   ]
+   ],
+   "salary": {
+    "min": 22.05,
+    "max": 22.05,
+    "period": "hour",
+    "currency": "USD",
+    "quote": "Hiring Rate: $22.05 (day) or $24.05 (swing)"
+   }
   },
   "expected": {
    "job_type": "Seasonal (full-time)",
@@ -2238,11 +2546,18 @@
      "state_name": "Nevada",
      "country_code": "US",
      "country_name": "United States",
-     "lat": 39.5296,
-     "lng": -119.8138,
+     "lat": 39.529631,
+     "lng": -119.813803,
      "quote": "Location: Reno, Nevada"
     }
-   ]
+   ],
+   "salary": {
+    "min": 24.5,
+    "max": 24.5,
+    "period": "hour",
+    "currency": "USD",
+    "quote": "Compensation: $24.50"
+   }
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -2283,7 +2598,7 @@
    },
    "employment_type": null,
    "remote_status": "hybrid",
-   "is_outdoor_industry": true,
+   "is_outdoor_industry": false,
    "is_remote_considered": true,
    "locations": [
     {
@@ -2292,11 +2607,18 @@
      "state_name": "Nevada",
      "country_code": "US",
      "country_name": "United States",
-     "lat": 39.529633,
-     "lng": -119.813803,
-     "quote": "Location:Reno, NV"
+     "lat": 39.5296,
+     "lng": -119.8138,
+     "quote": "Reno, NV"
     }
-   ]
+   ],
+   "salary": {
+    "min": 26,
+    "max": 26,
+    "period": "hour",
+    "currency": "USD",
+    "quote": "$26.00 Hourly"
+   }
   },
   "expected": {
    "job_type": "Part-time (year-round)",
@@ -2337,7 +2659,7 @@
    },
    "employment_type": null,
    "remote_status": "onsite",
-   "is_outdoor_industry": true,
+   "is_outdoor_industry": false,
    "is_remote_considered": false,
    "locations": [
     {
@@ -2346,11 +2668,18 @@
      "state_name": "Nevada",
      "country_code": "US",
      "country_name": "United States",
-     "lat": 39.529633,
-     "lng": -119.813803,
+     "lat": 39.5296,
+     "lng": -119.8138,
      "quote": "Onsite — Reno, NV (Reno Distribution Center)"
     }
-   ]
+   ],
+   "salary": {
+    "min": 140960,
+    "max": 165500,
+    "period": "year",
+    "currency": "USD",
+    "quote": "Reno Hiring Range — $140,960 - $165,500 USD Annual"
+   }
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -2391,7 +2720,7 @@
    },
    "employment_type": null,
    "remote_status": "hybrid",
-   "is_outdoor_industry": true,
+   "is_outdoor_industry": false,
    "is_remote_considered": true,
    "locations": [
     {
@@ -2400,11 +2729,18 @@
      "state_name": "California",
      "country_code": "US",
      "country_name": "United States",
-     "lat": 34.274644,
-     "lng": -119.229028,
+     "lat": 34.2746,
+     "lng": -119.229,
      "quote": "Ventura, CA (Hybrid)"
     }
-   ]
+   ],
+   "salary": {
+    "min": 125000,
+    "max": 135000,
+    "period": "year",
+    "currency": "USD",
+    "quote": "Hiring range: $125,000 - $135,000 USD Annual"
+   }
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -2445,7 +2781,7 @@
    },
    "employment_type": null,
    "remote_status": "onsite",
-   "is_outdoor_industry": true,
+   "is_outdoor_industry": false,
    "is_remote_considered": false,
    "locations": [
     {
@@ -2454,11 +2790,18 @@
      "state_name": "Nevada",
      "country_code": "US",
      "country_name": "United States",
-     "lat": 39.529633,
-     "lng": -119.813803,
+     "lat": 39.5296,
+     "lng": -119.8138,
      "quote": "Reno, NV (Onsite)"
     }
-   ]
+   ],
+   "salary": {
+    "min": 66000,
+    "max": 74000,
+    "period": "year",
+    "currency": "USD",
+    "quote": "$66,000 to $74,000 USD Annual"
+   }
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -2499,7 +2842,7 @@
    },
    "employment_type": null,
    "remote_status": "hybrid",
-   "is_outdoor_industry": true,
+   "is_outdoor_industry": false,
    "is_remote_considered": true,
    "locations": [
     {
@@ -2508,11 +2851,18 @@
      "state_name": "California",
      "country_code": "US",
      "country_name": "United States",
-     "lat": 34.274644,
-     "lng": -119.229028,
+     "lat": 34.2746,
+     "lng": -119.229,
      "quote": "Ventura, CA (Hybrid)"
     }
-   ]
+   ],
+   "salary": {
+    "min": 110000,
+    "max": 115000,
+    "period": "year",
+    "currency": "USD",
+    "quote": "Hiring Range: $110,000-$115,000 USD Annual"
+   }
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -2562,11 +2912,18 @@
      "state_name": "California",
      "country_code": "US",
      "country_name": "United States",
-     "lat": 34.2805,
-     "lng": -119.2921,
+     "lat": 34.274648,
+     "lng": -119.229028,
      "quote": "Ventura, CA (Hybrid)"
     }
-   ]
+   ],
+   "salary": {
+    "min": 118800,
+    "max": 135000,
+    "period": "year",
+    "currency": "USD",
+    "quote": "Hiring Range: $118,800 - $135,000 USD Annual"
+   }
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -2616,11 +2973,18 @@
      "state_name": "California",
      "country_code": "US",
      "country_name": "United States",
-     "lat": 34.2805,
-     "lng": -119.2921,
+     "lat": 34.274648,
+     "lng": -119.229028,
      "quote": "Ventura, CA (Hybrid)"
     }
-   ]
+   ],
+   "salary": {
+    "min": 102000,
+    "max": 111000,
+    "period": "year",
+    "currency": "USD",
+    "quote": "Hiring Range: $102,000 - $111,000 USD Annual"
+   }
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -2670,11 +3034,18 @@
      "state_name": "California",
      "country_code": "US",
      "country_name": "United States",
-     "lat": 34.2805,
-     "lng": -119.2921,
+     "lat": 34.274648,
+     "lng": -119.229028,
      "quote": "Ventura, CA - Hybrid"
     }
-   ]
+   ],
+   "salary": {
+    "min": 148500,
+    "max": 165000,
+    "period": "year",
+    "currency": "USD",
+    "quote": "$148,500-165,000 USD Annual"
+   }
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -2724,11 +3095,18 @@
      "state_name": "California",
      "country_code": "US",
      "country_name": "United States",
-     "lat": 34.2805,
-     "lng": -119.2921,
+     "lat": 34.274648,
+     "lng": -119.229028,
      "quote": "Ventura, CA(Hybrid)"
     }
-   ]
+   ],
+   "salary": {
+    "min": 150000,
+    "max": 160000,
+    "period": "year",
+    "currency": "USD",
+    "quote": "Hiring range:$150,000 - $160,000 USD Annual"
+   }
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -2778,9 +3156,9 @@
      "state_name": "California",
      "country_code": "US",
      "country_name": "United States",
-     "lat": 34.2805,
-     "lng": -119.2921,
-     "quote": "Ventura, CA or Reno, NV (Hybrid)"
+     "lat": 34.274648,
+     "lng": -119.229028,
+     "quote": "Ventura, CA"
     },
     {
      "city": "Reno",
@@ -2788,11 +3166,18 @@
      "state_name": "Nevada",
      "country_code": "US",
      "country_name": "United States",
-     "lat": 39.5296,
-     "lng": -119.8138,
-     "quote": "Ventura, CA or Reno, NV (Hybrid)"
+     "lat": 39.529633,
+     "lng": -119.813803,
+     "quote": "Reno, NV"
     }
-   ]
+   ],
+   "salary": {
+    "min": 155000,
+    "max": 175000,
+    "period": "year",
+    "currency": "USD",
+    "quote": "Hiring Range: $155,000 - $175,000USDAnnual"
+   }
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -2846,7 +3231,14 @@
      "lng": -119.229,
      "quote": "Location: Ventura, CA"
     }
-   ]
+   ],
+   "salary": {
+    "min": 25.9,
+    "max": 26.9,
+    "period": "hour",
+    "currency": "USD",
+    "quote": "$25.90 - $26.90 USD per hour"
+   }
   },
   "expected": {
    "job_type": "Seasonal (part-time)",
@@ -2875,7 +3267,7 @@
     "region": "UT",
     "country": null
    },
-   "raw_description": "## Del Dia Studio Production Coordinator\n\nWest Valley City, UT\n\nFull Time\n\neCommerce\n\nEntry Level\n\nAbout Cotopaxi:\n\nWe make adventure travel gear to empower people to see the world and make it better. As a Certified B Corporation, our Gear for GoodⓇ promise drives everything we do - from ethical and sustainable sourcing to products built to last and create lasting change. Through the Cotopaxi Foundation, we dedicate 1% of our revenue to nonprofits that fight poverty and support communities in need. So far, we’ve helped more than 4.25 million people experiencing extreme poverty - and we’re just getting started.\n\nOur team is full of passionate, curious, and mission-driven people who love adventure and believe business can be a force for good. Whether you’re working from a retail shop, our Salt Lake City HQ, your home, or your van in the woods, you’ll find connection, collaboration, and a shared drive to make a difference.\n\nJob Overview (What This Role Is All About):\n\nCotopaxi is looking for a creative, technically curious, and highly organized Del Día Choice Production Coordinator to help bring our one-of-a-kind Del Día products to life online. This hands-on role sits at the intersection of studio photography, emerging technology, and eCommerce, creating high-quality, catalog-ready product imagery through a combination of traditional photography, technology-powered rendering, and image-generation tools.\n\nYou’ll work within established production workflows while also helping us test new tools, refine processes, and find smarter ways to create accurate, consistent, and brand-right imagery at scale. The ideal candidate has a strong visual eye, enjoys experimenting with technology, and thrives in a fast-paced, high-volume environment where creative problem-solving and operational precision go hand in hand. This is an in-person role based at Cotopaxi’s Distribution Center, five days per week.\n\nJob Responsibilities (How You’ll Make An Impact):\n\n- Create high-quality, catalog-ready Del Día Choice product imagery using traditional photography, technology-powered rendering, and image-generation tools.\n- Capture source photography and product references, including product setup, lighting, tethered capture, and standardized compositions.\n- Develop, test, and refine technology-assisted image workflows, including prompt development, source-image preparation, editing, and output validation.\n- Review and edit photographed and rendered assets to ensure product accuracy, color fidelity, construction details, realism, and brand consistency.\n- Follow established production workflows, style guides, quality standards, and file-management practices to prepare accurate assets for publication.\n- Manage daily production priorities and deliverables while meeting established quality, volume, and time-to-site expectations.\n- Monitor production workflows, identify inefficiencies or bottlenecks, and recommend improvements that increase quality, consistency, and efficiency.\n- Test and evaluate emerging imaging, rendering, editing, and automation technologies and help integrate useful tools into production workflows.\n- Document and maintain repeatable workflows and SOPs as the Del Día Choice program and supporting technologies evolve.\n- Collaborate with eCommerce, Creative, Merchandising, and Distribution Center teams to improve product imagery and scale Del Día Choice production.\n\nThe Ideal Candidate (What You’ll Bring to the Role):\n\n- 1–3 years of studio photography, product photography, digital imaging, or related production experience, ideally in a high-volume or workflow-driven environment.\n- High school diploma or equivalent required; degree or formal education in photography, digital media, graphic design, or a related field preferred.\n- A photography, digital imaging, rendering, or related portfolio demonstrating strong visual judgment and technical ability.\n- A strong visual eye and ability to assess imagery for product accuracy, realism, color, consistency, and brand alignment.\n- Working knowledge of Adobe Creative Cloud, particularly Photoshop and Lightroom, and comfort working in a macOS environment.\n- Familiarity with DSLR or mirrorless cameras, studio lighting, and tethered photography.\n- Experience with technology-powered image generation, product rendering, or AI-assisted editing is a plus; demonstrated curiosity and aptitude for quickly learning emerging tools is equally important.\n- Comfort experimenting with new technology, testing workflows, and working through ambiguity while maintaining high standards for quality and accuracy.\n- Strong organizational skills and attention to detail, with the ability to manage multiple priorities and work toward production, quality, and turnaround goals.\n- A process-oriented mindset with the ability to identify inefficiencies, troubleshoot challenges, and develop repeatable workflows and documentation.\n- Strong communication and collaboration skills, with the ability to work effectively across eCommerce, Creative, Merchandising, and Distribution Center teams.\n- Ability to lift up to 50 lbs. and work on-site at Cotopaxi’s Distribution Center five days per week.\n\nJob Benefits (Your Perks):\n\nAt Cotopaxi, we care deeply about our people. Our team is at the heart of everything we do, and we’re proud to invest in their growth, well-being, and success. We prioritize fair wages, meaningful benefits, and an employee experience that supports balance, belonging, and purpose - inside and outside of work.\n\nHere is a snapshot of the benefits we provide:\n\nHealth Benefits:\n\n- Medical, dental and vision benefits with HSA, FSA, and DCSA options.\n- Company-paid basic life insurance with the option to purchase additional coverage.\n- Voluntary short-term and long-term disability coverage.\n- Voluntary accident and critical illness insurance.\n- Company-paid employee assistance program.\n\nWellness Benefits:\n\n- Company-paid volunteer time.\n- 401(k) plan with employer match.\n- Paid time off, sick time, and company holidays.\n\nUniquely Us:\n\n- Enjoy deep product discounts with 60% off Cotopaxi gear - perfect for living out your next adventure in style.\n- Gear up for the outdoors with exclusive discounts from partner outdoor and lifestyle brands.\n- Grow personally and professionally through thoughtfully curated learning and development opportunities.\n- Stay connected and celebrate often with regular in-person and virtual events that bring our team together, no matter where you work.\n- Be part of a vibrant, values-driven culture that champions purpose, performance, and belonging in everything we do.\n\nPlease note, our hiring ranges are determined and built from market pay data. In determining the specific compensation for this position, we comply with all local, state, and federal laws.\n\nWe’re on a mission to Do Good - for people and the planet - and we know that starts with our team. Cotopaxi is proud to be a brand that celebrates every person for who they are and what they bring to the table. No matter your background, age, race, gender, ability, or faith - you belong here.\n\nYou don’t have to come from the outdoor industry to make an impact with us. We value curiosity, compassion, and the courage to collaborate openly. So tell us your story - how your journey has shaped you and how you’d like to help Cotopaxi Do Good. We can’t wait to meet you.\n\nCotopaxi participates in E-Verify and will provide the federal government with your Form I-9 information to confirm that you are authorized to work in the U.S.",
+   "raw_description": "## Del Dia Studio Production Coordinator\n\nWest Valley City, UT\n\nFull Time\n\neCommerce\n\nEntry Level\n\nAbout Cotopaxi:\n\nWe make adventure travel gear to empower people to see the world and make it better. As a Certified B Corporation, our Gear for GoodⓇ promise drives everything we do - from ethical and sustainable sourcing to products built to last and create lasting change. Through the Cotopaxi Foundation, we dedicate 1% of our revenue to nonprofits that fight poverty and support communities in need. So far, we’ve helped more than 4.25 million people experiencing extreme poverty - and we’re just getting started.\n\nOur team is full of passionate, curious, and mission-driven people who love adventure and believe business can be a force for good. Whether you’re working from a retail shop, our Salt Lake City HQ, your home, or your van in the woods, you’ll find connection, collaboration, and a shared drive to make a difference.\n\nJob Overview (What This Role Is All About):\n\nCotopaxi is looking for a creative, technically curious, and highly organized Del Día Choice Production Coordinator to help bring our one-of-a-kind Del Día products to life online. This hands-on role sits at the intersection of studio photography, emerging technology, and eCommerce, creating high-quality, catalog-ready product imagery through a combination of traditional photography, technology-powered rendering, and image-generation tools.\n\nYou’ll work within established production workflows while also helping us test new tools, refine processes, and find smarter ways to create accurate, consistent, and brand-right imagery at scale. The ideal candidate has a strong visual eye, enjoys experimenting with technology, and thrives in a fast-paced, high-volume environment where creative problem-solving and operational precision go hand in hand. This is an in-person role based at Cotopaxi’s Distribution Center, five days per week.\n\nJob Responsibilities (How You’ll Make An Impact):\n\n- Create high-quality, catalog-ready Del Día Choice product imagery using traditional photography, technology-powered rendering, and image-generation tools.\n- Capture source photography and product references, including product setup, lighting, tethered capture, and standardized compositions.\n- Develop, test, and refine technology-assisted image workflows, including prompt development, source-image preparation, editing, and output validation.\n- Review and edit photographed and rendered assets to ensure product accuracy, color fidelity, construction details, realism, and brand consistency.\n- Follow established production workflows, style guides, quality standards, and file-management practices to prepare accurate assets for publication.\n- Manage daily production priorities and deliverables while meeting established quality, volume, and time-to-site expectations.\n- Monitor production workflows, identify inefficiencies or bottlenecks, and recommend improvements that increase quality, consistency, and efficiency.\n- Test and evaluate emerging imaging, rendering, editing, and automation technologies and help integrate useful tools into production workflows.\n- Document and maintain repeatable workflows and SOPs as the Del Día Choice program and supporting technologies evolve.\n- Collaborate with eCommerce, Creative, Merchandising, and Distribution Center teams to improve product imagery and scale Del Día Choice production.\n\nThe Ideal Candidate (What You’ll Bring to the Role):\n\n- 1–3 years of studio photography, product photography, digital imaging, or related production experience, ideally in a high-volume or workflow-driven environment.\n- High school diploma or equivalent required; degree or formal education in photography, digital media, graphic design, or a related field preferred.\n- A photography, digital imaging, rendering, or related portfolio demonstrating strong visual judgment and technical ability.\n- A strong visual eye and ability to assess imagery for product accuracy, realism, color, consistency, and brand alignment.\n- Working knowledge of Adobe Creative Cloud, particularly Photoshop and Lightroom, and comfort working in a macOS environment.\n- Familiarity with DSLR or mirrorless cameras, studio lighting, and tethered photography.\n- Experience with technology-powered image generation, product rendering, or AI-assisted editing is a plus; demonstrated curiosity and aptitude for quickly learning emerging tools is equally important.\n- Comfort experimenting with new technology, testing workflows, and working through ambiguity while maintaining high standards for quality and accuracy.\n- Strong organizational skills and attention to detail, with the ability to manage multiple priorities and work toward production, quality, and turnaround goals.\n- A process-oriented mindset with the ability to identify inefficiencies, troubleshoot challenges, and develop repeatable workflows and documentation.\n- Strong communication and collaboration skills, with the ability to work effectively across eCommerce, Creative, Merchandising, and Distribution Center teams.\n- Ability to lift up to 50 lbs. and work on-site at Cotopaxi’s Distribution Center five days per week.\n\nJob Benefits (Your Perks):\n\nAt Cotopaxi, we care deeply about our people. Our team is at the heart of everything we do, and we’re proud to invest in their growth, well-being, and success. We prioritize fair wages, meaningful benefits, and an employee experience that supports balance, belonging, and purpose - inside and outside of work.\n\nHere is a snapshot of the benefits we provide:\n\nHealth Benefits:\n\n- Medical, dental and vision benefits with HSA, FSA, and DCSA options.\n- Company-paid basic life insurance with the option to purchase additional coverage.\n- Voluntary short-term and long-term disability coverage.\n- Voluntary accident and critical illness insurance.\n- Company-paid employee assistance program.\n\nWellness Benefits:\n\n- Company-paid volunteer time.\n- 401(k) plan with employer match.\n- Paid time off, sick time, and company holidays.\n\nUniquely Us:\n\n- Enjoy deep product discounts with 60% off Cotopaxi gear - perfect for living out your next adventure in style.\n- Gear up for the outdoors with exclusive discounts from partner outdoor and lifestyle brands.\n- Grow personally and professionally through thoughtfully curated learning and development opportunities.\n- Stay connected and celebrate often with regular in-person and virtual events that bring our team together, no matter where you work.\n- Be part of a vibrant, values-driven culture that champions purpose, performance, and belonging in everything we do.\n\nPlease note, our hiring ranges are determined and built from market pay data. In determining the specific compensation for this position, we comply with all local, state, and federal laws.\n\nWe’re on a mission to Do Good - for people and the planet - and we know that starts with our team. Cotopaxi is proud to be a brand that celebrates every person for who they are and what they bring to the table. No matter your background, age, race, gender, ability, or faith - you belong here.\n\nYou don’t have to come from the outdoor industry to make an impact with us. We value curiosity, compassion, and the courage to collaborate openly. So tell us your story - how your journey has shaped you and how you’d like to help Cotopaxi Do Good. We can’t wait to meet you.\n\nCotopaxi participates in E-Verify and will provide the federal government with your Form I-9 information to confirm that you are authorized to work in the U.S.\n\nJob Compensation: $20.40/hour",
    "raw_employment_type": "FULL_TIME",
    "raw_valid_through": "2027-01-07",
    "raw_experience": "Entry Level",
@@ -2898,10 +3290,17 @@
      "country_code": "US",
      "country_name": "United States",
      "lat": 40.6916,
-     "lng": -112.001,
+     "lng": -112.0011,
      "quote": "West Valley City, UT"
     }
-   ]
+   ],
+   "salary": {
+    "min": 20.4,
+    "max": 20.4,
+    "period": "hour",
+    "currency": "USD",
+    "quote": "Job Compensation: $20.40/hour"
+   }
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -2930,7 +3329,7 @@
     "region": "UT",
     "country": null
    },
-   "raw_description": "## Social Media Manager\n\nSalt Lake City, UT\n\nFull Time\n\nMarketing\n\nMid Level\n\nAbout Cotopaxi:\n\nWe make adventure travel gear to empower people to see the world and make it better. As a Certified B Corporation, our Gear for GoodⓇ promise drives everything we do - from ethical and sustainable sourcing to products built to last and create lasting change. Through the Cotopaxi Foundation, we dedicate 1% of our revenue to nonprofits that fight poverty and support communities in need. So far, we’ve helped more than 4.25 million people experiencing extreme poverty - and we’re just getting started.\n\nOur team is full of passionate, curious, and mission-driven people who love adventure and believe business can be a force for good. Whether you’re working from a retail shop, our Salt Lake City HQ, your home, or your van in the woods, you’ll find connection, collaboration, and a shared drive to make a difference.\n\nJob Overview (What This Role Is All About):\n\nCotopaxi strives to help people see the world and make it better. With culture as a bridge in our brand belief, the Social Media Manager will bring Cotopaxi into culture, and culture into Cotopaxi through compelling, relevant and distinctly Cotopaxi storytelling.\n\nThis role will own the strategy, creative development and day-to-day execution of Cotopaxi’s organic social presence. From shaping the content calendar to creating social-first content and capturing real-time moments at shoots, events and activations, this role will bring our brand, products, impact and community to life across platforms.\n\nOur ideal candidate is a social-native storyteller who is curious, culturally tuned-in and naturally plugged into what’s happening online. They have strong creative instincts, understand what makes content resonate, and are equally comfortable developing a strategy, creating content and jumping on an unexpected opportunity. They’re collaborative, adaptable and energized by the fast-moving nature of social, and excited to help Cotopaxi show up in ways that feel authentic, relevant and unmistakably us.\n\nJob Responsibilities (How You’ll Make An Impact):\n\nSocial Strategy + Channel Ownership\n\n- Develop and execute Cotopaxi’s organic social strategy across Instagram, TikTok, Facebook, LinkedIn and YouTube, aligned with brand priorities, campaigns, product launches and impact initiatives.\n- Own the social content calendar and platform-specific approach, balancing planned storytelling with community, cultural and reactive opportunities.\n- Stay ahead of emerging platforms, formats, trends and audience behaviors to identify opportunities for Cotopaxi to test and evolve.\n- Partner with Brand Creative and Integrated Marketing to translate broader campaigns and brand priorities into compelling, social-first storytelling.\n- Represent the social perspective in campaign planning, creative development and on-set production.\n\nSocial-First Content + Creative\n\n- Concept, capture, edit and produce platform-native photo and video content that brings Cotopaxi’s brand, products, people, impact and community to life.\n- Serve as the social lead at seasonal campaign and product shoots, capturing real-time, behind-the-scenes and social-first content beyond the planned shot list.\n- Create and adapt campaign content for social, ensuring assets are optimized for each priority platform and the broader content calendar.\n- Capture and publish content quickly using an iPhone and other lightweight production tools, balancing creative quality with the speed and spontaneity of social.\n- Travel approximately 3+ times per year for destination shoots, activations, events and other key brand moments.\n\nCulture + Community\n\n- Maintain a strong pulse on internet culture, social trends, emerging creators, platform behaviors and relevant cultural conversations.\n- Identify opportunities for Cotopaxi to participate in culture in ways that feel timely, authentic and true to the brand.\n- Build an engaged community through thoughtful community management, interactive content, recurring social franchises and other participation-driven concepts.\n- Identify and elevate compelling UGC and community stories across Cotopaxi’s channels.\n- Partner with the Influencer team to extend creator content and develop opportunities for creator-led storytelling across organic social.\n\nPerformance + Insights\n\n- Own organic social reporting and performance measurement using tools such as Sprout Social and native platform analytics.\n- Monitor channel and content performance, analyze trends and translate insights into actionable recommendations for future content and strategy.\n- Develop and execute ongoing testing across formats, creative approaches, hooks and storytelling styles to continually improve performance.\n- Monitor competitor and category activity to identify emerging opportunities, trends and whitespace.\n- Share social insights and learnings with cross-functional partners to inform broader brand and marketing decisions.\n\nCollaboration + Execution\n\n- Collaborate closely with Brand Creative, Integrated Marketing, Influencer, PR, Ecomm, Growth and Impact to ensure social is integrated into key brand and business initiatives.\n- Develop clear social briefs and communicate platform needs to internal creative teams, external partners and content creators.\n- Manage social-specific contractors and external creative partners as needed.\n\nThe Ideal Candidate (What You’ll Bring to the Role):\n\n- 5+ years of experience in social media, preferably with a consumer-facing lifestyle, outdoor, apparel, travel or culturally relevant brand.\n- Proven experience developing and executing organic social strategies across Instagram and TikTok, with working knowledge of additional platforms including Facebook, LinkedIn and YouTube.\n- Portfolio demonstrating your ability to conceptualize, capture, produce and edit compelling, social-first content, particularly short-form video for Reels and TikTok.\n- Strong understanding of internet culture, social trends, emerging creators and evolving platform behaviors, with the ability to identify timely, authentic opportunities for the Cotopaxi brand.\n- Strong creative instincts and visual storytelling skills, with an eye for content that is both culturally relevant and true to brand.\n- Hands-on experience creating content in real time using an iPhone and other lightweight production tools, with the ability to move quickly from idea to execution.\n- Experience using social analytics and performance insights to evaluate content, inform strategy and identify opportunities to improve.\n- Strong project management and communication skills, with the ability to manage multiple campaigns, deadlines and stakeholders while collaborating effectively across creative, brand, influencer, PR, ecommerce and growth teams.\n- Curious, creative and entrepreneurial, with a willingness to experiment, test new ideas and learn from what works.\n- Comfortable working independently and balancing planned campaign work with reactive, fast-moving opportunities.\n- Passionate about sustainability, social impact, the outdoors and Cotopaxi’s mission.\n- Based in Utah and able to attend regular in-person campaign and product shoots, with willingness to travel approximately 2–3 times per year for destination shoots, events, activations and other key brand moments.\n\nJob Benefits (Your Perks):\n\nAt Cotopaxi, we care deeply about our people. Our team is at the heart of everything we do, and we’re proud to invest in their growth, well-being, and success. We prioritize fair wages, meaningful benefits, and an employee experience that supports balance, belonging, and purpose - inside and outside of work.\n\nHere is a snapshot of the benefits we provide:\n\nHealth Benefits:\n\n- Medical, dental and vision benefits with HSA, FSA, and DCSA options.\n- Company-paid basic life insurance with the option to purchase additional coverage.\n- Voluntary short-term and long-term disability coverage.\n- Voluntary accident and critical illness insurance.\n- Company-paid employee assistance program.\n\nWellness Benefits:\n\n- Company-paid volunteer time.\n- 401(k) plan with employer match.\n- Unlimited responsible PTO.\n- In The Wild Time: Built-in time to recharge and give back, including Summer Fridays and Impact Days spent supporting our local communities.\n\nUniquely Us:\n\n- Enjoy deep product discounts with 60% off Cotopaxi gear - perfect for living out your next adventure in style.\n- Gear up for the outdoors with exclusive discounts from partner outdoor and lifestyle brands.\n- Grow personally and professionally through thoughtfully curated learning and development opportunities.\n- Stay connected and celebrate often with regular in-person and virtual events that bring our team together, no matter where you work.\n- Be part of a vibrant, values-driven culture that champions people, innovation, and adventure in everything we do.\n\nPlease note, our hiring ranges are determined and built from market pay data. In determining the specific compensation for this position, we comply with all local, state, and federal laws.\n\nWe’re on a mission to Do Good - for people and the planet - and we know that starts with our team. Cotopaxi is proud to be a brand that celebrates every person for who they are and what they bring to the table. No matter your background, age, race, gender, ability, or faith - you belong here.\n\nYou don’t have to come from the outdoor industry to make an impact with us. We value curiosity, compassion, and the courage to collaborate openly. So tell us your story - how your journey has shaped you and how you’d like to help Cotopaxi Do Good. We can’t wait to meet you.\n\nCotopaxi participates in E-Verify and will provide the federal government with your Form I-9 information to confirm that you are authorized to work in the U.S.",
+   "raw_description": "## Social Media Manager\n\nSalt Lake City, UT\n\nFull Time\n\nMarketing\n\nMid Level\n\nAbout Cotopaxi:\n\nWe make adventure travel gear to empower people to see the world and make it better. As a Certified B Corporation, our Gear for GoodⓇ promise drives everything we do - from ethical and sustainable sourcing to products built to last and create lasting change. Through the Cotopaxi Foundation, we dedicate 1% of our revenue to nonprofits that fight poverty and support communities in need. So far, we’ve helped more than 4.25 million people experiencing extreme poverty - and we’re just getting started.\n\nOur team is full of passionate, curious, and mission-driven people who love adventure and believe business can be a force for good. Whether you’re working from a retail shop, our Salt Lake City HQ, your home, or your van in the woods, you’ll find connection, collaboration, and a shared drive to make a difference.\n\nJob Overview (What This Role Is All About):\n\nCotopaxi strives to help people see the world and make it better. With culture as a bridge in our brand belief, the Social Media Manager will bring Cotopaxi into culture, and culture into Cotopaxi through compelling, relevant and distinctly Cotopaxi storytelling.\n\nThis role will own the strategy, creative development and day-to-day execution of Cotopaxi’s organic social presence. From shaping the content calendar to creating social-first content and capturing real-time moments at shoots, events and activations, this role will bring our brand, products, impact and community to life across platforms.\n\nOur ideal candidate is a social-native storyteller who is curious, culturally tuned-in and naturally plugged into what’s happening online. They have strong creative instincts, understand what makes content resonate, and are equally comfortable developing a strategy, creating content and jumping on an unexpected opportunity. They’re collaborative, adaptable and energized by the fast-moving nature of social, and excited to help Cotopaxi show up in ways that feel authentic, relevant and unmistakably us.\n\nJob Responsibilities (How You’ll Make An Impact):\n\nSocial Strategy + Channel Ownership\n\n- Develop and execute Cotopaxi’s organic social strategy across Instagram, TikTok, Facebook, LinkedIn and YouTube, aligned with brand priorities, campaigns, product launches and impact initiatives.\n- Own the social content calendar and platform-specific approach, balancing planned storytelling with community, cultural and reactive opportunities.\n- Stay ahead of emerging platforms, formats, trends and audience behaviors to identify opportunities for Cotopaxi to test and evolve.\n- Partner with Brand Creative and Integrated Marketing to translate broader campaigns and brand priorities into compelling, social-first storytelling.\n- Represent the social perspective in campaign planning, creative development and on-set production.\n\nSocial-First Content + Creative\n\n- Concept, capture, edit and produce platform-native photo and video content that brings Cotopaxi’s brand, products, people, impact and community to life.\n- Serve as the social lead at seasonal campaign and product shoots, capturing real-time, behind-the-scenes and social-first content beyond the planned shot list.\n- Create and adapt campaign content for social, ensuring assets are optimized for each priority platform and the broader content calendar.\n- Capture and publish content quickly using an iPhone and other lightweight production tools, balancing creative quality with the speed and spontaneity of social.\n- Travel approximately 3+ times per year for destination shoots, activations, events and other key brand moments.\n\nCulture + Community\n\n- Maintain a strong pulse on internet culture, social trends, emerging creators, platform behaviors and relevant cultural conversations.\n- Identify opportunities for Cotopaxi to participate in culture in ways that feel timely, authentic and true to the brand.\n- Build an engaged community through thoughtful community management, interactive content, recurring social franchises and other participation-driven concepts.\n- Identify and elevate compelling UGC and community stories across Cotopaxi’s channels.\n- Partner with the Influencer team to extend creator content and develop opportunities for creator-led storytelling across organic social.\n\nPerformance + Insights\n\n- Own organic social reporting and performance measurement using tools such as Sprout Social and native platform analytics.\n- Monitor channel and content performance, analyze trends and translate insights into actionable recommendations for future content and strategy.\n- Develop and execute ongoing testing across formats, creative approaches, hooks and storytelling styles to continually improve performance.\n- Monitor competitor and category activity to identify emerging opportunities, trends and whitespace.\n- Share social insights and learnings with cross-functional partners to inform broader brand and marketing decisions.\n\nCollaboration + Execution\n\n- Collaborate closely with Brand Creative, Integrated Marketing, Influencer, PR, Ecomm, Growth and Impact to ensure social is integrated into key brand and business initiatives.\n- Develop clear social briefs and communicate platform needs to internal creative teams, external partners and content creators.\n- Manage social-specific contractors and external creative partners as needed.\n\nThe Ideal Candidate (What You’ll Bring to the Role):\n\n- 5+ years of experience in social media, preferably with a consumer-facing lifestyle, outdoor, apparel, travel or culturally relevant brand.\n- Proven experience developing and executing organic social strategies across Instagram and TikTok, with working knowledge of additional platforms including Facebook, LinkedIn and YouTube.\n- Portfolio demonstrating your ability to conceptualize, capture, produce and edit compelling, social-first content, particularly short-form video for Reels and TikTok.\n- Strong understanding of internet culture, social trends, emerging creators and evolving platform behaviors, with the ability to identify timely, authentic opportunities for the Cotopaxi brand.\n- Strong creative instincts and visual storytelling skills, with an eye for content that is both culturally relevant and true to brand.\n- Hands-on experience creating content in real time using an iPhone and other lightweight production tools, with the ability to move quickly from idea to execution.\n- Experience using social analytics and performance insights to evaluate content, inform strategy and identify opportunities to improve.\n- Strong project management and communication skills, with the ability to manage multiple campaigns, deadlines and stakeholders while collaborating effectively across creative, brand, influencer, PR, ecommerce and growth teams.\n- Curious, creative and entrepreneurial, with a willingness to experiment, test new ideas and learn from what works.\n- Comfortable working independently and balancing planned campaign work with reactive, fast-moving opportunities.\n- Passionate about sustainability, social impact, the outdoors and Cotopaxi’s mission.\n- Based in Utah and able to attend regular in-person campaign and product shoots, with willingness to travel approximately 2–3 times per year for destination shoots, events, activations and other key brand moments.\n\nJob Benefits (Your Perks):\n\nAt Cotopaxi, we care deeply about our people. Our team is at the heart of everything we do, and we’re proud to invest in their growth, well-being, and success. We prioritize fair wages, meaningful benefits, and an employee experience that supports balance, belonging, and purpose - inside and outside of work.\n\nHere is a snapshot of the benefits we provide:\n\nHealth Benefits:\n\n- Medical, dental and vision benefits with HSA, FSA, and DCSA options.\n- Company-paid basic life insurance with the option to purchase additional coverage.\n- Voluntary short-term and long-term disability coverage.\n- Voluntary accident and critical illness insurance.\n- Company-paid employee assistance program.\n\nWellness Benefits:\n\n- Company-paid volunteer time.\n- 401(k) plan with employer match.\n- Unlimited responsible PTO.\n- In The Wild Time: Built-in time to recharge and give back, including Summer Fridays and Impact Days spent supporting our local communities.\n\nUniquely Us:\n\n- Enjoy deep product discounts with 60% off Cotopaxi gear - perfect for living out your next adventure in style.\n- Gear up for the outdoors with exclusive discounts from partner outdoor and lifestyle brands.\n- Grow personally and professionally through thoughtfully curated learning and development opportunities.\n- Stay connected and celebrate often with regular in-person and virtual events that bring our team together, no matter where you work.\n- Be part of a vibrant, values-driven culture that champions people, innovation, and adventure in everything we do.\n\nPlease note, our hiring ranges are determined and built from market pay data. In determining the specific compensation for this position, we comply with all local, state, and federal laws.\n\nWe’re on a mission to Do Good - for people and the planet - and we know that starts with our team. Cotopaxi is proud to be a brand that celebrates every person for who they are and what they bring to the table. No matter your background, age, race, gender, ability, or faith - you belong here.\n\nYou don’t have to come from the outdoor industry to make an impact with us. We value curiosity, compassion, and the courage to collaborate openly. So tell us your story - how your journey has shaped you and how you’d like to help Cotopaxi Do Good. We can’t wait to meet you.\n\nCotopaxi participates in E-Verify and will provide the federal government with your Form I-9 information to confirm that you are authorized to work in the U.S.\n\nJob Compensation: $90-100k plus annual bonus potential",
    "raw_employment_type": "FULL_TIME",
    "raw_valid_through": "2027-01-07",
    "raw_experience": "Mid Level",
@@ -2956,7 +3355,14 @@
      "lng": -111.891,
      "quote": "Salt Lake City, UT"
     }
-   ]
+   ],
+   "salary": {
+    "min": 90000,
+    "max": 100000,
+    "period": "year",
+    "currency": "USD",
+    "quote": "Job Compensation: $90-100k plus annual bonus potential"
+   }
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -2985,7 +3391,7 @@
     "region": "WY",
     "country": null
    },
-   "raw_description": "## Assistant Store Manager\n\nJackson, WY\n\nFull Time\n\nRetail\n\nEntry Level\n\nAbout Cotopaxi:\n\nWe make adventure travel gear to empower people to see the world and make it better. As a Certified B Corporation, our Gear for GoodⓇ promise drives everything we do - from ethical and sustainable sourcing to products built to last and create lasting change. Through the Cotopaxi Foundation, we dedicate 1% of our revenue to nonprofits that fight poverty and support communities in need. So far, we’ve helped more than 4.25 million people experiencing extreme poverty - and we’re just getting started.\n\nOur team is full of passionate, curious, and mission-driven people who love adventure and believe business can be a force for good. Whether you’re working from a retail shop, our Salt Lake City HQ, your home, or your van in the woods, you’ll find connection, collaboration, and a shared drive to make a difference.\n\nJob Overview (What You’ll Do):\n\nThis isn’t your average retail channel. Our brick & mortar stores are hubs for connection, inspiration, and adventure. We view profit as a byproduct of good conversation where every guest interaction is a chance to create meaningful connections and experiences that are more personal, inclusive, and impactful. Whether you’re kitting someone out for their first outdoor adventure or outfitting a regular with our newest gear, you thrive off of creating fireside moments that further integrate us intentionally within the local community.\n\nAs the Assistant Store Manager, they/she/he partners closely with the Store Manager to build and coach a best-in-class team, drive daily operations, and create a vibrant store culture where every guest and Guide feels seen, supported, and inspired. Whether you’re on the floor leading by example or behind the scenes fine-tuning processes, you’re someone who leads with purpose and clarity, cultivates a strong sense of ownership, and shows up with consistency. You know how to keep the energy high, the team aligned, and the store running smoothly.\n\nThis role is ideal for someone who thrives on connection, builds trust through action, and loves growing others. If you're excited by our mission, energized by people, and ready to continue building something meaningful in Jackson, we hope you’ll apply.\n\nLet's Do Good – together.\n\nJob Responsibilities (How You’ll Do It):\n\nChampioning Authentic Guest Experiences\n\n- We meet every guest where they are – guiding them through their journey with care, curiosity, and intention.\n- Lead by example on the sales floor – modeling storytelling, connection, and authentic guest experiences.\n- Coach and develop the team to create authentic experiences that inspire guests and drive results.\n- Support a best-in-class culture on the floor – celebrating wins and guiding growth.\n\nOperations and Impact\n\n- Train, mentor, and onboard new Guides with care and clarity.\n- Foster strong relationships and encourage storytelling and collaboration.\n- Partner with the Store Manager to build a team culture that’s fun, dynamic, and purpose-driven.\n- Oversee daily operations including scheduling, floor coverage, inventory, and visual merchandising.\n- Help manage KPIs, sales goals, and store performance with a mission-first mindset.\n- Contribute to local engagement efforts including events, partnerships, and volunteer initiatives.\n- Serve as a point person for store leadership in the Store Manager’s absence.\n\nThe Ideal Candidate (What You’ll Bring):\n\n- 1-3 years of retail experience, ideally in a Supervisor or Assistant Manager capacity.\n- A strong sense of ownership and commitment to developing people.\n- An adaptable mindset – ready to pivot and problem-solve in a fast-moving environment.\n- Experience with operational tools (POS, scheduling, inventory systems).\n- Confidence leading the floor, giving feedback, and managing priorities.\n- A love for community, adventure, and impact – and a belief in our Do Good mission.\n- Flexibility with scheduling to support the team and business needs including holidays.\n- Ability to lift up to 50 lbs and work on your feet – this is an active role.\n\nJob Benefits (The Perks):\n\nWe deeply care about our employees and are proud of our commitment and investment in our team. We prioritize wages and benefits and always keep the employee experience in mind as we work to create a quality work-life balance for everyone.\n\nHere is a snapshot of the benefits we provide:\n\nCore Benefits\n\n- Medical, dental and vision benefits with HSA, FSA, and DCSA options.\n- Company paid basic life insurance with the option to purchase additional coverage.\n- Voluntary short-term and long-term disability coverage.\n- Voluntary accident and critical illness insurance.\n- Company paid employee assistance program.\n\nWellness Benefits\n\n- Company-paid Volunteer Time Off.\n- 401(k) plan with employer match.\n- Paid time off, sick time, and company holidays.\n- Adventure Days: Two team building moments for the store to recharge and reconnect together.\n\nUniquely Us\n\n- Live the brand you love with 60% off Cotopaxi products.\n- Dig deeper and expand through our intentionally curated learning and development opportunities.\n- Kit yourself out with the help of additional outdoor brand discounts to support any adventure.\n- Stay connected no matter your location or department through regular virtual/in-person celebrations.\n- Be part of a vibrant, values-driven culture that champions purpose, performance, and belonging in everything we do.\n\n_We’re on a mission to Do Good - for people and the planet - and we know that starts with our team. Cotopaxi is proud to be a brand that celebrates every person for who they are and what they bring to the table. No matter your background, age, race, gender, ability, or faith - you belong here._\n\n_You don’t have to come from the outdoor industry to make an impact with us. We value curiosity, compassion, and the courage to collaborate openly. So tell us your story - how your journey has shaped you and how you’d like to help Cotopaxi Do Good. We can’t wait to meet you._\n\nCotopaxi participates in E-Verify and will provide the federal government with your Form I-9 information to confirm that you are authorized to work in the U.S.",
+   "raw_description": "## Assistant Store Manager\n\nJackson, WY\n\nFull Time\n\nRetail\n\nEntry Level\n\nAbout Cotopaxi:\n\nWe make adventure travel gear to empower people to see the world and make it better. As a Certified B Corporation, our Gear for GoodⓇ promise drives everything we do - from ethical and sustainable sourcing to products built to last and create lasting change. Through the Cotopaxi Foundation, we dedicate 1% of our revenue to nonprofits that fight poverty and support communities in need. So far, we’ve helped more than 4.25 million people experiencing extreme poverty - and we’re just getting started.\n\nOur team is full of passionate, curious, and mission-driven people who love adventure and believe business can be a force for good. Whether you’re working from a retail shop, our Salt Lake City HQ, your home, or your van in the woods, you’ll find connection, collaboration, and a shared drive to make a difference.\n\nJob Overview (What You’ll Do):\n\nThis isn’t your average retail channel. Our brick & mortar stores are hubs for connection, inspiration, and adventure. We view profit as a byproduct of good conversation where every guest interaction is a chance to create meaningful connections and experiences that are more personal, inclusive, and impactful. Whether you’re kitting someone out for their first outdoor adventure or outfitting a regular with our newest gear, you thrive off of creating fireside moments that further integrate us intentionally within the local community.\n\nAs the Assistant Store Manager, they/she/he partners closely with the Store Manager to build and coach a best-in-class team, drive daily operations, and create a vibrant store culture where every guest and Guide feels seen, supported, and inspired. Whether you’re on the floor leading by example or behind the scenes fine-tuning processes, you’re someone who leads with purpose and clarity, cultivates a strong sense of ownership, and shows up with consistency. You know how to keep the energy high, the team aligned, and the store running smoothly.\n\nThis role is ideal for someone who thrives on connection, builds trust through action, and loves growing others. If you're excited by our mission, energized by people, and ready to continue building something meaningful in Jackson, we hope you’ll apply.\n\nLet's Do Good – together.\n\nJob Responsibilities (How You’ll Do It):\n\nChampioning Authentic Guest Experiences\n\n- We meet every guest where they are – guiding them through their journey with care, curiosity, and intention.\n- Lead by example on the sales floor – modeling storytelling, connection, and authentic guest experiences.\n- Coach and develop the team to create authentic experiences that inspire guests and drive results.\n- Support a best-in-class culture on the floor – celebrating wins and guiding growth.\n\nOperations and Impact\n\n- Train, mentor, and onboard new Guides with care and clarity.\n- Foster strong relationships and encourage storytelling and collaboration.\n- Partner with the Store Manager to build a team culture that’s fun, dynamic, and purpose-driven.\n- Oversee daily operations including scheduling, floor coverage, inventory, and visual merchandising.\n- Help manage KPIs, sales goals, and store performance with a mission-first mindset.\n- Contribute to local engagement efforts including events, partnerships, and volunteer initiatives.\n- Serve as a point person for store leadership in the Store Manager’s absence.\n\nThe Ideal Candidate (What You’ll Bring):\n\n- 1-3 years of retail experience, ideally in a Supervisor or Assistant Manager capacity.\n- A strong sense of ownership and commitment to developing people.\n- An adaptable mindset – ready to pivot and problem-solve in a fast-moving environment.\n- Experience with operational tools (POS, scheduling, inventory systems).\n- Confidence leading the floor, giving feedback, and managing priorities.\n- A love for community, adventure, and impact – and a belief in our Do Good mission.\n- Flexibility with scheduling to support the team and business needs including holidays.\n- Ability to lift up to 50 lbs and work on your feet – this is an active role.\n\nJob Benefits (The Perks):\n\nWe deeply care about our employees and are proud of our commitment and investment in our team. We prioritize wages and benefits and always keep the employee experience in mind as we work to create a quality work-life balance for everyone.\n\nHere is a snapshot of the benefits we provide:\n\nCore Benefits\n\n- Medical, dental and vision benefits with HSA, FSA, and DCSA options.\n- Company paid basic life insurance with the option to purchase additional coverage.\n- Voluntary short-term and long-term disability coverage.\n- Voluntary accident and critical illness insurance.\n- Company paid employee assistance program.\n\nWellness Benefits\n\n- Company-paid Volunteer Time Off.\n- 401(k) plan with employer match.\n- Paid time off, sick time, and company holidays.\n- Adventure Days: Two team building moments for the store to recharge and reconnect together.\n\nUniquely Us\n\n- Live the brand you love with 60% off Cotopaxi products.\n- Dig deeper and expand through our intentionally curated learning and development opportunities.\n- Kit yourself out with the help of additional outdoor brand discounts to support any adventure.\n- Stay connected no matter your location or department through regular virtual/in-person celebrations.\n- Be part of a vibrant, values-driven culture that champions purpose, performance, and belonging in everything we do.\n\n_We’re on a mission to Do Good - for people and the planet - and we know that starts with our team. Cotopaxi is proud to be a brand that celebrates every person for who they are and what they bring to the table. No matter your background, age, race, gender, ability, or faith - you belong here._\n\n_You don’t have to come from the outdoor industry to make an impact with us. We value curiosity, compassion, and the courage to collaborate openly. So tell us your story - how your journey has shaped you and how you’d like to help Cotopaxi Do Good. We can’t wait to meet you._\n\nCotopaxi participates in E-Verify and will provide the federal government with your Form I-9 information to confirm that you are authorized to work in the U.S.\n\nJob Compensation: $27.00/hr plus bonus potential",
    "raw_employment_type": "FULL_TIME",
    "raw_valid_through": "2027-01-06",
    "raw_experience": "Entry Level",
@@ -3011,7 +3417,14 @@
      "lng": -110.7624,
      "quote": "Jackson, WY"
     }
-   ]
+   ],
+   "salary": {
+    "min": 27,
+    "max": 27,
+    "period": "hour",
+    "currency": "USD",
+    "quote": "Job Compensation: $27.00/hr plus bonus potential"
+   }
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -3040,7 +3453,7 @@
     "region": "CA",
     "country": null
    },
-   "raw_description": "## Retail Sales Associate\n\nSan Francisco, CA\n\nPart Time\n\nRetail\n\nEntry Level\n\nAbout Cotopaxi:\n\nWe make adventure travel gear to empower people to see the world and make it better. As a Certified B Corporation, our Gear for GoodⓇ promise drives everything we do - from ethical and sustainable sourcing to products built to last and create lasting change. Through the Cotopaxi Foundation, we dedicate 1% of our revenue to nonprofits that fight poverty and support communities in need. So far, we’ve helped more than 4.25 million people experiencing extreme poverty - and we’re just getting started.\n\nOur team is full of passionate, curious, and mission-driven people who love adventure and believe business can be a force for good. Whether you’re working from a retail shop, our Salt Lake City HQ, your home, or your van in the woods, you’ll find connection, collaboration, and a shared drive to make a difference.\n\nJob Overview (What You’ll Do):\n\nThis isn’t your average retail channel. Our brick & mortar stores are hubs for connection, inspiration, and adventure. We view profit as a byproduct of good conversation where every guest interaction is a chance to create meaningful connections and experiences that are more personal, inclusive, and impactful. Whether you’re kitting someone out for their first outdoor adventure or outfitting a regular with our newest gear, you thrive off of creating fireside moments.\n\nAs a Retail Guide, they/she/he will create memorable moments for all who stop through our doors! Your focus will be guiding customers sharing your product knowledge and experiences to help support them on their next adventure – big or small. You’ll chat backpacks, jackets, adventure and impact all while sharing our Do Good mission.\n\nWe look to inspire others and you’ll help create a high-impact and vibrant store experience – inspiring others to become fans of the brand. If you're excited by our mission, energized by people, and excited to help build something meaningful in San Francisco we hope you’ll apply.\n\nLet's Do Good – together.\n\nJob Responsibilities (How You’ll Do It):\n\nChampioning Authentic Guest Experiences\n\n- We meet every guest where they are – guiding them through their journey with care, curiosity, and intention.\n- Connect with every guest. Say hello, share your experience, and offer your help and expertise.\n- Educate guests on products, experiences, local highlights as well as our mission and impact.\n- Be an ambassador living Cotopaxi’s values of People, Innovation, and Adventure.\n\nOperations and Impact\n\n- Restock and destock products keeping the store spruced and ready for our guests.\n- Be ready for our guests – open the store on time (and close the store down at the end of the day).\n- Manage the point of sale system making sure customers leave supported and satisfied.\n- Play an active role in creating a store culture that’s uplifting, collaborative, and fun.\n\nExperiences to Highlight (What You’ll Bring):\n\n- 18 years or older.\n- Experience in retail or similar high-passed environments is a plus.\n- Energetic and enthusiastic. Excited to share our story and drive deeper connections with our guests.\n- A humanitarian at heart, and someone who believes in our Do Good mission.\n- Have an eye for detail and are highly organized.\n- Strong accountability and self guidance.\n- Flexibility – Ability to work varying hours to support the team – at least 2 weekdays and 1 weekend.\n- Can happily work throughout the holiday season (including the Friday after Thanksgiving).\n- Can happily work for the duration of the location term.\n- Ability to lift up to 50 lbs and work on your feet – this is an active role.\n\nJob Benefits (The Perks):\n\nWe deeply care about our employees and are proud of our commitment and investment in our team. We prioritize wages and benefits and always keep the employee experience in mind as we work to create a quality work-life balance for everyone.\n\nHere is a snapshot of the benefits we provide:\n\nWellness Benefits\n\n- Company paid volunteer time off.\n- 401(k) plan with employer match.\n- Adventure Days: Two team building moments for the store to recharge and reconnect together.\n\nUniquely Us\n\n- Live the brand you love with 60% off Cotopaxi products.\n- Dig deeper and expand through our intentionally curated learning and development opportunities.\n- Kit yourself out with the help of additional outdoor brand discounts to support any adventure.\n- Stay connected no matter your location or department through regular virtual/in-person celebrations.\n- Be part of a vibrant, values-driven culture that champions purpose, performance, and belonging in everything we do.\n\n_We’re on a mission to Do Good - for people and the planet - and we know that starts with our team. Cotopaxi is proud to be a brand that celebrates every person for who they are and what they bring to the table. No matter your background, age, race, gender, ability, or faith - you belong here._\n\n_You don’t have to come from the outdoor industry to make an impact with us. We value curiosity, compassion, and the courage to collaborate openly. So tell us your story - how your journey has shaped you and how you’d like to help Cotopaxi Do Good. We can’t wait to meet you._\n\nCotopaxi participates in E-Verify and will provide the federal government with your Form I-9 information to confirm that you are authorized to work in the U.S.",
+   "raw_description": "## Retail Sales Associate\n\nSan Francisco, CA\n\nPart Time\n\nRetail\n\nEntry Level\n\nAbout Cotopaxi:\n\nWe make adventure travel gear to empower people to see the world and make it better. As a Certified B Corporation, our Gear for GoodⓇ promise drives everything we do - from ethical and sustainable sourcing to products built to last and create lasting change. Through the Cotopaxi Foundation, we dedicate 1% of our revenue to nonprofits that fight poverty and support communities in need. So far, we’ve helped more than 4.25 million people experiencing extreme poverty - and we’re just getting started.\n\nOur team is full of passionate, curious, and mission-driven people who love adventure and believe business can be a force for good. Whether you’re working from a retail shop, our Salt Lake City HQ, your home, or your van in the woods, you’ll find connection, collaboration, and a shared drive to make a difference.\n\nJob Overview (What You’ll Do):\n\nThis isn’t your average retail channel. Our brick & mortar stores are hubs for connection, inspiration, and adventure. We view profit as a byproduct of good conversation where every guest interaction is a chance to create meaningful connections and experiences that are more personal, inclusive, and impactful. Whether you’re kitting someone out for their first outdoor adventure or outfitting a regular with our newest gear, you thrive off of creating fireside moments.\n\nAs a Retail Guide, they/she/he will create memorable moments for all who stop through our doors! Your focus will be guiding customers sharing your product knowledge and experiences to help support them on their next adventure – big or small. You’ll chat backpacks, jackets, adventure and impact all while sharing our Do Good mission.\n\nWe look to inspire others and you’ll help create a high-impact and vibrant store experience – inspiring others to become fans of the brand. If you're excited by our mission, energized by people, and excited to help build something meaningful in San Francisco we hope you’ll apply.\n\nLet's Do Good – together.\n\nJob Responsibilities (How You’ll Do It):\n\nChampioning Authentic Guest Experiences\n\n- We meet every guest where they are – guiding them through their journey with care, curiosity, and intention.\n- Connect with every guest. Say hello, share your experience, and offer your help and expertise.\n- Educate guests on products, experiences, local highlights as well as our mission and impact.\n- Be an ambassador living Cotopaxi’s values of People, Innovation, and Adventure.\n\nOperations and Impact\n\n- Restock and destock products keeping the store spruced and ready for our guests.\n- Be ready for our guests – open the store on time (and close the store down at the end of the day).\n- Manage the point of sale system making sure customers leave supported and satisfied.\n- Play an active role in creating a store culture that’s uplifting, collaborative, and fun.\n\nExperiences to Highlight (What You’ll Bring):\n\n- 18 years or older.\n- Experience in retail or similar high-passed environments is a plus.\n- Energetic and enthusiastic. Excited to share our story and drive deeper connections with our guests.\n- A humanitarian at heart, and someone who believes in our Do Good mission.\n- Have an eye for detail and are highly organized.\n- Strong accountability and self guidance.\n- Flexibility – Ability to work varying hours to support the team – at least 2 weekdays and 1 weekend.\n- Can happily work throughout the holiday season (including the Friday after Thanksgiving).\n- Can happily work for the duration of the location term.\n- Ability to lift up to 50 lbs and work on your feet – this is an active role.\n\nJob Benefits (The Perks):\n\nWe deeply care about our employees and are proud of our commitment and investment in our team. We prioritize wages and benefits and always keep the employee experience in mind as we work to create a quality work-life balance for everyone.\n\nHere is a snapshot of the benefits we provide:\n\nWellness Benefits\n\n- Company paid volunteer time off.\n- 401(k) plan with employer match.\n- Adventure Days: Two team building moments for the store to recharge and reconnect together.\n\nUniquely Us\n\n- Live the brand you love with 60% off Cotopaxi products.\n- Dig deeper and expand through our intentionally curated learning and development opportunities.\n- Kit yourself out with the help of additional outdoor brand discounts to support any adventure.\n- Stay connected no matter your location or department through regular virtual/in-person celebrations.\n- Be part of a vibrant, values-driven culture that champions purpose, performance, and belonging in everything we do.\n\n_We’re on a mission to Do Good - for people and the planet - and we know that starts with our team. Cotopaxi is proud to be a brand that celebrates every person for who they are and what they bring to the table. No matter your background, age, race, gender, ability, or faith - you belong here._\n\n_You don’t have to come from the outdoor industry to make an impact with us. We value curiosity, compassion, and the courage to collaborate openly. So tell us your story - how your journey has shaped you and how you’d like to help Cotopaxi Do Good. We can’t wait to meet you._\n\nCotopaxi participates in E-Verify and will provide the federal government with your Form I-9 information to confirm that you are authorized to work in the U.S.\n\nJob Compensation: $21.00/hr plus bonus potential",
    "raw_employment_type": "PART_TIME",
    "raw_valid_through": "2026-12-31",
    "raw_experience": "Entry Level",
@@ -3066,7 +3479,14 @@
      "lng": -122.4194,
      "quote": "San Francisco, CA"
     }
-   ]
+   ],
+   "salary": {
+    "min": 21,
+    "max": 21,
+    "period": "hour",
+    "currency": "USD",
+    "quote": "Job Compensation: $21.00/hr plus bonus potential"
+   }
   },
   "expected": {
    "job_type": "Part-time (year-round)",
@@ -3095,7 +3515,7 @@
     "region": "WA",
     "country": null
    },
-   "raw_description": "## Retail Sales Associate\n\nTukwila, WA\n\nPart Time\n\nRetail\n\nEntry Level\n\n**Duration:** October 2026 - January 2027 (Holiday Season)\n\nAbout Cotopaxi:\n\nWe make adventure travel gear to empower people to see the world and make it better. As a Certified B Corporation, our Gear for GoodⓇ promise drives everything we do - from ethical and sustainable sourcing to products built to last and create lasting change. Through the Cotopaxi Foundation, we dedicate 1% of our revenue to nonprofits that fight poverty and support communities in need. So far, we’ve helped more than 4.25 million people experiencing extreme poverty - and we’re just getting started.\n\nOur team is full of passionate, curious, and mission-driven people who love adventure and believe business can be a force for good. Whether you’re working from a retail shop, our Salt Lake City HQ, your home, or your van in the woods, you’ll find connection, collaboration, and a shared drive to make a difference.\n\nJob Overview (What You’ll Do):\n\nThis isn’t your average retail channel. Our brick & mortar stores are hubs for connection, inspiration, and adventure. We view profit as a byproduct of good conversation where every guest interaction is a chance to create meaningful connections and experiences that are more personal, inclusive, and impactful. Whether you’re kitting someone out for their first outdoor adventure or outfitting a regular with our newest gear, you thrive off of creating fireside moments.\n\nAs a Retail Guide, they/she/he will create memorable moments for all who stop through our doors! Your focus will be guiding customers sharing your product knowledge and experiences to help support them on their next adventure – big or small. You’ll chat backpacks, jackets, adventure and impact all while sharing our Do Good mission.\n\nWe look to inspire others and you’ll help create a high-impact and vibrant store experience – inspiring others to become fans of the brand. If you're excited by our mission, energized by people, and excited to continue building something meaningful in Tukwila we hope you’ll apply.\n\nLet's Do Good – together.\n\nJob Responsibilities (How You’ll Do It):\n\nChampioning Authentic Guest Experiences\n\n- We meet every guest where they are – guiding them through their journey with care, curiosity, and intention.\n- Connect with every guest. Say hello, share your experience, and offer your help and expertise.\n- Educate guests on products, experiences, local highlights as well as our mission and impact.\n- Be an ambassador living Cotopaxi’s values of People, Innovation, and Adventure.\n\nOperations and Impact\n\n- Restock and destock products keeping the store spruced and ready for our guests.\n- Be ready for our guests – open the store on time (and close the store down at the end of the day).\n- Manage the point of sale system making sure customers leave supported and satisfied.\n- Play an active role in creating a store culture that’s uplifting, collaborative, and fun.\n\nExperiences to Highlight (What You’ll Bring):\n\n- 18 years or older.\n- Experience in retail or similar high-passed environments is a plus.\n- Energetic and enthusiastic. Excited to share our story and drive deeper connections with our guests.\n- A humanitarian at heart, and someone who believes in our Do Good mission.\n- Have an eye for detail and are highly organized.\n- Strong accountability and self guidance.\n- Flexibility – Ability to work varying hours to support the team – at least 2 weekdays and 1 weekend.\n- Can happily work throughout the holiday season (including the Friday after Thanksgiving).\n- Ability to lift up to 50 lbs and work on your feet – this is an active role.\n\nJob Benefits (The Perks):\n\nWe deeply care about our employees and are proud of our commitment and investment in our team. We prioritize wages and benefits and always keep the employee experience in mind as we work to create a quality work-life balance for everyone.\n\nHere is a snapshot of the benefits we provide:\n\nWellness Benefits\n\n- 401(k) plan with employer match.\n- Adventure Days: Two team building moments for the store to recharge and reconnect together.\n\nUniquely Us\n\n- Live the brand you love with 60% off Cotopaxi products.\n- Dig deeper and expand through our intentionally curated learning and development opportunities.\n- Kit yourself out with the help of additional outdoor brand discounts to support any adventure.\n- Stay connected no matter your location or department through regular virtual/in-person celebrations.\n- Be part of a vibrant, values-driven culture that champions purpose, performance, and belonging in everything we do.\n\n_We’re on a mission to Do Good - for people and the planet - and we know that starts with our team. Cotopaxi is proud to be a brand that celebrates every person for who they are and what they bring to the table. No matter your background, age, race, gender, ability, or faith - you belong here._\n\n_You don’t have to come from the outdoor industry to make an impact with us. We value curiosity, compassion, and the courage to collaborate openly. So tell us your story - how your journey has shaped you and how you’d like to help Cotopaxi Do Good. We can’t wait to meet you._\n\nCotopaxi participates in E-Verify and will provide the federal government with your Form I-9 information to confirm that you are authorized to work in the U.S.",
+   "raw_description": "## Retail Sales Associate\n\nTukwila, WA\n\nPart Time\n\nRetail\n\nEntry Level\n\n**Duration:** October 2026 - January 2027 (Holiday Season)\n\nAbout Cotopaxi:\n\nWe make adventure travel gear to empower people to see the world and make it better. As a Certified B Corporation, our Gear for GoodⓇ promise drives everything we do - from ethical and sustainable sourcing to products built to last and create lasting change. Through the Cotopaxi Foundation, we dedicate 1% of our revenue to nonprofits that fight poverty and support communities in need. So far, we’ve helped more than 4.25 million people experiencing extreme poverty - and we’re just getting started.\n\nOur team is full of passionate, curious, and mission-driven people who love adventure and believe business can be a force for good. Whether you’re working from a retail shop, our Salt Lake City HQ, your home, or your van in the woods, you’ll find connection, collaboration, and a shared drive to make a difference.\n\nJob Overview (What You’ll Do):\n\nThis isn’t your average retail channel. Our brick & mortar stores are hubs for connection, inspiration, and adventure. We view profit as a byproduct of good conversation where every guest interaction is a chance to create meaningful connections and experiences that are more personal, inclusive, and impactful. Whether you’re kitting someone out for their first outdoor adventure or outfitting a regular with our newest gear, you thrive off of creating fireside moments.\n\nAs a Retail Guide, they/she/he will create memorable moments for all who stop through our doors! Your focus will be guiding customers sharing your product knowledge and experiences to help support them on their next adventure – big or small. You’ll chat backpacks, jackets, adventure and impact all while sharing our Do Good mission.\n\nWe look to inspire others and you’ll help create a high-impact and vibrant store experience – inspiring others to become fans of the brand. If you're excited by our mission, energized by people, and excited to continue building something meaningful in Tukwila we hope you’ll apply.\n\nLet's Do Good – together.\n\nJob Responsibilities (How You’ll Do It):\n\nChampioning Authentic Guest Experiences\n\n- We meet every guest where they are – guiding them through their journey with care, curiosity, and intention.\n- Connect with every guest. Say hello, share your experience, and offer your help and expertise.\n- Educate guests on products, experiences, local highlights as well as our mission and impact.\n- Be an ambassador living Cotopaxi’s values of People, Innovation, and Adventure.\n\nOperations and Impact\n\n- Restock and destock products keeping the store spruced and ready for our guests.\n- Be ready for our guests – open the store on time (and close the store down at the end of the day).\n- Manage the point of sale system making sure customers leave supported and satisfied.\n- Play an active role in creating a store culture that’s uplifting, collaborative, and fun.\n\nExperiences to Highlight (What You’ll Bring):\n\n- 18 years or older.\n- Experience in retail or similar high-passed environments is a plus.\n- Energetic and enthusiastic. Excited to share our story and drive deeper connections with our guests.\n- A humanitarian at heart, and someone who believes in our Do Good mission.\n- Have an eye for detail and are highly organized.\n- Strong accountability and self guidance.\n- Flexibility – Ability to work varying hours to support the team – at least 2 weekdays and 1 weekend.\n- Can happily work throughout the holiday season (including the Friday after Thanksgiving).\n- Ability to lift up to 50 lbs and work on your feet – this is an active role.\n\nJob Benefits (The Perks):\n\nWe deeply care about our employees and are proud of our commitment and investment in our team. We prioritize wages and benefits and always keep the employee experience in mind as we work to create a quality work-life balance for everyone.\n\nHere is a snapshot of the benefits we provide:\n\nWellness Benefits\n\n- 401(k) plan with employer match.\n- Adventure Days: Two team building moments for the store to recharge and reconnect together.\n\nUniquely Us\n\n- Live the brand you love with 60% off Cotopaxi products.\n- Dig deeper and expand through our intentionally curated learning and development opportunities.\n- Kit yourself out with the help of additional outdoor brand discounts to support any adventure.\n- Stay connected no matter your location or department through regular virtual/in-person celebrations.\n- Be part of a vibrant, values-driven culture that champions purpose, performance, and belonging in everything we do.\n\n_We’re on a mission to Do Good - for people and the planet - and we know that starts with our team. Cotopaxi is proud to be a brand that celebrates every person for who they are and what they bring to the table. No matter your background, age, race, gender, ability, or faith - you belong here._\n\n_You don’t have to come from the outdoor industry to make an impact with us. We value curiosity, compassion, and the courage to collaborate openly. So tell us your story - how your journey has shaped you and how you’d like to help Cotopaxi Do Good. We can’t wait to meet you._\n\nCotopaxi participates in E-Verify and will provide the federal government with your Form I-9 information to confirm that you are authorized to work in the U.S.\n\nJob Compensation: $22.00/hr plus bonus potential",
    "raw_employment_type": "PART_TIME",
    "raw_valid_through": "2027-01-11",
    "raw_experience": "Entry Level",
@@ -3117,11 +3537,18 @@
      "state_name": "Washington",
      "country_code": "US",
      "country_name": "United States",
-     "lat": 47.4625,
-     "lng": -122.257,
+     "lat": 47.4739,
+     "lng": -122.2601,
      "quote": "Tukwila, WA"
     }
-   ]
+   ],
+   "salary": {
+    "min": 22.0,
+    "max": 22.0,
+    "period": "hour",
+    "currency": "USD",
+    "quote": "Job Compensation: $22.00/hr plus bonus potential"
+   }
   },
   "expected": {
    "job_type": "Seasonal (part-time)",
@@ -3150,7 +3577,7 @@
     "region": "NH",
     "country": null
    },
-   "raw_description": "## Retail Sales Associate\n\nNorth Conway, NH\n\nPart Time\n\nRetail\n\nEntry Level\n\n**Duration:** October 2026 - January 2027 (Holiday Season)\n\nAbout Cotopaxi:\n\nWe make adventure travel gear to empower people to see the world and make it better. As a Certified B Corporation, our Gear for GoodⓇ promise drives everything we do - from ethical and sustainable sourcing to products built to last and create lasting change. Through the Cotopaxi Foundation, we dedicate 1% of our revenue to nonprofits that fight poverty and support communities in need. So far, we’ve helped more than 4.25 million people experiencing extreme poverty - and we’re just getting started.\n\nOur team is full of passionate, curious, and mission-driven people who love adventure and believe business can be a force for good. Whether you’re working from a retail shop, our Salt Lake City HQ, your home, or your van in the woods, you’ll find connection, collaboration, and a shared drive to make a difference.\n\nJob Overview (What You’ll Do):\n\nThis isn’t your average retail channel. Our brick & mortar stores are hubs for connection, inspiration, and adventure. We view profit as a byproduct of good conversation where every guest interaction is a chance to create meaningful connections and experiences that are more personal, inclusive, and impactful. Whether you’re kitting someone out for their first outdoor adventure or outfitting a regular with our newest gear, you thrive off of creating fireside moments.\n\nAs a Retail Guide, they/she/he will create memorable moments for all who stop through our doors! Your focus will be guiding customers sharing your product knowledge and experiences to help support them on their next adventure – big or small. You’ll chat backpacks, jackets, adventure and impact all while sharing our Do Good mission.\n\nWe look to inspire others and you’ll help create a high-impact and vibrant store experience – inspiring others to become fans of the brand. If you're excited by our mission, energized by people, and excited to continue building something meaningful in North Conway we hope you’ll apply.\n\nLet's Do Good – together.\n\nJob Responsibilities (How You’ll Do It):\n\nChampioning Authentic Guest Experiences\n\n- We meet every guest where they are – guiding them through their journey with care, curiosity, and intention.\n- Connect with every guest. Say hello, share your experience, and offer your help and expertise.\n- Educate guests on products, experiences, local highlights as well as our mission and impact.\n- Be an ambassador living Cotopaxi’s values of People, Innovation, and Adventure.\n\nOperations and Impact\n\n- Restock and destock products keeping the store spruced and ready for our guests.\n- Be ready for our guests – open the store on time (and close the store down at the end of the day).\n- Manage the point of sale system making sure customers leave supported and satisfied.\n- Play an active role in creating a store culture that’s uplifting, collaborative, and fun.\n\nExperiences to Highlight (What You’ll Bring):\n\n- 18 years or older.\n- Experience in retail or similar high-passed environments is a plus.\n- Energetic and enthusiastic. Excited to share our story and drive deeper connections with our guests.\n- A humanitarian at heart, and someone who believes in our Do Good mission.\n- Have an eye for detail and are highly organized.\n- Strong accountability and self guidance.\n- Flexibility – Ability to work varying hours to support the team – at least 2 weekdays and 1 weekend.\n- Can happily work throughout the holiday season (including the Friday after Thanksgiving).\n- Ability to lift up to 50 lbs and work on your feet – this is an active role.\n\nJob Benefits (The Perks):\n\nWe deeply care about our employees and are proud of our commitment and investment in our team. We prioritize wages and benefits and always keep the employee experience in mind as we work to create a quality work-life balance for everyone.\n\nHere is a snapshot of the benefits we provide:\n\nWellness Benefits\n\n- 401(k) plan with employer match.\n- Adventure Days: Two team building moments for the store to recharge and reconnect together.\n\nUniquely Us\n\n- Live the brand you love with 60% off Cotopaxi products.\n- Dig deeper and expand through our intentionally curated learning and development opportunities.\n- Kit yourself out with the help of additional outdoor brand discounts to support any adventure.\n- Stay connected no matter your location or department through regular virtual/in-person celebrations.\n- Be part of a vibrant, values-driven culture that champions purpose, performance, and belonging in everything we do.\n\n_We’re on a mission to Do Good - for people and the planet - and we know that starts with our team. Cotopaxi is proud to be a brand that celebrates every person for who they are and what they bring to the table. No matter your background, age, race, gender, ability, or faith - you belong here._\n\n_You don’t have to come from the outdoor industry to make an impact with us. We value curiosity, compassion, and the courage to collaborate openly. So tell us your story - how your journey has shaped you and how you’d like to help Cotopaxi Do Good. We can’t wait to meet you._\n\nCotopaxi participates in E-Verify and will provide the federal government with your Form I-9 information to confirm that you are authorized to work in the U.S.",
+   "raw_description": "## Retail Sales Associate\n\nNorth Conway, NH\n\nPart Time\n\nRetail\n\nEntry Level\n\n**Duration:** October 2026 - January 2027 (Holiday Season)\n\nAbout Cotopaxi:\n\nWe make adventure travel gear to empower people to see the world and make it better. As a Certified B Corporation, our Gear for GoodⓇ promise drives everything we do - from ethical and sustainable sourcing to products built to last and create lasting change. Through the Cotopaxi Foundation, we dedicate 1% of our revenue to nonprofits that fight poverty and support communities in need. So far, we’ve helped more than 4.25 million people experiencing extreme poverty - and we’re just getting started.\n\nOur team is full of passionate, curious, and mission-driven people who love adventure and believe business can be a force for good. Whether you’re working from a retail shop, our Salt Lake City HQ, your home, or your van in the woods, you’ll find connection, collaboration, and a shared drive to make a difference.\n\nJob Overview (What You’ll Do):\n\nThis isn’t your average retail channel. Our brick & mortar stores are hubs for connection, inspiration, and adventure. We view profit as a byproduct of good conversation where every guest interaction is a chance to create meaningful connections and experiences that are more personal, inclusive, and impactful. Whether you’re kitting someone out for their first outdoor adventure or outfitting a regular with our newest gear, you thrive off of creating fireside moments.\n\nAs a Retail Guide, they/she/he will create memorable moments for all who stop through our doors! Your focus will be guiding customers sharing your product knowledge and experiences to help support them on their next adventure – big or small. You’ll chat backpacks, jackets, adventure and impact all while sharing our Do Good mission.\n\nWe look to inspire others and you’ll help create a high-impact and vibrant store experience – inspiring others to become fans of the brand. If you're excited by our mission, energized by people, and excited to continue building something meaningful in North Conway we hope you’ll apply.\n\nLet's Do Good – together.\n\nJob Responsibilities (How You’ll Do It):\n\nChampioning Authentic Guest Experiences\n\n- We meet every guest where they are – guiding them through their journey with care, curiosity, and intention.\n- Connect with every guest. Say hello, share your experience, and offer your help and expertise.\n- Educate guests on products, experiences, local highlights as well as our mission and impact.\n- Be an ambassador living Cotopaxi’s values of People, Innovation, and Adventure.\n\nOperations and Impact\n\n- Restock and destock products keeping the store spruced and ready for our guests.\n- Be ready for our guests – open the store on time (and close the store down at the end of the day).\n- Manage the point of sale system making sure customers leave supported and satisfied.\n- Play an active role in creating a store culture that’s uplifting, collaborative, and fun.\n\nExperiences to Highlight (What You’ll Bring):\n\n- 18 years or older.\n- Experience in retail or similar high-passed environments is a plus.\n- Energetic and enthusiastic. Excited to share our story and drive deeper connections with our guests.\n- A humanitarian at heart, and someone who believes in our Do Good mission.\n- Have an eye for detail and are highly organized.\n- Strong accountability and self guidance.\n- Flexibility – Ability to work varying hours to support the team – at least 2 weekdays and 1 weekend.\n- Can happily work throughout the holiday season (including the Friday after Thanksgiving).\n- Ability to lift up to 50 lbs and work on your feet – this is an active role.\n\nJob Benefits (The Perks):\n\nWe deeply care about our employees and are proud of our commitment and investment in our team. We prioritize wages and benefits and always keep the employee experience in mind as we work to create a quality work-life balance for everyone.\n\nHere is a snapshot of the benefits we provide:\n\nWellness Benefits\n\n- 401(k) plan with employer match.\n- Adventure Days: Two team building moments for the store to recharge and reconnect together.\n\nUniquely Us\n\n- Live the brand you love with 60% off Cotopaxi products.\n- Dig deeper and expand through our intentionally curated learning and development opportunities.\n- Kit yourself out with the help of additional outdoor brand discounts to support any adventure.\n- Stay connected no matter your location or department through regular virtual/in-person celebrations.\n- Be part of a vibrant, values-driven culture that champions purpose, performance, and belonging in everything we do.\n\n_We’re on a mission to Do Good - for people and the planet - and we know that starts with our team. Cotopaxi is proud to be a brand that celebrates every person for who they are and what they bring to the table. No matter your background, age, race, gender, ability, or faith - you belong here._\n\n_You don’t have to come from the outdoor industry to make an impact with us. We value curiosity, compassion, and the courage to collaborate openly. So tell us your story - how your journey has shaped you and how you’d like to help Cotopaxi Do Good. We can’t wait to meet you._\n\nCotopaxi participates in E-Verify and will provide the federal government with your Form I-9 information to confirm that you are authorized to work in the U.S.\n\nJob Compensation: $19.00/hr plus bonus potential",
    "raw_employment_type": "PART_TIME",
    "raw_valid_through": "2027-01-06",
    "raw_experience": "Entry Level",
@@ -3172,11 +3599,18 @@
      "state_name": "New Hampshire",
      "country_code": "US",
      "country_name": "United States",
-     "lat": 44.0583,
+     "lat": 44.0526,
      "lng": -71.121,
      "quote": "North Conway, NH"
     }
-   ]
+   ],
+   "salary": {
+    "min": 19.0,
+    "max": 19.0,
+    "period": "hour",
+    "currency": "USD",
+    "quote": "Job Compensation: $19.00/hr plus bonus potential"
+   }
   },
   "expected": {
    "job_type": "Seasonal (part-time)",
@@ -3205,7 +3639,7 @@
     "region": "CO",
     "country": null
    },
-   "raw_description": "## Retail Sales Associate\n\nCastle Rock, CO\n\nPart Time\n\nRetail\n\nEntry Level\n\n**Duration:** October 2026 - January 2027 (Holiday Season)\n\nAbout Cotopaxi:\n\nWe make adventure travel gear to empower people to see the world and make it better. As a Certified B Corporation, our Gear for GoodⓇ promise drives everything we do - from ethical and sustainable sourcing to products built to last and create lasting change. Through the Cotopaxi Foundation, we dedicate 1% of our revenue to nonprofits that fight poverty and support communities in need. So far, we’ve helped more than 4.25 million people experiencing extreme poverty - and we’re just getting started.\n\nOur team is full of passionate, curious, and mission-driven people who love adventure and believe business can be a force for good. Whether you’re working from a retail shop, our Salt Lake City HQ, your home, or your van in the woods, you’ll find connection, collaboration, and a shared drive to make a difference.\n\nJob Overview (What You’ll Do):\n\nThis isn’t your average retail channel. Our brick & mortar stores are hubs for connection, inspiration, and adventure. We view profit as a byproduct of good conversation where every guest interaction is a chance to create meaningful connections and experiences that are more personal, inclusive, and impactful. Whether you’re kitting someone out for their first outdoor adventure or outfitting a regular with our newest gear, you thrive off of creating fireside moments.\n\nAs a Retail Guide, they/she/he will create memorable moments for all who stop through our doors! Your focus will be guiding customers sharing your product knowledge and experiences to help support them on their next adventure – big or small. You’ll chat backpacks, jackets, adventure and impact all while sharing our Do Good mission.\n\nWe look to inspire others and you’ll help create a high-impact and vibrant store experience – inspiring others to become fans of the brand. If you're excited by our mission, energized by people, and excited to continue building something meaningful in Castle Rock we hope you’ll apply.\n\nLet's Do Good – together.\n\nJob Responsibilities (How You’ll Do It):\n\nChampioning Authentic Guest Experiences\n\n- We meet every guest where they are – guiding them through their journey with care, curiosity, and intention.\n- Connect with every guest. Say hello, share your experience, and offer your help and expertise.\n- Educate guests on products, experiences, local highlights as well as our mission and impact.\n- Be an ambassador living Cotopaxi’s values of People, Innovation, and Adventure.\n\nOperations and Impact\n\n- Restock and destock products keeping the store spruced and ready for our guests.\n- Be ready for our guests – open the store on time (and close the store down at the end of the day).\n- Manage the point of sale system making sure customers leave supported and satisfied.\n- Play an active role in creating a store culture that’s uplifting, collaborative, and fun.\n\nExperiences to Highlight (What You’ll Bring):\n\n- 18 years or older.\n- Experience in retail or similar high-passed environments is a plus.\n- Energetic and enthusiastic. Excited to share our story and drive deeper connections with our guests.\n- A humanitarian at heart, and someone who believes in our Do Good mission.\n- Have an eye for detail and are highly organized.\n- Strong accountability and self guidance.\n- Flexibility – Ability to work varying hours to support the team – at least 2 weekdays and 1 weekend.\n- Can happily work throughout the holiday season (including the Friday after Thanksgiving).\n- Ability to lift up to 50 lbs and work on your feet – this is an active role.\n\nJob Benefits (The Perks):\n\nWe deeply care about our employees and are proud of our commitment and investment in our team. We prioritize wages and benefits and always keep the employee experience in mind as we work to create a quality work-life balance for everyone.\n\nHere is a snapshot of the benefits we provide:\n\nWellness Benefits\n\n- 401(k) plan with employer match.\n- Adventure Days: Two team building moments for the store to recharge and reconnect together.\n\nUniquely Us\n\n- Live the brand you love with 60% off Cotopaxi products.\n- Dig deeper and expand through our intentionally curated learning and development opportunities.\n- Kit yourself out with the help of additional outdoor brand discounts to support any adventure.\n- Stay connected no matter your location or department through regular virtual/in-person celebrations.\n- Thrive at work and be a part of a culture that embraces people, innovation, and adventure in unique ways!\n\n_We’re on a mission to Do Good - for people and the planet - and we know that starts with our team. Cotopaxi is proud to be a brand that celebrates every person for who they are and what they bring to the table. No matter your background, age, race, gender, ability, or faith - you belong here._\n\n_You don’t have to come from the outdoor industry to make an impact with us. We value curiosity, compassion, and the courage to collaborate openly. So tell us your story - how your journey has shaped you and how you’d like to help Cotopaxi Do Good. We can’t wait to meet you._\n\nCotopaxi participates in E-Verify and will provide the federal government with your Form I-9 information to confirm that you are authorized to work in the U.S.",
+   "raw_description": "## Retail Sales Associate\n\nCastle Rock, CO\n\nPart Time\n\nRetail\n\nEntry Level\n\n**Duration:** October 2026 - January 2027 (Holiday Season)\n\nAbout Cotopaxi:\n\nWe make adventure travel gear to empower people to see the world and make it better. As a Certified B Corporation, our Gear for GoodⓇ promise drives everything we do - from ethical and sustainable sourcing to products built to last and create lasting change. Through the Cotopaxi Foundation, we dedicate 1% of our revenue to nonprofits that fight poverty and support communities in need. So far, we’ve helped more than 4.25 million people experiencing extreme poverty - and we’re just getting started.\n\nOur team is full of passionate, curious, and mission-driven people who love adventure and believe business can be a force for good. Whether you’re working from a retail shop, our Salt Lake City HQ, your home, or your van in the woods, you’ll find connection, collaboration, and a shared drive to make a difference.\n\nJob Overview (What You’ll Do):\n\nThis isn’t your average retail channel. Our brick & mortar stores are hubs for connection, inspiration, and adventure. We view profit as a byproduct of good conversation where every guest interaction is a chance to create meaningful connections and experiences that are more personal, inclusive, and impactful. Whether you’re kitting someone out for their first outdoor adventure or outfitting a regular with our newest gear, you thrive off of creating fireside moments.\n\nAs a Retail Guide, they/she/he will create memorable moments for all who stop through our doors! Your focus will be guiding customers sharing your product knowledge and experiences to help support them on their next adventure – big or small. You’ll chat backpacks, jackets, adventure and impact all while sharing our Do Good mission.\n\nWe look to inspire others and you’ll help create a high-impact and vibrant store experience – inspiring others to become fans of the brand. If you're excited by our mission, energized by people, and excited to continue building something meaningful in Castle Rock we hope you’ll apply.\n\nLet's Do Good – together.\n\nJob Responsibilities (How You’ll Do It):\n\nChampioning Authentic Guest Experiences\n\n- We meet every guest where they are – guiding them through their journey with care, curiosity, and intention.\n- Connect with every guest. Say hello, share your experience, and offer your help and expertise.\n- Educate guests on products, experiences, local highlights as well as our mission and impact.\n- Be an ambassador living Cotopaxi’s values of People, Innovation, and Adventure.\n\nOperations and Impact\n\n- Restock and destock products keeping the store spruced and ready for our guests.\n- Be ready for our guests – open the store on time (and close the store down at the end of the day).\n- Manage the point of sale system making sure customers leave supported and satisfied.\n- Play an active role in creating a store culture that’s uplifting, collaborative, and fun.\n\nExperiences to Highlight (What You’ll Bring):\n\n- 18 years or older.\n- Experience in retail or similar high-passed environments is a plus.\n- Energetic and enthusiastic. Excited to share our story and drive deeper connections with our guests.\n- A humanitarian at heart, and someone who believes in our Do Good mission.\n- Have an eye for detail and are highly organized.\n- Strong accountability and self guidance.\n- Flexibility – Ability to work varying hours to support the team – at least 2 weekdays and 1 weekend.\n- Can happily work throughout the holiday season (including the Friday after Thanksgiving).\n- Ability to lift up to 50 lbs and work on your feet – this is an active role.\n\nJob Benefits (The Perks):\n\nWe deeply care about our employees and are proud of our commitment and investment in our team. We prioritize wages and benefits and always keep the employee experience in mind as we work to create a quality work-life balance for everyone.\n\nHere is a snapshot of the benefits we provide:\n\nWellness Benefits\n\n- 401(k) plan with employer match.\n- Adventure Days: Two team building moments for the store to recharge and reconnect together.\n\nUniquely Us\n\n- Live the brand you love with 60% off Cotopaxi products.\n- Dig deeper and expand through our intentionally curated learning and development opportunities.\n- Kit yourself out with the help of additional outdoor brand discounts to support any adventure.\n- Stay connected no matter your location or department through regular virtual/in-person celebrations.\n- Thrive at work and be a part of a culture that embraces people, innovation, and adventure in unique ways!\n\n_We’re on a mission to Do Good - for people and the planet - and we know that starts with our team. Cotopaxi is proud to be a brand that celebrates every person for who they are and what they bring to the table. No matter your background, age, race, gender, ability, or faith - you belong here._\n\n_You don’t have to come from the outdoor industry to make an impact with us. We value curiosity, compassion, and the courage to collaborate openly. So tell us your story - how your journey has shaped you and how you’d like to help Cotopaxi Do Good. We can’t wait to meet you._\n\nCotopaxi participates in E-Verify and will provide the federal government with your Form I-9 information to confirm that you are authorized to work in the U.S.\n\nJob Compensation: $20.00/hr plus bonus potential",
    "raw_employment_type": "PART_TIME",
    "raw_valid_through": "2027-01-12",
    "raw_experience": "Entry Level",
@@ -3231,7 +3665,14 @@
      "lng": -104.8561,
      "quote": "Castle Rock, CO"
     }
-   ]
+   ],
+   "salary": {
+    "min": 20.0,
+    "max": 20.0,
+    "period": "hour",
+    "currency": "USD",
+    "quote": "Job Compensation: $20.00/hr plus bonus potential"
+   }
   },
   "expected": {
    "job_type": "Seasonal (part-time)",
@@ -3260,7 +3701,7 @@
     "region": "WY",
     "country": null
    },
-   "raw_description": "## Retail Sales Associate\n\nJackson, WY\n\nPart Time\n\nRetail\n\nEntry Level\n\nAbout Cotopaxi:\n\nWe make adventure travel gear to empower people to see the world and make it better. As a Certified B Corporation, our Gear for GoodⓇ promise drives everything we do - from ethical and sustainable sourcing to products built to last and create lasting change. Through the Cotopaxi Foundation, we dedicate 1% of our revenue to nonprofits that fight poverty and support communities in need. So far, we’ve helped more than 4.25 million people experiencing extreme poverty - and we’re just getting started.\n\nOur team is full of passionate, curious, and mission-driven people who love adventure and believe business can be a force for good. Whether you’re working from a retail shop, our Salt Lake City HQ, your home, or your van in the woods, you’ll find connection, collaboration, and a shared drive to make a difference.\n\nJob Overview (What You’ll Do):\n\nThis isn’t your average retail channel. Our brick & mortar stores are hubs for connection, inspiration, and adventure. We view profit as a byproduct of good conversation where every guest interaction is a chance to create meaningful connections and experiences that are more personal, inclusive, and impactful. Whether you’re kitting someone out for their first outdoor adventure or outfitting a regular with our newest gear, you thrive off of creating fireside moments.\n\nAs a Retail Guide, they/she/he will create memorable moments for all who stop through our doors! Your focus will be guiding customers sharing your product knowledge and experiences to help support them on their next adventure – big or small. You’ll chat backpacks, jackets, adventure and impact all while sharing our Do Good mission.\n\nWe look to inspire others and you’ll help create a high-impact and vibrant store experience – inspiring others to become fans of the brand. If you're excited by our mission, energized by people, and excited to continue building something meaningful in Jackson we hope you’ll apply.\n\nLet's Do Good – together.\n\nJob Responsibilities (How You’ll Do It):\n\nChampioning Authentic Guest Experiences\n\n- We meet every guest where they are – guiding them through their journey with care, curiosity, and intention.\n- Connect with every guest. Say hello, share your experience, and offer your help and expertise.\n- Educate guests on products, experiences, local highlights as well as our mission and impact.\n- Be an ambassador living Cotopaxi’s values of People, Innovation, and Adventure.\n\nOperations and Impact\n\n- Restock and destock products keeping the store spruced and ready for our guests.\n- Be ready for our guests – open the store on time (and close the store down at the end of the day).\n- Manage the point of sale system making sure customers leave supported and satisfied.\n- Play an active role in creating a store culture that’s uplifting, collaborative, and fun.\n\nExperiences to Highlight (What You’ll Bring):\n\n- 18 years or older.\n- Experience in retail or similar high-passed environments is a plus.\n- Energetic and enthusiastic. Excited to share our story and drive deeper connections with our guests.\n- A humanitarian at heart, and someone who believes in our Do Good mission.\n- Have an eye for detail and are highly organized.\n- Strong accountability and self guidance.\n- Flexibility – Ability to work varying hours to support the team – at least 2 weekdays and 1 weekend.\n- Can happily work throughout the holiday season (including the Friday after Thanksgiving).\n- Ability to lift up to 50 lbs and work on your feet – this is an active role.\n\nJob Benefits (The Perks):\n\nWe deeply care about our employees and are proud of our commitment and investment in our team. We prioritize wages and benefits and always keep the employee experience in mind as we work to create a quality work-life balance for everyone.\n\nHere is a snapshot of the benefits we provide:\n\nWellness Benefits\n\n- Company paid volunteer time.\n- 401(k) plan with employer match.\n- Adventure Days: Two team building moments for the store to recharge and reconnect together.\n\nUniquely Us\n\n- Live the brand you love with 60% off Cotopaxi products.\n- Dig deeper and expand through our intentionally curated learning and development opportunities.\n- Kit yourself out with the help of additional outdoor brand discounts to support any adventure.\n- Stay connected no matter your location or department through regular virtual/in-person celebrations.\n- Be part of a vibrant, values-driven culture that champions purpose, performance, and belonging in everything we do.\n\n_We’re on a mission to Do Good - for people and the planet - and we know that starts with our team. Cotopaxi is proud to be a brand that celebrates every person for who they are and what they bring to the table. No matter your background, age, race, gender, ability, or faith - you belong here._\n\n_You don’t have to come from the outdoor industry to make an impact with us. We value curiosity, compassion, and the courage to collaborate openly. So tell us your story - how your journey has shaped you and how you’d like to help Cotopaxi Do Good. We can’t wait to meet you._\n\nCotopaxi participates in E-Verify and will provide the federal government with your Form I-9 information to confirm that you are authorized to work in the U.S.",
+   "raw_description": "## Retail Sales Associate\n\nJackson, WY\n\nPart Time\n\nRetail\n\nEntry Level\n\nAbout Cotopaxi:\n\nWe make adventure travel gear to empower people to see the world and make it better. As a Certified B Corporation, our Gear for GoodⓇ promise drives everything we do - from ethical and sustainable sourcing to products built to last and create lasting change. Through the Cotopaxi Foundation, we dedicate 1% of our revenue to nonprofits that fight poverty and support communities in need. So far, we’ve helped more than 4.25 million people experiencing extreme poverty - and we’re just getting started.\n\nOur team is full of passionate, curious, and mission-driven people who love adventure and believe business can be a force for good. Whether you’re working from a retail shop, our Salt Lake City HQ, your home, or your van in the woods, you’ll find connection, collaboration, and a shared drive to make a difference.\n\nJob Overview (What You’ll Do):\n\nThis isn’t your average retail channel. Our brick & mortar stores are hubs for connection, inspiration, and adventure. We view profit as a byproduct of good conversation where every guest interaction is a chance to create meaningful connections and experiences that are more personal, inclusive, and impactful. Whether you’re kitting someone out for their first outdoor adventure or outfitting a regular with our newest gear, you thrive off of creating fireside moments.\n\nAs a Retail Guide, they/she/he will create memorable moments for all who stop through our doors! Your focus will be guiding customers sharing your product knowledge and experiences to help support them on their next adventure – big or small. You’ll chat backpacks, jackets, adventure and impact all while sharing our Do Good mission.\n\nWe look to inspire others and you’ll help create a high-impact and vibrant store experience – inspiring others to become fans of the brand. If you're excited by our mission, energized by people, and excited to continue building something meaningful in Jackson we hope you’ll apply.\n\nLet's Do Good – together.\n\nJob Responsibilities (How You’ll Do It):\n\nChampioning Authentic Guest Experiences\n\n- We meet every guest where they are – guiding them through their journey with care, curiosity, and intention.\n- Connect with every guest. Say hello, share your experience, and offer your help and expertise.\n- Educate guests on products, experiences, local highlights as well as our mission and impact.\n- Be an ambassador living Cotopaxi’s values of People, Innovation, and Adventure.\n\nOperations and Impact\n\n- Restock and destock products keeping the store spruced and ready for our guests.\n- Be ready for our guests – open the store on time (and close the store down at the end of the day).\n- Manage the point of sale system making sure customers leave supported and satisfied.\n- Play an active role in creating a store culture that’s uplifting, collaborative, and fun.\n\nExperiences to Highlight (What You’ll Bring):\n\n- 18 years or older.\n- Experience in retail or similar high-passed environments is a plus.\n- Energetic and enthusiastic. Excited to share our story and drive deeper connections with our guests.\n- A humanitarian at heart, and someone who believes in our Do Good mission.\n- Have an eye for detail and are highly organized.\n- Strong accountability and self guidance.\n- Flexibility – Ability to work varying hours to support the team – at least 2 weekdays and 1 weekend.\n- Can happily work throughout the holiday season (including the Friday after Thanksgiving).\n- Ability to lift up to 50 lbs and work on your feet – this is an active role.\n\nJob Benefits (The Perks):\n\nWe deeply care about our employees and are proud of our commitment and investment in our team. We prioritize wages and benefits and always keep the employee experience in mind as we work to create a quality work-life balance for everyone.\n\nHere is a snapshot of the benefits we provide:\n\nWellness Benefits\n\n- Company paid volunteer time.\n- 401(k) plan with employer match.\n- Adventure Days: Two team building moments for the store to recharge and reconnect together.\n\nUniquely Us\n\n- Live the brand you love with 60% off Cotopaxi products.\n- Dig deeper and expand through our intentionally curated learning and development opportunities.\n- Kit yourself out with the help of additional outdoor brand discounts to support any adventure.\n- Stay connected no matter your location or department through regular virtual/in-person celebrations.\n- Be part of a vibrant, values-driven culture that champions purpose, performance, and belonging in everything we do.\n\n_We’re on a mission to Do Good - for people and the planet - and we know that starts with our team. Cotopaxi is proud to be a brand that celebrates every person for who they are and what they bring to the table. No matter your background, age, race, gender, ability, or faith - you belong here._\n\n_You don’t have to come from the outdoor industry to make an impact with us. We value curiosity, compassion, and the courage to collaborate openly. So tell us your story - how your journey has shaped you and how you’d like to help Cotopaxi Do Good. We can’t wait to meet you._\n\nCotopaxi participates in E-Verify and will provide the federal government with your Form I-9 information to confirm that you are authorized to work in the U.S.\n\nJob Compensation: $23.00/hr plus bonus potential",
    "raw_employment_type": "PART_TIME",
    "raw_valid_through": "2027-01-06",
    "raw_experience": "Entry Level",
@@ -3286,7 +3727,14 @@
      "lng": -110.7624,
      "quote": "Jackson, WY"
     }
-   ]
+   ],
+   "salary": {
+    "min": 23.0,
+    "max": 23.0,
+    "period": "hour",
+    "currency": "USD",
+    "quote": "Job Compensation: $23.00/hr plus bonus potential"
+   }
   },
   "expected": {
    "job_type": "Part-time (year-round)",
@@ -3335,7 +3783,14 @@
      "lng": -121.3153,
      "quote": "Bend, OR"
     }
-   ]
+   ],
+   "salary": {
+    "min": 65000,
+    "max": 70000,
+    "period": "year",
+    "currency": "USD",
+    "quote": "Job Compensation: $65-70k annually plus bonus potential"
+   }
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -3364,7 +3819,7 @@
     "region": "ID",
     "country": null
    },
-   "raw_description": "## Retail Store Manager\n\nBoise, ID\n\nFull Time\n\nRetail\n\nMid Level\n\nAbout Cotopaxi:\n\nWe make adventure travel gear to empower people to see the world and make it better. As a Certified B Corporation, our Gear for GoodⓇ promise drives everything we do - from ethical and sustainable sourcing to products built to last and create lasting change. Through the Cotopaxi Foundation, we dedicate 1% of our revenue to nonprofits that fight poverty and support communities in need. So far, we’ve helped more than 4.25 million people experiencing extreme poverty - and we’re just getting started.\n\nOur team is full of passionate, curious, and mission-driven people who love adventure and believe business can be a force for good. Whether you’re working from a retail shop, our Salt Lake City HQ, your home, or your van in the woods, you’ll find connection, collaboration, and a shared drive to make a difference.\n\nJob Overview (What You’ll Do):\n\nCotopaxi is scouting its next people-first leader to guide our Boise team!\n\nThis isn’t your average retail channel. Our brick & mortar stores are hubs for connection, inspiration, and adventure. We view profit as a byproduct of good conversation where every guest interaction is a chance to create meaningful connections and experiences that are more personal, inclusive, and impactful. Whether you’re kitting someone out for their first outdoor adventure or outfitting a regular with our newest gear, you thrive off of creating fireside moments that further integrate us intentionally within the local community.\n\nAs the Store Manager, they/she/he will take the reins and lead all aspects of store operations – from coaching and development to P&L ownership and local community engagement. You’ll continue building a team culture rooted in camaraderie, collaboration, and shared purpose.\n\nThis role is ideal for someone who thrives on connection, builds trust through action, and loves growing others. You’ll be a key leader in our retail herd helping scale our unique retail experience. If you're excited by our mission, energized by people, and ready to continue building something meaningful in Boisewe hope you’ll apply.\n\nLet's Do Good – together.\n\nJob Responsibilities (How You’ll Do It):\n\nChampioning Authentic Guest Experiences\n\n- We meet every guest where they are – guiding them through their journey with care, curiosity, and intention.\n- Lead by example on the sales floor – modeling storytelling, connection, and authentic guest experiences.\n- Build and coach a best-in-class team that not only drives sales, but local impact.\n- Create training moments that energize, develop, and celebrate your Guides.\n- Inspire your herd by living Cotopaxi’s values – People, Innovation, and Adventure – and drive deeper connection to our impact and mission.\n\nOperations and Impact\n\n- Manage all aspects of the business including budgeting and P&Ls.\n- Drive KPI success while staying rooted in purpose, not pressure.\n- Manage inventory, merchandising, and back-of-house operations.\n- Collaborate with your regional leader on business development and strategy.\n- Plan monthly community and revenue-driven events that create meaningful local connections.\n- Lead the hiring, scheduling, and development of your store team.\n\nThe Ideal Candidate (What You’ll Bring):\n\n- 2+ years of experience managing a team of 10+ in a retail environment.\n- A strong sense of ownership and pride in leading people and building community.\n- Comfort with ambiguity, problem-solving, and rapid adaptation.\n- A knack for using data to inform decisions and improve performance.\n- You’ve successfully hired, trained, and developed high-performing teams. You lead with inclusion, recognizing that diverse perspectives make teams stronger and communities more connected.\n- You’re skilled at building thoughtful, efficient schedules that balance business goals with team well-being ensuring coverage, flexibility, and fairness.\n- An entrepreneurial mindset – you're energized by launching something new and learning fast.\n- Experience with Google Workspace and Microsoft Office – NetSuite is a plus.\n- Flexibility – Ability to work varying hours to support your team and business needs.\n- Ability to lift up to 50 lbs and work on your feet – this is an active role.\n\nJob Benefits (The Perks):\n\nWe deeply care about our employees and are proud of our commitment and investment in our team. We prioritize wages and benefits and always keep the employee experience in mind as we work to create a quality work-life balance for everyone.\n\nHere is a snapshot of the benefits we provide:\n\nCore Benefits\n\n- Medical, dental and vision benefits with HSA, FSA, and DCSA options.\n- Company paid basic life insurance with the option to purchase additional coverage.\n- Voluntary short-term and long-term disability coverage.\n- Voluntary accident and critical illness insurance.\n- Company paid employee assistance program.\n\nWellness Benefits\n\n- Company-paid volunteer time.\n- 401(k) plan with employer match.\n- Unlimited responsible PTO.\n- Adventure Days: Two team building moments for the store to recharge and reconnect together.\n\nUniquely Us\n\n- Live the brand you love with 60% off Cotopaxi products.\n- Dig deeper and expand through our intentionally curated learning and development opportunities.\n- Kit yourself out with the help of additional outdoor brand discounts to support any adventure.\n- Stay connected no matter your location or department through regular virtual/in-person celebrations.\n- Be part of a vibrant, values-driven culture that champions purpose, performance, and belonging in everything we do.\n\n_We’re on a mission to Do Good - for people and the planet - and we know that starts with our team. Cotopaxi is proud to be a brand that celebrates every person for who they are and what they bring to the table. No matter your background, age, race, gender, ability, or faith - you belong here._\n\n_You don’t have to come from the outdoor industry to make an impact with us. We value curiosity, compassion, and the courage to collaborate openly. So tell us your story - how your journey has shaped you and how you’d like to help Cotopaxi Do Good. We can’t wait to meet you._\n\nCotopaxi participates in E-Verify and will provide the federal government with your Form I-9 information to confirm that you are authorized to work in the U.S.",
+   "raw_description": "## Retail Store Manager\n\nBoise, ID\n\nFull Time\n\nRetail\n\nMid Level\n\nAbout Cotopaxi:\n\nWe make adventure travel gear to empower people to see the world and make it better. As a Certified B Corporation, our Gear for GoodⓇ promise drives everything we do - from ethical and sustainable sourcing to products built to last and create lasting change. Through the Cotopaxi Foundation, we dedicate 1% of our revenue to nonprofits that fight poverty and support communities in need. So far, we’ve helped more than 4.25 million people experiencing extreme poverty - and we’re just getting started.\n\nOur team is full of passionate, curious, and mission-driven people who love adventure and believe business can be a force for good. Whether you’re working from a retail shop, our Salt Lake City HQ, your home, or your van in the woods, you’ll find connection, collaboration, and a shared drive to make a difference.\n\nJob Overview (What You’ll Do):\n\nCotopaxi is scouting its next people-first leader to guide our Boise team!\n\nThis isn’t your average retail channel. Our brick & mortar stores are hubs for connection, inspiration, and adventure. We view profit as a byproduct of good conversation where every guest interaction is a chance to create meaningful connections and experiences that are more personal, inclusive, and impactful. Whether you’re kitting someone out for their first outdoor adventure or outfitting a regular with our newest gear, you thrive off of creating fireside moments that further integrate us intentionally within the local community.\n\nAs the Store Manager, they/she/he will take the reins and lead all aspects of store operations – from coaching and development to P&L ownership and local community engagement. You’ll continue building a team culture rooted in camaraderie, collaboration, and shared purpose.\n\nThis role is ideal for someone who thrives on connection, builds trust through action, and loves growing others. You’ll be a key leader in our retail herd helping scale our unique retail experience. If you're excited by our mission, energized by people, and ready to continue building something meaningful in Boisewe hope you’ll apply.\n\nLet's Do Good – together.\n\nJob Responsibilities (How You’ll Do It):\n\nChampioning Authentic Guest Experiences\n\n- We meet every guest where they are – guiding them through their journey with care, curiosity, and intention.\n- Lead by example on the sales floor – modeling storytelling, connection, and authentic guest experiences.\n- Build and coach a best-in-class team that not only drives sales, but local impact.\n- Create training moments that energize, develop, and celebrate your Guides.\n- Inspire your herd by living Cotopaxi’s values – People, Innovation, and Adventure – and drive deeper connection to our impact and mission.\n\nOperations and Impact\n\n- Manage all aspects of the business including budgeting and P&Ls.\n- Drive KPI success while staying rooted in purpose, not pressure.\n- Manage inventory, merchandising, and back-of-house operations.\n- Collaborate with your regional leader on business development and strategy.\n- Plan monthly community and revenue-driven events that create meaningful local connections.\n- Lead the hiring, scheduling, and development of your store team.\n\nThe Ideal Candidate (What You’ll Bring):\n\n- 2+ years of experience managing a team of 10+ in a retail environment.\n- A strong sense of ownership and pride in leading people and building community.\n- Comfort with ambiguity, problem-solving, and rapid adaptation.\n- A knack for using data to inform decisions and improve performance.\n- You’ve successfully hired, trained, and developed high-performing teams. You lead with inclusion, recognizing that diverse perspectives make teams stronger and communities more connected.\n- You’re skilled at building thoughtful, efficient schedules that balance business goals with team well-being ensuring coverage, flexibility, and fairness.\n- An entrepreneurial mindset – you're energized by launching something new and learning fast.\n- Experience with Google Workspace and Microsoft Office – NetSuite is a plus.\n- Flexibility – Ability to work varying hours to support your team and business needs.\n- Ability to lift up to 50 lbs and work on your feet – this is an active role.\n\nJob Benefits (The Perks):\n\nWe deeply care about our employees and are proud of our commitment and investment in our team. We prioritize wages and benefits and always keep the employee experience in mind as we work to create a quality work-life balance for everyone.\n\nHere is a snapshot of the benefits we provide:\n\nCore Benefits\n\n- Medical, dental and vision benefits with HSA, FSA, and DCSA options.\n- Company paid basic life insurance with the option to purchase additional coverage.\n- Voluntary short-term and long-term disability coverage.\n- Voluntary accident and critical illness insurance.\n- Company paid employee assistance program.\n\nWellness Benefits\n\n- Company-paid volunteer time.\n- 401(k) plan with employer match.\n- Unlimited responsible PTO.\n- Adventure Days: Two team building moments for the store to recharge and reconnect together.\n\nUniquely Us\n\n- Live the brand you love with 60% off Cotopaxi products.\n- Dig deeper and expand through our intentionally curated learning and development opportunities.\n- Kit yourself out with the help of additional outdoor brand discounts to support any adventure.\n- Stay connected no matter your location or department through regular virtual/in-person celebrations.\n- Be part of a vibrant, values-driven culture that champions purpose, performance, and belonging in everything we do.\n\n_We’re on a mission to Do Good - for people and the planet - and we know that starts with our team. Cotopaxi is proud to be a brand that celebrates every person for who they are and what they bring to the table. No matter your background, age, race, gender, ability, or faith - you belong here._\n\n_You don’t have to come from the outdoor industry to make an impact with us. We value curiosity, compassion, and the courage to collaborate openly. So tell us your story - how your journey has shaped you and how you’d like to help Cotopaxi Do Good. We can’t wait to meet you._\n\nCotopaxi participates in E-Verify and will provide the federal government with your Form I-9 information to confirm that you are authorized to work in the U.S.\n\nJob Compensation: $65-70k plus bonus potential",
    "raw_employment_type": "FULL_TIME",
    "raw_valid_through": "2027-01-19",
    "raw_experience": "Mid Level",
@@ -3390,7 +3845,14 @@
      "lng": -116.2023,
      "quote": "Boise, ID"
     }
-   ]
+   ],
+   "salary": {
+    "min": 65000,
+    "max": 70000,
+    "period": "year",
+    "currency": "USD",
+    "quote": "Job Compensation: $65-70k plus bonus potential"
+   }
   },
   "expected": {
    "job_type": "Full-time (year-round)",
@@ -3419,7 +3881,7 @@
     "region": "OR",
     "country": null
    },
-   "raw_description": "## Retail Supervisor\n\nTigard, OR\n\nFull Time\n\nRetail\n\nEntry Level\n\nAbout Cotopaxi:\n\nWe make adventure travel gear to empower people to see the world and make it better. As a Certified B Corporation, our Gear for GoodⓇ promise drives everything we do - from ethical and sustainable sourcing to products built to last and create lasting change. Through the Cotopaxi Foundation, we dedicate 1% of our revenue to nonprofits that fight poverty and support communities in need. So far, we’ve helped more than 4.25 million people experiencing extreme poverty - and we’re just getting started.\n\nOur team is full of passionate, curious, and mission-driven people who love adventure and believe business can be a force for good. Whether you’re working from a retail shop, our Salt Lake City HQ, your home, or your van in the woods, you’ll find connection, collaboration, and a shared drive to make a difference.\n\nJob Overview (What You’ll Do):\n\nThis isn’t your average retail channel. Our brick & mortar stores are hubs for connection, inspiration, and adventure. We view profit as a byproduct of good conversation where every guest interaction is a chance to create meaningful connections and experiences that are more personal, inclusive, and impactful. Whether you’re kitting someone out for their first outdoor adventure or outfitting a regular with our newest gear, you thrive off of creating fireside moments.\n\nAs a Lead Guide, they/she/he is the bridge between the sales floor and store leadership, helping elevate both guest experiences and team culture. Whether you’re guiding guests through our mission or coaching fellow Guides on product knowledge, you lead with curiosity, intention, and authenticity.\n\nThis role is ideal for a community builder, a team energizer, and a retail pro who thrives on connection. If you're excited by our mission, energized by people, and excited to continue building something meaningful in Tigardwe hope you’ll apply.\n\nLet's Do Good – together.\n\nJob Responsibilities (How You’ll Do It):\n\nChampioning Authentic Guest Experiences\n\n- We meet every guest where they are – guiding them through their journey with care, curiosity, and intention.\n- Bring energy and personality to every guest interaction – making connections that go beyond transactions.\n- Support your team in delivering consistent, high-impact guest experiences rooted in Cotopaxi’s values.\n- Be a go-to resource on products, local adventures, and our Do Good mission.\n\nOperations and Impact\n\n- Help open and close the store and ensure daily operations run smoothly.\n- Support inventory management, merchandising, and back-of-house organization.\n- Delegate tasks, manage priorities, and uphold store standards that keep things spruced and ready.\n- Offer real-time feedback that grows confidence and strengthens team camaraderie.\n- Support new hire onboarding and help shape a team that reflects our values.\n\nThe Ideal Candidate (What You’ll Bring):\n\n- 18 years or older.\n- 1+ year of retail experience, ideally in a Lead or Supervisor role.\n- Energized by people, storytelling, and authentic connection.\n- A natural motivator and team builder – you lift others up.\n- Have an eye for detail and are highly organized.\n- A growth mindset – flexible, creative, and proactive.\n- A love for community, adventure, and impact – and a belief in our Do Good mission.\n- Flexibility with scheduling to support the team and business needs including holidays.\n- Ability to lift up to 50 lbs and work on your feet – this is an active role.\n\nJob Benefits (The Perks):\n\nWe deeply care about our employees and are proud of our commitment and investment in our team. We prioritize wages and benefits and always keep the employee experience in mind as we work to create a quality work-life balance for everyone.\n\nHere is a snapshot of the benefits we provide:\n\nWellness Benefits\n\n- Company-paid Volunteer Time Off.\n- 401(k) plan with employer match.\n- Adventure Days: Two team building moments for the store to recharge and reconnect together.\n\nUniquely Us\n\n- Live the brand you love with 60% off Cotopaxi products.\n- Dig deeper and expand through our intentionally curated learning and development opportunities.\n- Kit yourself out with the help of additional outdoor brand discounts to support any adventure.\n- Stay connected no matter your location or department through regular virtual/in-person celebrations.\n- Be part of a vibrant, values-driven culture that champions purpose, performance, and belonging in everything we do.\n\n_We’re on a mission to Do Good - for people and the planet - and we know that starts with our team. Cotopaxi is proud to be a brand that celebrates every person for who they are and what they bring to the table. No matter your background, age, race, gender, ability, or faith - you belong here._\n\n_You don’t have to come from the outdoor industry to make an impact with us. We value curiosity, compassion, and the courage to collaborate openly. So tell us your story - how your journey has shaped you and how you’d like to help Cotopaxi Do Good. We can’t wait to meet you._\n\n**Cotopaxi participates in E-Verify and will provide the federal government with your Form I-9 information to confirm that you are authorized to work in the U.S.**",
+   "raw_description": "## Retail Supervisor\n\nTigard, OR\n\nFull Time\n\nRetail\n\nEntry Level\n\nAbout Cotopaxi:\n\nWe make adventure travel gear to empower people to see the world and make it better. As a Certified B Corporation, our Gear for GoodⓇ promise drives everything we do - from ethical and sustainable sourcing to products built to last and create lasting change. Through the Cotopaxi Foundation, we dedicate 1% of our revenue to nonprofits that fight poverty and support communities in need. So far, we’ve helped more than 4.25 million people experiencing extreme poverty - and we’re just getting started.\n\nOur team is full of passionate, curious, and mission-driven people who love adventure and believe business can be a force for good. Whether you’re working from a retail shop, our Salt Lake City HQ, your home, or your van in the woods, you’ll find connection, collaboration, and a shared drive to make a difference.\n\nJob Overview (What You’ll Do):\n\nThis isn’t your average retail channel. Our brick & mortar stores are hubs for connection, inspiration, and adventure. We view profit as a byproduct of good conversation where every guest interaction is a chance to create meaningful connections and experiences that are more personal, inclusive, and impactful. Whether you’re kitting someone out for their first outdoor adventure or outfitting a regular with our newest gear, you thrive off of creating fireside moments.\n\nAs a Lead Guide, they/she/he is the bridge between the sales floor and store leadership, helping elevate both guest experiences and team culture. Whether you’re guiding guests through our mission or coaching fellow Guides on product knowledge, you lead with curiosity, intention, and authenticity.\n\nThis role is ideal for a community builder, a team energizer, and a retail pro who thrives on connection. If you're excited by our mission, energized by people, and excited to continue building something meaningful in Tigardwe hope you’ll apply.\n\nLet's Do Good – together.\n\nJob Responsibilities (How You’ll Do It):\n\nChampioning Authentic Guest Experiences\n\n- We meet every guest where they are – guiding them through their journey with care, curiosity, and intention.\n- Bring energy and personality to every guest interaction – making connections that go beyond transactions.\n- Support your team in delivering consistent, high-impact guest experiences rooted in Cotopaxi’s values.\n- Be a go-to resource on products, local adventures, and our Do Good mission.\n\nOperations and Impact\n\n- Help open and close the store and ensure daily operations run smoothly.\n- Support inventory management, merchandising, and back-of-house organization.\n- Delegate tasks, manage priorities, and uphold store standards that keep things spruced and ready.\n- Offer real-time feedback that grows confidence and strengthens team camaraderie.\n- Support new hire onboarding and help shape a team that reflects our values.\n\nThe Ideal Candidate (What You’ll Bring):\n\n- 18 years or older.\n- 1+ year of retail experience, ideally in a Lead or Supervisor role.\n- Energized by people, storytelling, and authentic connection.\n- A natural motivator and team builder – you lift others up.\n- Have an eye for detail and are highly organized.\n- A growth mindset – flexible, creative, and proactive.\n- A love for community, adventure, and impact – and a belief in our Do Good mission.\n- Flexibility with scheduling to support the team and business needs including holidays.\n- Ability to lift up to 50 lbs and work on your feet – this is an active role.\n\nJob Benefits (The Perks):\n\nWe deeply care about our employees and are proud of our commitment and investment in our team. We prioritize wages and benefits and always keep the employee experience in mind as we work to create a quality work-life balance for everyone.\n\nHere is a snapshot of the benefits we provide:\n\nWellness Benefits\n\n- Company-paid Volunteer Time Off.\n- 401(k) plan with employer match.\n- Adventure Days: Two team building moments for the store to recharge and reconnect together.\n\nUniquely Us\n\n- Live the brand you love with 60% off Cotopaxi products.\n- Dig deeper and expand through our intentionally curated learning and development opportunities.\n- Kit yourself out with the help of additional outdoor brand discounts to support any adventure.\n- Stay connected no matter your location or department through regular virtual/in-person celebrations.\n- Be part of a vibrant, values-driven culture that champions purpose, performance, and belonging in everything we do.\n\n_We’re on a mission to Do Good - for people and the planet - and we know that starts with our team. Cotopaxi is proud to be a brand that celebrates every person for who they are and what they bring to the table. No matter your background, age, race, gender, ability, or faith - you belong here._\n\n_You don’t have to come from the outdoor industry to make an impact with us. We value curiosity, compassion, and the courage to collaborate openly. So tell us your story - how your journey has shaped you and how you’d like to help Cotopaxi Do Good. We can’t wait to meet you._\n\n**Cotopaxi participates in E-Verify and will provide the federal government with your Form I-9 information to confirm that you are authorized to work in the U.S.**\n\nJob Compensation: $20.50/hr plus bonus potential",
    "raw_employment_type": "FULL_TIME",
    "raw_valid_through": "2027-01-21",
    "raw_experience": "Entry Level",
@@ -3441,11 +3903,18 @@
      "state_name": "Oregon",
      "country_code": "US",
      "country_name": "United States",
-     "lat": 45.4316,
+     "lat": 45.4312,
      "lng": -122.7713,
      "quote": "Tigard, OR"
     }
-   ]
+   ],
+   "salary": {
+    "min": 20.5,
+    "max": 20.5,
+    "period": "hour",
+    "currency": "USD",
+    "quote": "Job Compensation: $20.50/hr plus bonus potential"
+   }
   },
   "expected": {
    "job_type": "Part-time (year-round)",
@@ -3499,7 +3968,14 @@
      "lng": 4.4025,
      "quote": "Antwerp, Belgium"
     }
-   ]
+   ],
+   "salary": {
+    "min": 58464,
+    "max": 73080,
+    "period": "year",
+    "currency": "EUR",
+    "quote": "Hiring Range: €58,464.00 EUR - €73,080.00 EUR\nannually"
+   }
   },
   "expected": {
    "job_type": "Full-time (year-round)",

@@ -1,15 +1,11 @@
 """
 Code eval: runs the payload logic over tests/golden/golden_set.json and compares
 the 4 priority fields with the expected values. No AI calls, no network: the
-AI's employment_type saved with each posting is reused.
+AI's answers saved with each posting are reused (re-record them with record_ai.py).
 
 Run from the repo root:  python tests/golden/run_eval.py
 Writes tests/golden/results/<timestamp>.json and prints a summary plus failures.
 Exits with 1 when any field fails, so CI stops.
-
-Salary is re-extracted from the text so salary.py changes show up here. The
-cleaned description lacks JazzHR's "Job Compensation:" line, so it's added back
-from page_fields (the scraper reads it from the raw markdown).
 """
 import collections
 import json
@@ -21,7 +17,7 @@ from datetime import datetime
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 
 from scraper.payload import build_payload  # noqa: E402
-from scraper.salary import extract_salary  # noqa: E402
+from scraper.salary import resolve_salary  # noqa: E402
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 FIELDS = ("job_type", "location", "experience", "salary")
@@ -37,12 +33,6 @@ PLATFORMS = {"myworkdayjobs.com": "workday", "applytojob.com": "jazzhr", "rei.jo
 def _platform(url):
     host = (url or "").split("/")[2] if "://" in (url or "") else ""
     return next((p for suffix, p in PLATFORMS.items() if host == suffix or host.endswith("." + suffix)), "unknown")
-
-
-def _salary_text(job):
-    text = job.get("raw_description") or ""
-    compensation = (job.get("page_fields") or {}).get("job compensation")
-    return f"{text}\nJob Compensation: {compensation}" if compensation else text
 
 
 def _location(l):
@@ -77,7 +67,8 @@ def main():
     golden = json.load(open(os.path.join(HERE, "golden_set.json"), encoding="utf-8"))
     rows = []
     for g in golden:
-        job = {**g["input"], **extract_salary(_salary_text(g["input"]))}
+        i = g["input"]
+        job = {**i, **resolve_salary(i.get("salary"), i.get("raw_description") or "", i.get("raw_base_salary"))}
         got = _format(build_payload(job))
         for field in FIELDS:
             rows.append({"id": g["id"], "company": g["company"], "platform": _platform(g["input"]["url"]),
