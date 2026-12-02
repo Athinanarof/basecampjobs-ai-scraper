@@ -65,7 +65,7 @@ class PayloadLocationTest(unittest.TestCase):
         self.assertEqual([l["city"] for l in payload["locations"]], ["Reno", "Verdi"])
 
 
-# Real Eastpak (VF Workday) text and JSON-LD, scraped 2026-12-01.
+# Real Eastpak (VF Workday) text and JSON-LD.
 EASTPAK_TEXT = "**Eastpak Global** is looking for an exceptional **Product Manager** to join our **Product** team based in **Antwerp, Belgium**."
 EASTPAK_JSONLD = {"city": "EMEA &gt; BEL &gt; Antwerp &gt; Antwerp - VF Europe Link 1", "region": None, "country": "Belgium"}
 EASTPAK_AI = {"city": "Antwerp", "state_code": "VAN", "state_name": "Antwerpen", "country_code": "BE",

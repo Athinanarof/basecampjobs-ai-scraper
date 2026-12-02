@@ -78,7 +78,7 @@ _INVALID_POSTING_PATTERNS = [
     r"position has been filled",  # Vail Resorts
     r"doesn.t exist",          # Workday 404
     r"does not exist",
-    r"There are \d+ error\(s\)",  # Workday error page, titled "Sign In" (e.g. a Similar Jobs link with a doubled path)
+    r"There are \d+ error\(s\)",  # Workday error page
 ]
 
 
@@ -128,9 +128,7 @@ def _clean_markdown(text: str) -> str:
 
 
 # Sections that aren't about the job: links to other jobs, the company profile, and
-# equal-opportunity / diversity statements. Headings seen in real postings (golden set):
-# Workday "Similar Jobs (2)" and "About Us" (VF, Patagonia), Patagonia "Equal Employment
-# Opportunity", VF "Free to Be, Inclusion & Diversity" / "VF Diversity Vision Statement".
+# equal-opportunity / diversity statements.
 _BOILERPLATE_HEADING = re.compile(
     r"^(?:similar jobs\b|about us$|equal (?:employment )?opportunity\b"
     r"|.*inclusion\s*&\s*diversity|.*diversity vision statement|.*vision de .*diversit)",
@@ -251,7 +249,7 @@ async def scrape_all(companies: List[Dict], known_urls: Optional[Set[str]] = Non
             return await asyncio.to_thread(_scrape_company_sync, company, known_urls or set(), report)
 
     results = await asyncio.gather(*[scrape_one(c) for c in companies])
-    # Names joined with "; " because some contain commas ("Outside, Inc").
+    # "; " because some names contain commas.
     if report["no_job_urls"]:
         # Usually a careers page whose jobs live on another site ("Search jobs" button):
         # put that job board's URL in companies.json.
@@ -414,9 +412,8 @@ def scrape_job_url(client: FirecrawlApp, url: str, company_name: str, company_id
         return None
 
 
-# A job ID passed as a parameter, e.g. Greenhouse embeds on the company's own site:
-# "outsideinc.com/openings?gh_jid=5439072008". The name must mention "job" or "jid" and the
-# value must look like an ID (has a digit), so "sign_in?job_board=outside" isn't a job.
+# A job ID passed as a parameter (?gh_jid=123). The name must mention "job" or "jid" and
+# the value must contain a digit, so ?job_board=acme isn't a job.
 _JOB_ID_PARAM = re.compile(r"[?&][a-z_]*(?:job|jid)[a-z_]*=([a-z0-9_-]*\d[a-z0-9_-]*)(?:&|#|$)")
 
 

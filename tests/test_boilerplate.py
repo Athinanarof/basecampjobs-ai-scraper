@@ -14,7 +14,7 @@ from scraper.salary import extract_salary
 GOLDEN = os.path.join(os.path.dirname(__file__), "golden", "golden_set.json")
 EASTPAK_ID = "7a01fed6ebc1"
 
-# Real Workday error page body (VF "Similar Jobs" link, scraped 2026-12-01), titled "Sign In".
+# Real Workday error page body.
 WORKDAY_ERROR_PAGE = """![](https://vfc.wd5.myworkdayjobs.com/vfc_careers/assets/banner)
 
 There are 1 error(s).Use View All button for details.

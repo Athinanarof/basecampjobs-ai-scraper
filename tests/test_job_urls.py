@@ -6,7 +6,7 @@ import unittest
 
 from scraper.firecrawl import _filter_job_urls
 
-# Real links from Outside's careers page, rendered by Firecrawl on 2026-12-01.
+# Real links from Outside's careers page.
 OUTSIDE_LINKS = [
     "https://www.outsideinc.com/openings/#content",
     "https://my.greenhouse.io/users/sign_in?job_board=outside&source=job_alert_board",

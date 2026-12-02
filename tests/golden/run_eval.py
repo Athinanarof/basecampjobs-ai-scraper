@@ -30,8 +30,7 @@ JOB_TYPES = {1: "Full-time (year-round)", 2: "Part-time (year-round)", 3: "Freel
 EXPERIENCE = {1: "Entry-level", 2: "1+ years", 3: "3+ years", 4: "5+ years", 5: "10+ years", 6: "20+ years"}
 PERIODS = {1: "año", 2: "hora", 3: "semana", 4: "mes", 6: "día"}
 # Job platform by the posting URL's host, so scores can be read per platform.
-# rei.jobs is REI's iCIMS-backed site: each job page's data has "ats_code": "icims" and an
-# apply_url on retail-rei.icims.com with the same job ID.
+# rei.jobs runs on iCIMS.
 PLATFORMS = {"myworkdayjobs.com": "workday", "applytojob.com": "jazzhr", "rei.jobs": "icims"}
 
 

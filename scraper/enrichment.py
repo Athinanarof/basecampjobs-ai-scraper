@@ -49,9 +49,8 @@ For every boolean field except is_outdoor_industry, default to false if the post
 """.strip()
 
 
-# Jobs per AI call. With full descriptions, batches of 20 used the whole 8192-token
-# output budget on reasoning and returned nothing (measured 2026-12-01: 3 of 4 batches
-# failed); a batch of 8 used 4283. 5 keeps each call well under the budget.
+# Jobs per AI call. Bigger batches can spend the whole output budget on reasoning and
+# return nothing.
 BATCH_SIZE = 5
 
 
