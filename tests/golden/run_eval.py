@@ -45,6 +45,13 @@ def _salary_text(job):
     return f"{text}\nJob Compensation: {compensation}" if compensation else text
 
 
+def _location(l):
+    """"City, ST"; outside the US the country code is added, since state codes repeat
+    across countries ("Montevideo, MO, UY" isn't Missouri)."""
+    text = f"{l['city'] or '(sin ciudad)'}, {l['stateOrProvince']}"
+    return text if l["country"] == "US" else f"{text}, {l['country']}"
+
+
 def _format(payload):
     s = payload["salaryCompensation"]
     if s.get("salaryCompensationId"):
@@ -54,7 +61,7 @@ def _format(payload):
         salary = "(vacío)"
     return {
         "job_type": JOB_TYPES[payload["jobTypeId"]],
-        "location": " + ".join(f"{l['city'] or '(sin ciudad)'}, {l['stateOrProvince']}" for l in payload["locations"]) or "(vacío)",
+        "location": " + ".join(_location(l) for l in payload["locations"]) or "(vacío)",
         "experience": EXPERIENCE.get(payload["qualifications"].get("yearsOfExperienceId"), "(vacío)"),
         "salary": salary,
     }

@@ -1856,7 +1856,7 @@
   },
   "expected": {
    "job_type": "Seasonal (part-time)",
-   "location": "Kelowna, BC",
+   "location": "Kelowna, BC, CA",
    "experience": "(vacío)",
    "salary": "$20.40 – $22.40 / hora"
   },
@@ -3503,7 +3503,7 @@
   },
   "expected": {
    "job_type": "Full-time (year-round)",
-   "location": "Antwerp, VAN",
+   "location": "Antwerp, VAN, BE",
    "experience": "5+ years",
    "salary": "$58,464.00 – $73,080.00 / año"
   },
