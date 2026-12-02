@@ -3,6 +3,7 @@ import re
 import json
 import logging
 import asyncio
+import time
 from typing import List, Dict, Optional, Set
 from firecrawl import FirecrawlApp
 from selectolax.lexbor import LexborHTMLParser as HTMLParser
@@ -218,6 +219,12 @@ def _get_client() -> FirecrawlApp:
     return _client
 
 
+# Seconds to wait after every Firecrawl request (map, fallback render, job page). The free
+# plan allows 10 requests/min (one per 6s); without the pause after maps, a discovery-only
+# run hit "Rate limit exceeded" from the 11th request (2026-12-01).
+FIRECRAWL_PAUSE_SECONDS = 7
+
+
 def _jobs_per_company_cap() -> int:
     """Max job pages scraped per company per run. Defaults to 5."""
     return int(os.environ.get("FIRECRAWL_JOBS_PER_COMPANY", "5"))
@@ -228,12 +235,20 @@ async def scrape_all(companies: List[Dict], known_urls: Optional[Set[str]] = Non
     combine to ~26 req/min, over the free plan's 10 req/min limit.
     known_urls: normalized URLs Basecamp already has, skipped before scraping."""
     semaphore = asyncio.Semaphore(1)
+    report: Dict[str, List[str]] = {"no_job_urls": [], "failed": []}
 
     async def scrape_one(company: Dict) -> List[Dict]:
         async with semaphore:
-            return await asyncio.to_thread(_scrape_company_sync, company, known_urls or set())
+            return await asyncio.to_thread(_scrape_company_sync, company, known_urls or set(), report)
 
     results = await asyncio.gather(*[scrape_one(c) for c in companies])
+    # Names joined with "; " because some contain commas ("Outside, Inc").
+    if report["no_job_urls"]:
+        # Usually a careers page whose jobs live on another site ("Search jobs" button):
+        # put that job board's URL in companies.json.
+        logging.warning(f"Sources with no job URLs found, check their URL in companies.json: {'; '.join(report['no_job_urls'])}")
+    if report["failed"]:
+        logging.error(f"Sources where discovery failed (Firecrawl error, e.g. rate limit), retry them: {'; '.join(report['failed'])}")
     return [job for company_jobs in results for job in company_jobs]
 
 
@@ -249,7 +264,9 @@ def _drop_known(urls: List[str], known: Set[str]) -> List[str]:
     return fresh
 
 
-def _scrape_company_sync(company: Dict, known_urls: Set[str]) -> List[Dict]:
+def _scrape_company_sync(company: Dict, known_urls: Set[str], report: Optional[Dict[str, List[str]]] = None) -> List[Dict]:
+    """report: the company's name is added to report["no_job_urls"] when its page gives no
+    job URLs, or to report["failed"] when Firecrawl errors on the last discovery attempt."""
     client = _get_client()
     career_url = company["url"]
     name = company["name"]
@@ -265,6 +282,7 @@ def _scrape_company_sync(company: Dict, known_urls: Set[str]) -> List[Dict]:
         all_links = [l.url if hasattr(l, "url") else str(l) for l in raw_links]
     except Exception as e:
         logging.error(f"{name}: map failed — {e}")
+    time.sleep(FIRECRAWL_PAUSE_SECONDS)
 
     job_urls = _filter_job_urls(all_links)
 
@@ -275,13 +293,19 @@ def _scrape_company_sync(company: Dict, known_urls: Set[str]) -> List[Dict]:
             all_links = result.links if hasattr(result, "links") else (result.get("links", []) if isinstance(result, dict) else [])
         except Exception as e:
             logging.error(f"{name}: fallback link discovery failed — {e}")
+            if report is not None:
+                report["failed"].append(name)
             return []
+        finally:
+            time.sleep(FIRECRAWL_PAUSE_SECONDS)
         job_urls = _filter_job_urls(all_links)
 
     logging.info(f"{name}: {len(job_urls)} job URLs found ({len(all_links)} total links mapped)")
 
     if not job_urls:
         logging.warning(f"{name}: no job URLs matched after filtering")
+        if report is not None:
+            report["no_job_urls"].append(name)
         return []
 
     new_urls = filter_new(_drop_known(job_urls, known_urls))
@@ -294,14 +318,13 @@ def _scrape_company_sync(company: Dict, known_urls: Set[str]) -> List[Dict]:
 
     # Capped per company via FIRECRAWL_JOBS_PER_COMPANY. Only new (not-yet-cached)
     # URLs reach here, so scraping walks forward through a company's listings
-    # over time. 7s sleep keeps us under the free plan's 10 req/min.
-    import time
+    # over time. The pause keeps us under the free plan's 10 req/min.
     jobs = []
     for url in new_urls[:_jobs_per_company_cap()]:
         job = scrape_job_url(client, url, name, company.get("companyId"))
         if job:
             jobs.append(job)
-        time.sleep(7)
+        time.sleep(FIRECRAWL_PAUSE_SECONDS)
 
     logging.info(f"{name}: {len(jobs)} jobs scraped")
     return jobs
@@ -396,6 +419,12 @@ def scrape_job_url(client: FirecrawlApp, url: str, company_name: str, company_id
         return None
 
 
+# A job ID passed as a parameter, e.g. Greenhouse embeds on the company's own site:
+# "outsideinc.com/openings?gh_jid=5439072008". The name must mention "job" or "jid" and the
+# value must look like an ID (has a digit), so "sign_in?job_board=outside" isn't a job.
+_JOB_ID_PARAM = re.compile(r"[?&][a-z_]*(?:job|jid)[a-z_]*=([a-z0-9_-]*\d[a-z0-9_-]*)(?:&|#|$)")
+
+
 def _filter_job_urls(urls: List[str]) -> List[str]:
     seen: set = set()
     filtered: List[str] = []
@@ -405,7 +434,7 @@ def _filter_job_urls(urls: List[str]) -> List[str]:
             continue
         seen.add(url)
         lower = url.lower()
-        has_job_pattern = any(p in lower for p in JOB_URL_PATTERNS)
+        has_job_pattern = any(p in lower for p in JOB_URL_PATTERNS) or bool(_JOB_ID_PARAM.search(lower))
         is_excluded = any(p in lower for p in EXCLUDE_PATTERNS) or _BARE_APPLY_SUFFIX.search(lower.split("?")[0])
         if has_job_pattern and not is_excluded:
             filtered.append(url)
