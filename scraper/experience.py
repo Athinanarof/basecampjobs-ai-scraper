@@ -3,7 +3,8 @@ Basecamp's YearsOfExperience id for a posting, decided in code (no AI).
 
 Years stated in the text win, using the lowest requirement (the client's
 choice) and the lower bound of each range ("3-5 years" -> 3+). Without years, a level label
-("Entry Level") is used. None when the posting says nothing.
+("Entry Level") is used. 1+ years when the posting says nothing; None for a level label
+that isn't mapped yet ("Senior Level").
 """
 import re
 from typing import Optional
@@ -52,4 +53,4 @@ def resolve_experience(text: Optional[str], level: Optional[str]) -> Optional[in
         return _bucket(years)
     if level:
         return _LEVELS.get(level.lower().replace("-", " ").split()[0])
-    return None
+    return FROM_1  # the posting states no experience: 1+ years

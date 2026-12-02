@@ -101,7 +101,7 @@
   "expected": {
    "job_type": "Seasonal (part-time)",
    "location": "Santa Cruz, CA",
-   "experience": "(vacío)",
+   "experience": "1+ years",
    "salary": "$17.48 – $19.80 / hora"
   },
   "status": {
@@ -157,7 +157,7 @@
   "expected": {
    "job_type": "Full-time (year-round)",
    "location": "Carle Place, NY",
-   "experience": "(vacío)",
+   "experience": "1+ years",
    "salary": "$21.97 – $26.35 / hora"
   },
   "status": {
@@ -381,7 +381,7 @@
   "expected": {
    "job_type": "Full-time (year-round)",
    "location": "Kentwood, MI",
-   "experience": "(vacío)",
+   "experience": "1+ years",
    "salary": "$15.32 – $17.36 / hora"
   },
   "status": {
@@ -437,7 +437,7 @@
   "expected": {
    "job_type": "Seasonal (part-time)",
    "location": "Albuquerque, NM",
-   "experience": "(vacío)",
+   "experience": "1+ years",
    "salary": "$14.26 – $16.14 / hora"
   },
   "status": {
@@ -493,7 +493,7 @@
   "expected": {
    "job_type": "Full-time (year-round)",
    "location": "Goodyear, AZ",
-   "experience": "(vacío)",
+   "experience": "1+ years",
    "salary": "$17.84 – $19.99 / hora"
   },
   "status": {
@@ -773,7 +773,7 @@
   "expected": {
    "job_type": "Part-time (year-round)",
    "location": "Marina del Rey, CA",
-   "experience": "(vacío)",
+   "experience": "1+ years",
    "salary": "$17.48 – $19.79 / hora"
   },
   "status": {
@@ -885,7 +885,7 @@
   "expected": {
    "job_type": "Seasonal (part-time)",
    "location": "Corte Madera, CA",
-   "experience": "(vacío)",
+   "experience": "1+ years",
    "salary": "$19.46 – $22.05 / hora"
   },
   "status": {
@@ -941,7 +941,7 @@
   "expected": {
    "job_type": "Full-time (year-round)",
    "location": "Brentwood, TN",
-   "experience": "(vacío)",
+   "experience": "1+ years",
    "salary": "$14.26 – $16.14 / hora"
   },
   "status": {
@@ -1053,7 +1053,7 @@
   "expected": {
    "job_type": "Full-time (year-round)",
    "location": "Tigard, OR",
-   "experience": "(vacío)",
+   "experience": "1+ years",
    "salary": "$20.87 – $25.03 / hora"
   },
   "status": {
@@ -1165,7 +1165,7 @@
   "expected": {
    "job_type": "Seasonal (part-time)",
    "location": "Burbank, CA",
-   "experience": "(vacío)",
+   "experience": "1+ years",
    "salary": "$19.19 – $21.77 / hora"
   },
   "status": {
@@ -1221,7 +1221,7 @@
   "expected": {
    "job_type": "Seasonal (part-time)",
    "location": "College Station, TX",
-   "experience": "(vacío)",
+   "experience": "1+ years",
    "salary": "$14.26 – $16.14 / hora"
   },
   "status": {
@@ -1333,7 +1333,7 @@
   "expected": {
    "job_type": "Seasonal (part-time)",
    "location": "Reading, MA",
-   "experience": "(vacío)",
+   "experience": "1+ years",
    "salary": "$18.40 – $20.83 / hora"
   },
   "status": {
@@ -1389,7 +1389,7 @@
   "expected": {
    "job_type": "Seasonal (part-time)",
    "location": "Framingham, MA",
-   "experience": "(vacío)",
+   "experience": "1+ years",
    "salary": "$18.40 – $20.83 / hora"
   },
   "status": {
@@ -1445,7 +1445,7 @@
   "expected": {
    "job_type": "Full-time (year-round)",
    "location": "Sandy, UT",
-   "experience": "(vacío)",
+   "experience": "1+ years",
    "salary": "$18.31 – $21.96 / hora"
   },
   "status": {
@@ -1501,7 +1501,7 @@
   "expected": {
    "job_type": "Full-time (year-round)",
    "location": "Maple Grove, MN",
-   "experience": "(vacío)",
+   "experience": "1+ years",
    "salary": "$18.01 – $20.43 / hora"
   },
   "status": {
@@ -1557,7 +1557,7 @@
   "expected": {
    "job_type": "Seasonal (part-time)",
    "location": "Chesterfield, MO",
-   "experience": "(vacío)",
+   "experience": "1+ years",
    "salary": "$15.32 – $17.36 / hora"
   },
   "status": {
@@ -1613,7 +1613,7 @@
   "expected": {
    "job_type": "Full-time (year-round)",
    "location": "Kalispell, MT",
-   "experience": "(vacío)",
+   "experience": "1+ years",
    "salary": "$19.31 – $21.96 / hora"
   },
   "status": {
@@ -1669,7 +1669,7 @@
   "expected": {
    "job_type": "Seasonal (part-time)",
    "location": "Bailey's Crossroads, VA",
-   "experience": "(vacío)",
+   "experience": "1+ years",
    "salary": "$18.40 – $20.83 / hora"
   },
   "status": {
@@ -1725,7 +1725,7 @@
   "expected": {
    "job_type": "Seasonal (part-time)",
    "location": "San Antonio, TX",
-   "experience": "(vacío)",
+   "experience": "1+ years",
    "salary": "$14.26 – $16.14 / hora"
   },
   "status": {
@@ -2061,7 +2061,7 @@
   "expected": {
    "job_type": "Full-time (year-round)",
    "location": "Dillon, CO",
-   "experience": "(vacío)",
+   "experience": "1+ years",
    "salary": "$19.40 – $20.83 / hora"
   },
   "status": {
@@ -2123,7 +2123,7 @@
   "expected": {
    "job_type": "Seasonal (part-time)",
    "location": "Kelowna, BC, CA",
-   "experience": "(vacío)",
+   "experience": "1+ years",
    "salary": "$20.40 – $22.40 / hora"
   },
   "status": {
@@ -2185,7 +2185,7 @@
   "expected": {
    "job_type": "Seasonal (part-time)",
    "location": "Chicago, IL",
-   "experience": "(vacío)",
+   "experience": "1+ years",
    "salary": "$20.75 – $22.75 / hora"
   },
   "status": {
@@ -2369,7 +2369,7 @@
   "expected": {
    "job_type": "Seasonal (part-time)",
    "location": "Ventura, CA",
-   "experience": "(vacío)",
+   "experience": "1+ years",
    "salary": "$25.90 – $27.90 / hora"
   },
   "status": {
@@ -2501,7 +2501,7 @@
   "expected": {
    "job_type": "Seasonal (full-time)",
    "location": "Reno, NV + Verdi, NV",
-   "experience": "(vacío)",
+   "experience": "1+ years",
    "salary": "$22.05 – $24.05 / hora"
   },
   "status": {
@@ -2562,7 +2562,7 @@
   "expected": {
    "job_type": "Full-time (year-round)",
    "location": "Reno, NV",
-   "experience": "(vacío)",
+   "experience": "1+ years",
    "salary": "$24.50 / hora"
   },
   "status": {

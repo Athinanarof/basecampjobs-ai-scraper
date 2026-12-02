@@ -38,8 +38,9 @@ class ResolveExperienceTest(unittest.TestCase):
         self.assertExperience(text, None, Y5)
 
     def test_age_is_not_experience(self):
-        self.assertExperience("- 18 years or older", None, None)  # Cotopaxi
-        self.assertExperience("Must be at least 21 years of age", None, None)
+        # Not read as years of experience, so the posting states none: the 1+ default.
+        self.assertExperience("- 18 years or older", None, Y1)  # Cotopaxi
+        self.assertExperience("Must be at least 21 years of age", None, Y1)
 
     def test_years_beat_level(self):
         self.assertExperience("- 5+ years of experience in social media", "Mid Level", Y5)  # Cotopaxi Social Media Manager
@@ -49,9 +50,11 @@ class ResolveExperienceTest(unittest.TestCase):
         self.assertExperience("", "Entry-Level", ENTRY)
         self.assertExperience("", "Mid Level", Y3)
 
-    def test_no_signal(self):
-        self.assertExperience("previous retail or related customer service experience preferred", None, None)
-        self.assertExperience("", None, None)
+    def test_no_signal_defaults_to_1_plus(self):
+        self.assertExperience("previous retail or related customer service experience preferred", None, Y1)
+        self.assertExperience("", None, Y1)
+
+    def test_unmapped_level_is_empty(self):
         self.assertExperience("", "Senior Level", None)  # not decided yet
 
 
@@ -61,8 +64,13 @@ class PayloadExperienceTest(unittest.TestCase):
                                  "raw_experience": "Entry Level"})
         self.assertEqual(payload["qualifications"]["yearsOfExperienceId"], Y3)
 
-    def test_omitted_when_unknown(self):
+    def test_1_plus_when_the_posting_says_nothing(self):
         payload = build_payload({"url": "https://example.com/job", "raw_description": "experience preferred"})
+        self.assertEqual(payload["qualifications"]["yearsOfExperienceId"], Y1)
+
+    def test_omitted_for_an_unmapped_level(self):
+        payload = build_payload({"url": "https://example.com/job", "raw_description": "",
+                                 "page_fields": {"job level": "Senior Level"}})
         self.assertNotIn("yearsOfExperienceId", payload["qualifications"])
 
 
