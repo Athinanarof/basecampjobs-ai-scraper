@@ -201,20 +201,35 @@ Runs all steps end-to-end except push: ATS fetch → Firecrawl scrape → dedup 
 
 ## Testing
 
-Two checks, both offline (no API keys, no credits):
+Two checks, both offline (no API keys, no credits), plus one script to refresh the AI's saved answers:
 
 **Unit tests**: rules for each field, one case at a time.
 ```powershell
 .venv\Scripts\python.exe -m unittest discover tests
 ```
 
-**Golden set eval**: runs the field rules over 67 real postings (`tests/golden/golden_set.json`) and compares job type, location, experience and salary with the reviewed correct values. It reuses the AI output saved with each posting, so it makes no AI calls.
+**Golden set (eval)**: 68 real job postings, saved with the correct answer for job type, location, experience and pay, checked by a person. It answers one question: *did my change break a posting that used to come out right?*
+
+Each posting in `tests/golden/golden_set.json` stores:
+1. **The page text**, saved when it was added (`input`). The site is never visited again.
+2. **The AI's answers** about that text (also in `input`: `locations`, `salary`, `employment_type`…).
+3. **The correct answers**, from the person's review (`expected`).
+
+**What to run:**
+
+| You changed… | Run | Cost |
+|---|---|---|
+| code (rules, checks, payload) | `run_eval.py`: re-runs the code on the saved text and answers, prints the score | free |
+| the AI's prompt, model or input | first `record_ai.py` (asks the AI again about the saved text and replaces only its answers), then `run_eval.py` | about $0.13 |
+| nothing; you just want to check | `run_eval.py` (CI runs it on every push) | free |
+
 ```powershell
 .venv\Scripts\python.exe tests\golden\run_eval.py
+.venv\Scripts\python.exe tests\golden\record_ai.py   # needs local.settings.json
 ```
-It prints the score per field and company plus every failure, and saves the detail to `tests/golden/results/<timestamp>.json` (gitignored).
+`run_eval.py` prints the score per field, company and platform plus every failure, and saves the detail to `tests/golden/results/<timestamp>.json` (gitignored). `record_ai.py` doesn't scrape, doesn't add or remove postings, and never changes the correct answers; its token usage and cost go to `tests/golden/ai_usage.json`.
 
-GitHub Actions runs both on every pull request and push (`.github/workflows/tests.yml`), and `deploy.yml` only deploys when they pass. Run them locally before committing changes to `scraper/`. A failure in the eval means a change broke a posting that used to come out right, or a business rule changed and the expected value needs updating.
+GitHub Actions runs the unit tests and the eval on every pull request and push (`.github/workflows/tests.yml`), and `deploy.yml` only deploys when they pass. A failure in the eval means a change broke a posting that used to come out right, or a business rule changed and the correct answer needs updating.
 
 **Updating the golden set**: when a real posting comes out wrong, add it with its correct value and rebuild with `tests/golden/build_golden_set.py` (`--enriched` pipeline output, `--proposals` proposed values, `--reviews` exported reviews).
 
@@ -273,7 +288,7 @@ basecampjobs-ai-scraper/
 │   └── writer.py            # Azure Table Storage job writer
 ├── tests/
 │   ├── test_*.py            # Unit tests
-│   └── golden/              # Golden set eval (golden_set.json, run_eval.py, build_golden_set.py)
+│   └── golden/              # Golden set eval (golden_set.json, run_eval.py, record_ai.py, build_golden_set.py)
 └── .github/
     └── workflows/
         ├── tests.yml        # GitHub Actions → unit tests + golden set eval on PRs and pushes
