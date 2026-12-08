@@ -20,11 +20,12 @@ from scraper.payload import build_payload  # noqa: E402
 from scraper.salary import resolve_salary  # noqa: E402
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-FIELDS = ("job_type", "location", "additional_location", "experience", "salary")
+FIELDS = ("job_type", "remote_status", "location", "additional_location", "experience", "salary")
 JOB_TYPES = {1: "Full-time (year-round)", 2: "Part-time (year-round)", 3: "Freelance/contract (1099)",
              4: "Seasonal (part-time)", 5: "Internship/fellowship", 7: "Seasonal (full-time)"}
 EXPERIENCE = {1: "Entry-level", 2: "1+ years", 3: "3+ years", 4: "5+ years", 5: "10+ years", 6: "20+ years"}
 PERIODS = {1: "año", 2: "hora", 3: "semana", 4: "mes", 6: "día"}
+REMOTE = {1: "Remote anywhere", 2: "On the road", 3: "Remote in region", 4: "Onsite", 5: "Hybrid"}
 # Job platform by the posting URL's host, so scores can be read per platform.
 # rei.jobs runs on iCIMS.
 PLATFORMS = {"myworkdayjobs.com": "workday", "applytojob.com": "jazzhr", "rei.jobs": "icims"}
@@ -51,6 +52,7 @@ def _format(payload):
         salary = "(vacío)"
     return {
         "job_type": JOB_TYPES[payload["jobTypeId"]],
+        "remote_status": REMOTE.get(payload.get("remoteStatusId"), "(vacío)"),
         "location": " + ".join(_location(l) for l in payload["locations"]) or "(vacío)",
         "experience": EXPERIENCE.get(payload["qualifications"].get("yearsOfExperienceId"), "(vacío)"),
         "salary": salary,

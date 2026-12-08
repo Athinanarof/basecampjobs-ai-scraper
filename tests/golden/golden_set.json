@@ -48,14 +48,16 @@
    "location": "Newark, DE",
    "experience": "1+ years",
    "salary": "$24.04 – $30.02 / hora",
-   "additional_location": "Newark, Delaware"
+   "additional_location": "Newark, Delaware",
+   "remote_status": "Onsite"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
    "salary": "ok",
-   "additional_location": "proposed"
+   "additional_location": "proposed",
+   "remote_status": "proposed"
   }
  },
  {
@@ -107,14 +109,16 @@
    "location": "Santa Cruz, CA",
    "experience": "1+ years",
    "salary": "$17.48 – $19.80 / hora",
-   "additional_location": "Santa Cruz, California"
+   "additional_location": "Santa Cruz, California",
+   "remote_status": "Onsite"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
    "salary": "ok",
-   "additional_location": "proposed"
+   "additional_location": "proposed",
+   "remote_status": "proposed"
   }
  },
  {
@@ -166,14 +170,16 @@
    "location": "Carle Place, NY",
    "experience": "1+ years",
    "salary": "$21.97 – $26.35 / hora",
-   "additional_location": "Carle Place, New York"
+   "additional_location": "Carle Place, New York",
+   "remote_status": "Onsite"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
    "salary": "ok",
-   "additional_location": "proposed"
+   "additional_location": "proposed",
+   "remote_status": "proposed"
   }
  },
  {
@@ -225,14 +231,16 @@
    "location": "Denver, CO",
    "experience": "3+ years",
    "salary": "$125,284.72 – $156,605.90 / año",
-   "additional_location": "Denver, Colorado"
+   "additional_location": "Denver, Colorado",
+   "remote_status": "Onsite"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
    "salary": "ok",
-   "additional_location": "proposed"
+   "additional_location": "proposed",
+   "remote_status": "proposed"
   }
  },
  {
@@ -284,14 +292,16 @@
    "location": "Westbrook, ME",
    "experience": "3+ years",
    "salary": "$25.24 – $31.58 / hora",
-   "additional_location": "Westbrook, Maine"
+   "additional_location": "Westbrook, Maine",
+   "remote_status": "Onsite"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
    "salary": "ok",
-   "additional_location": "proposed"
+   "additional_location": "proposed",
+   "remote_status": "proposed"
   }
  },
  {
@@ -343,14 +353,16 @@
    "location": "Colorado Springs, CO",
    "experience": "3+ years",
    "salary": "$25.24 – $31.58 / hora",
-   "additional_location": "Colorado Springs, Colorado"
+   "additional_location": "Colorado Springs, Colorado",
+   "remote_status": "Onsite"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
    "salary": "ok",
-   "additional_location": "proposed"
+   "additional_location": "proposed",
+   "remote_status": "proposed"
   }
  },
  {
@@ -402,14 +414,16 @@
    "location": "Kentwood, MI",
    "experience": "1+ years",
    "salary": "$15.32 – $17.36 / hora",
-   "additional_location": "Kentwood, Michigan"
+   "additional_location": "Kentwood, Michigan",
+   "remote_status": "Onsite"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
    "salary": "ok",
-   "additional_location": "proposed"
+   "additional_location": "proposed",
+   "remote_status": "proposed"
   }
  },
  {
@@ -461,14 +475,16 @@
    "location": "Albuquerque, NM",
    "experience": "1+ years",
    "salary": "$14.26 – $16.14 / hora",
-   "additional_location": "Albuquerque, New Mexico"
+   "additional_location": "Albuquerque, New Mexico",
+   "remote_status": "Onsite"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
    "salary": "ok",
-   "additional_location": "proposed"
+   "additional_location": "proposed",
+   "remote_status": "proposed"
   }
  },
  {
@@ -520,14 +536,16 @@
    "location": "Goodyear, AZ",
    "experience": "1+ years",
    "salary": "$17.84 – $19.99 / hora",
-   "additional_location": "Goodyear, Arizona"
+   "additional_location": "Goodyear, Arizona",
+   "remote_status": "Onsite"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
    "salary": "ok",
-   "additional_location": "proposed"
+   "additional_location": "proposed",
+   "remote_status": "proposed"
   }
  },
  {
@@ -579,14 +597,16 @@
    "location": "Seattle, WA",
    "experience": "5+ years",
    "salary": "$85,400.00 – $136,700.00 / año",
-   "additional_location": "Seattle, Washington"
+   "additional_location": "Seattle, Washington",
+   "remote_status": "Onsite"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
    "salary": "ok",
-   "additional_location": "proposed"
+   "additional_location": "proposed",
+   "remote_status": "proposed"
   }
  },
  {
@@ -638,14 +658,16 @@
    "location": "Seattle, WA",
    "experience": "3+ years",
    "salary": "$125,300.00 – $212,900.00 / año",
-   "additional_location": "Seattle, Washington"
+   "additional_location": "Seattle, Washington",
+   "remote_status": "Onsite"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "edit",
    "salary": "ok",
-   "additional_location": "proposed"
+   "additional_location": "proposed",
+   "remote_status": "proposed"
   }
  },
  {
@@ -697,14 +719,16 @@
    "location": "Seattle, WA",
    "experience": "5+ years",
    "salary": "$125,300.00 – $212,900.00 / año",
-   "additional_location": "Seattle, Washington"
+   "additional_location": "Seattle, Washington",
+   "remote_status": "Onsite"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "edit",
    "salary": "ok",
-   "additional_location": "proposed"
+   "additional_location": "proposed",
+   "remote_status": "proposed"
   }
  },
  {
@@ -756,14 +780,16 @@
    "location": "Goodyear, AZ",
    "experience": "1+ years",
    "salary": "$23.32 – $26.44 / hora",
-   "additional_location": "Goodyear, Arizona"
+   "additional_location": "Goodyear, Arizona",
+   "remote_status": "Onsite"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
    "salary": "ok",
-   "additional_location": "proposed"
+   "additional_location": "proposed",
+   "remote_status": "proposed"
   }
  },
  {
@@ -815,14 +841,16 @@
    "location": "Marina del Rey, CA",
    "experience": "1+ years",
    "salary": "$17.48 – $19.79 / hora",
-   "additional_location": "Marina Del Rey, California"
+   "additional_location": "Marina Del Rey, California",
+   "remote_status": "Onsite"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
    "salary": "ok",
-   "additional_location": "proposed"
+   "additional_location": "proposed",
+   "remote_status": "proposed"
   }
  },
  {
@@ -874,14 +902,16 @@
    "location": "Spokane, WA",
    "experience": "3+ years",
    "salary": "$87,087.73 – $108,909.74 / año",
-   "additional_location": "Spokane, Washington"
+   "additional_location": "Spokane, Washington",
+   "remote_status": "Onsite"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
    "salary": "ok",
-   "additional_location": "proposed"
+   "additional_location": "proposed",
+   "remote_status": "proposed"
   }
  },
  {
@@ -933,14 +963,16 @@
    "location": "Corte Madera, CA",
    "experience": "1+ years",
    "salary": "$19.46 – $22.05 / hora",
-   "additional_location": "Corte Madera, California"
+   "additional_location": "Corte Madera, California",
+   "remote_status": "Onsite"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
    "salary": "ok",
-   "additional_location": "proposed"
+   "additional_location": "proposed",
+   "remote_status": "proposed"
   }
  },
  {
@@ -992,14 +1024,16 @@
    "location": "Brentwood, TN",
    "experience": "1+ years",
    "salary": "$14.26 – $16.14 / hora",
-   "additional_location": "Brentwood, Tennessee"
+   "additional_location": "Brentwood, Tennessee",
+   "remote_status": "Onsite"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
    "salary": "ok",
-   "additional_location": "proposed"
+   "additional_location": "proposed",
+   "remote_status": "proposed"
   }
  },
  {
@@ -1051,14 +1085,16 @@
    "location": "St. George, UT",
    "experience": "1+ years",
    "salary": "$20.90 – $26.09 / hora",
-   "additional_location": "St George, Utah"
+   "additional_location": "St George, Utah",
+   "remote_status": "Onsite"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
    "salary": "ok",
-   "additional_location": "proposed"
+   "additional_location": "proposed",
+   "remote_status": "proposed"
   }
  },
  {
@@ -1110,14 +1146,16 @@
    "location": "Tigard, OR",
    "experience": "1+ years",
    "salary": "$20.87 – $25.03 / hora",
-   "additional_location": "Tigard, Oregon"
+   "additional_location": "Tigard, Oregon",
+   "remote_status": "Onsite"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
    "salary": "ok",
-   "additional_location": "proposed"
+   "additional_location": "proposed",
+   "remote_status": "proposed"
   }
  },
  {
@@ -1169,14 +1207,16 @@
    "location": "Seattle, WA",
    "experience": "5+ years",
    "salary": "$98,300.00 – $157,400.00 / año",
-   "additional_location": "Seattle, Washington"
+   "additional_location": "Seattle, Washington",
+   "remote_status": "Onsite"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
    "salary": "ok",
-   "additional_location": "proposed"
+   "additional_location": "proposed",
+   "remote_status": "proposed"
   }
  },
  {
@@ -1228,14 +1268,16 @@
    "location": "Burbank, CA",
    "experience": "1+ years",
    "salary": "$19.19 – $21.77 / hora",
-   "additional_location": "Burbank, California"
+   "additional_location": "Burbank, California",
+   "remote_status": "Onsite"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
    "salary": "ok",
-   "additional_location": "proposed"
+   "additional_location": "proposed",
+   "remote_status": "proposed"
   }
  },
  {
@@ -1287,14 +1329,16 @@
    "location": "College Station, TX",
    "experience": "1+ years",
    "salary": "$14.26 – $16.14 / hora",
-   "additional_location": "College Station, Texas"
+   "additional_location": "College Station, Texas",
+   "remote_status": "Onsite"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
    "salary": "ok",
-   "additional_location": "proposed"
+   "additional_location": "proposed",
+   "remote_status": "proposed"
   }
  },
  {
@@ -1346,14 +1390,16 @@
    "location": "St. George, UT",
    "experience": "1+ years",
    "salary": "$20.90 – $26.09 / hora",
-   "additional_location": "St George, Utah"
+   "additional_location": "St George, Utah",
+   "remote_status": "Onsite"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
    "salary": "ok",
-   "additional_location": "proposed"
+   "additional_location": "proposed",
+   "remote_status": "proposed"
   }
  },
  {
@@ -1405,14 +1451,16 @@
    "location": "Reading, MA",
    "experience": "1+ years",
    "salary": "$18.40 – $20.83 / hora",
-   "additional_location": "Reading, Massachusetts"
+   "additional_location": "Reading, Massachusetts",
+   "remote_status": "Onsite"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
    "salary": "ok",
-   "additional_location": "proposed"
+   "additional_location": "proposed",
+   "remote_status": "proposed"
   }
  },
  {
@@ -1464,14 +1512,16 @@
    "location": "Framingham, MA",
    "experience": "1+ years",
    "salary": "$18.40 – $20.83 / hora",
-   "additional_location": "Framingham, Massachusetts"
+   "additional_location": "Framingham, Massachusetts",
+   "remote_status": "Onsite"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
    "salary": "ok",
-   "additional_location": "proposed"
+   "additional_location": "proposed",
+   "remote_status": "proposed"
   }
  },
  {
@@ -1523,14 +1573,16 @@
    "location": "Sandy, UT",
    "experience": "1+ years",
    "salary": "$18.31 – $21.96 / hora",
-   "additional_location": "Sandy, Utah"
+   "additional_location": "Sandy, Utah",
+   "remote_status": "Onsite"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
    "salary": "ok",
-   "additional_location": "proposed"
+   "additional_location": "proposed",
+   "remote_status": "proposed"
   }
  },
  {
@@ -1582,14 +1634,16 @@
    "location": "Maple Grove, MN",
    "experience": "1+ years",
    "salary": "$18.01 – $20.43 / hora",
-   "additional_location": "Maple Grove, Minnesota"
+   "additional_location": "Maple Grove, Minnesota",
+   "remote_status": "Onsite"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
    "salary": "ok",
-   "additional_location": "proposed"
+   "additional_location": "proposed",
+   "remote_status": "proposed"
   }
  },
  {
@@ -1641,14 +1695,16 @@
    "location": "Chesterfield, MO",
    "experience": "1+ years",
    "salary": "$15.32 – $17.36 / hora",
-   "additional_location": "Chesterfield, Missouri"
+   "additional_location": "Chesterfield, Missouri",
+   "remote_status": "Onsite"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
    "salary": "ok",
-   "additional_location": "proposed"
+   "additional_location": "proposed",
+   "remote_status": "proposed"
   }
  },
  {
@@ -1700,14 +1756,16 @@
    "location": "Kalispell, MT",
    "experience": "1+ years",
    "salary": "$19.31 – $21.96 / hora",
-   "additional_location": "Kalispell, Montana"
+   "additional_location": "Kalispell, Montana",
+   "remote_status": "Onsite"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
    "salary": "ok",
-   "additional_location": "proposed"
+   "additional_location": "proposed",
+   "remote_status": "proposed"
   }
  },
  {
@@ -1759,14 +1817,16 @@
    "location": "Bailey's Crossroads, VA",
    "experience": "1+ years",
    "salary": "$18.40 – $20.83 / hora",
-   "additional_location": "Bailey's Crossroads, Virginia"
+   "additional_location": "Bailey's Crossroads, Virginia",
+   "remote_status": "Onsite"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
    "salary": "ok",
-   "additional_location": "proposed"
+   "additional_location": "proposed",
+   "remote_status": "proposed"
   }
  },
  {
@@ -1818,14 +1878,16 @@
    "location": "San Antonio, TX",
    "experience": "1+ years",
    "salary": "$14.26 – $16.14 / hora",
-   "additional_location": "San Antonio, Texas"
+   "additional_location": "San Antonio, Texas",
+   "remote_status": "Onsite"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
    "salary": "ok",
-   "additional_location": "proposed"
+   "additional_location": "proposed",
+   "remote_status": "proposed"
   }
  },
  {
@@ -1877,14 +1939,16 @@
    "location": "Beachwood, OH",
    "experience": "3+ years",
    "salary": "$25.24 – $31.58 / hora",
-   "additional_location": "Beachwood, Ohio"
+   "additional_location": "Beachwood, Ohio",
+   "remote_status": "Onsite"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
    "salary": "ok",
-   "additional_location": "proposed"
+   "additional_location": "proposed",
+   "remote_status": "proposed"
   }
  },
  {
@@ -1936,14 +2000,16 @@
    "location": "Bellevue, WA",
    "experience": "3+ years",
    "salary": "$30.29 – $37.89 / hora",
-   "additional_location": "Bellevue, Washington"
+   "additional_location": "Bellevue, Washington",
+   "remote_status": "Onsite"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
    "salary": "ok",
-   "additional_location": "proposed"
+   "additional_location": "proposed",
+   "remote_status": "proposed"
   }
  },
  {
@@ -1995,14 +2061,16 @@
    "location": "Westbrook, ME",
    "experience": "1+ years",
    "salary": "$25.24 – $31.58 / hora",
-   "additional_location": "Westbrook, Maine"
+   "additional_location": "Westbrook, Maine",
+   "remote_status": "Onsite"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "edit",
    "salary": "ok",
-   "additional_location": "proposed"
+   "additional_location": "proposed",
+   "remote_status": "proposed"
   }
  },
  {
@@ -2054,14 +2122,16 @@
    "location": "North Conway, NH",
    "experience": "3+ years",
    "salary": "$81,034.10 – $101,287.06 / año",
-   "additional_location": "North Conway, New Hampshire"
+   "additional_location": "North Conway, New Hampshire",
+   "remote_status": "Onsite"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
    "salary": "ok",
-   "additional_location": "proposed"
+   "additional_location": "proposed",
+   "remote_status": "proposed"
   }
  },
  {
@@ -2113,14 +2183,16 @@
    "location": "Boulder, CO",
    "experience": "3+ years",
    "salary": "$28.77 – $36.00 / hora",
-   "additional_location": "Boulder, Colorado"
+   "additional_location": "Boulder, Colorado",
+   "remote_status": "Onsite"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
    "salary": "ok",
-   "additional_location": "proposed"
+   "additional_location": "proposed",
+   "remote_status": "proposed"
   }
  },
  {
@@ -2172,14 +2244,16 @@
    "location": "Dillon, CO",
    "experience": "1+ years",
    "salary": "$19.40 – $20.83 / hora",
-   "additional_location": "Dillon, Colorado"
+   "additional_location": "Dillon, Colorado",
+   "remote_status": "Onsite"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
    "salary": "ok",
-   "additional_location": "proposed"
+   "additional_location": "proposed",
+   "remote_status": "proposed"
   }
  },
  {
@@ -2237,14 +2311,16 @@
    "location": "Kelowna, BC, CA",
    "experience": "1+ years",
    "salary": "$20.40 – $22.40 / hora",
-   "additional_location": "Kelowna, B.C. Canada Store"
+   "additional_location": "Kelowna, B.C. Canada Store",
+   "remote_status": "Onsite"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
    "salary": "ok",
-   "additional_location": "proposed"
+   "additional_location": "proposed",
+   "remote_status": "proposed"
   }
  },
  {
@@ -2302,14 +2378,16 @@
    "location": "Chicago, IL",
    "experience": "1+ years",
    "salary": "$20.75 – $22.75 / hora",
-   "additional_location": "Chicago Mag Mile, IL Store"
+   "additional_location": "Chicago Mag Mile, IL Store",
+   "remote_status": "Onsite"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
    "salary": "ok",
-   "additional_location": "proposed"
+   "additional_location": "proposed",
+   "remote_status": "proposed"
   }
  },
  {
@@ -2366,14 +2444,16 @@
    "location": "Ventura, CA",
    "experience": "3+ years",
    "salary": "$102,200.00 – $109,900.00 / año",
-   "additional_location": "Ventura, CA (Hybrid)"
+   "additional_location": "Ventura, CA (Hybrid)",
+   "remote_status": "Hybrid"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
    "salary": "ok",
-   "additional_location": "proposed"
+   "additional_location": "proposed",
+   "remote_status": "proposed"
   }
  },
  {
@@ -2430,14 +2510,16 @@
    "location": "Ventura, CA",
    "experience": "3+ years",
    "salary": "$99,500.00 – $111,500.00 / año",
-   "additional_location": "Ventura, CA (Hybrid)"
+   "additional_location": "Ventura, CA (Hybrid)",
+   "remote_status": "Hybrid"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
    "salary": "ok",
-   "additional_location": "proposed"
+   "additional_location": "proposed",
+   "remote_status": "proposed"
   }
  },
  {
@@ -2495,14 +2577,16 @@
    "location": "Ventura, CA",
    "experience": "1+ years",
    "salary": "$25.90 – $27.90 / hora",
-   "additional_location": "Fletcher Chouinard Designs, Ventura CA Store"
+   "additional_location": "Fletcher Chouinard Designs, Ventura CA Store",
+   "remote_status": "Onsite"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
    "salary": "ok",
-   "additional_location": "proposed"
+   "additional_location": "proposed",
+   "remote_status": "proposed"
   }
  },
  {
@@ -2559,14 +2643,16 @@
    "location": "Ventura, CA",
    "experience": "5+ years",
    "salary": "$114,900.00 – $128,800.00 / año",
-   "additional_location": "Ventura, CA (Hybrid)"
+   "additional_location": "Ventura, CA (Hybrid)",
+   "remote_status": "Hybrid"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
    "salary": "ok",
-   "additional_location": "proposed"
+   "additional_location": "proposed",
+   "remote_status": "proposed"
   }
  },
  {
@@ -2633,14 +2719,16 @@
    "location": "Reno, NV + Verdi, NV",
    "experience": "1+ years",
    "salary": "$22.05 – $24.05 / hora",
-   "additional_location": "Reno, NV or Verdi, NV, On-site"
+   "additional_location": "Reno, NV or Verdi, NV, On-site",
+   "remote_status": "Onsite"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
    "salary": "ok",
-   "additional_location": "proposed"
+   "additional_location": "proposed",
+   "remote_status": "proposed"
   }
  },
  {
@@ -2697,14 +2785,16 @@
    "location": "Reno, NV",
    "experience": "1+ years",
    "salary": "$24.50 / hora",
-   "additional_location": "Reno, Nevada"
+   "additional_location": "Reno, Nevada",
+   "remote_status": "Onsite"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
    "salary": "ok",
-   "additional_location": "proposed"
+   "additional_location": "proposed",
+   "remote_status": "proposed"
   }
  },
  {
@@ -2761,14 +2851,16 @@
    "location": "Reno, NV",
    "experience": "1+ years",
    "salary": "$26.00 / hora",
-   "additional_location": "Reno, NV"
+   "additional_location": "Reno, NV",
+   "remote_status": "Hybrid"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
    "salary": "ok",
-   "additional_location": "proposed"
+   "additional_location": "proposed",
+   "remote_status": "proposed"
   }
  },
  {
@@ -2825,14 +2917,16 @@
    "location": "Reno, NV",
    "experience": "5+ years",
    "salary": "$140,960.00 – $165,500.00 / año",
-   "additional_location": "Reno, NV"
+   "additional_location": "Reno, NV",
+   "remote_status": "Onsite"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "edit",
    "salary": "ok",
-   "additional_location": "proposed"
+   "additional_location": "proposed",
+   "remote_status": "proposed"
   }
  },
  {
@@ -2889,14 +2983,16 @@
    "location": "Ventura, CA",
    "experience": "5+ years",
    "salary": "$125,000.00 – $135,000.00 / año",
-   "additional_location": "Ventura, CA"
+   "additional_location": "Ventura, CA",
+   "remote_status": "Hybrid"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
    "salary": "ok",
-   "additional_location": "proposed"
+   "additional_location": "proposed",
+   "remote_status": "proposed"
   }
  },
  {
@@ -2953,14 +3049,16 @@
    "location": "Reno, NV",
    "experience": "1+ years",
    "salary": "$66,000.00 – $74,000.00 / año",
-   "additional_location": "Reno, NV"
+   "additional_location": "Reno, NV",
+   "remote_status": "Onsite"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
    "salary": "ok",
-   "additional_location": "proposed"
+   "additional_location": "proposed",
+   "remote_status": "proposed"
   }
  },
  {
@@ -3017,14 +3115,16 @@
    "location": "Ventura, CA",
    "experience": "5+ years",
    "salary": "$110,000.00 – $115,000.00 / año",
-   "additional_location": "Ventura, CA"
+   "additional_location": "Ventura, CA",
+   "remote_status": "Hybrid"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
    "salary": "ok",
-   "additional_location": "proposed"
+   "additional_location": "proposed",
+   "remote_status": "proposed"
   }
  },
  {
@@ -3081,14 +3181,16 @@
    "location": "Ventura, CA",
    "experience": "5+ years",
    "salary": "$118,800.00 – $135,000.00 / año",
-   "additional_location": "Ventura, CA (Hybrid)"
+   "additional_location": "Ventura, CA (Hybrid)",
+   "remote_status": "Hybrid"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
    "salary": "ok",
-   "additional_location": "proposed"
+   "additional_location": "proposed",
+   "remote_status": "proposed"
   }
  },
  {
@@ -3145,14 +3247,16 @@
    "location": "Ventura, CA",
    "experience": "3+ years",
    "salary": "$102,000.00 – $111,000.00 / año",
-   "additional_location": "Ventura, CA (Hybrid)"
+   "additional_location": "Ventura, CA (Hybrid)",
+   "remote_status": "Hybrid"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
    "salary": "ok",
-   "additional_location": "proposed"
+   "additional_location": "proposed",
+   "remote_status": "proposed"
   }
  },
  {
@@ -3209,14 +3313,16 @@
    "location": "Ventura, CA",
    "experience": "10+ years",
    "salary": "$148,500.00 – $165,000.00 / año",
-   "additional_location": "Ventura, CA - Hybrid"
+   "additional_location": "Ventura, CA - Hybrid",
+   "remote_status": "Hybrid"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
    "salary": "ok",
-   "additional_location": "proposed"
+   "additional_location": "proposed",
+   "remote_status": "proposed"
   }
  },
  {
@@ -3273,14 +3379,16 @@
    "location": "Ventura, CA",
    "experience": "1+ years",
    "salary": "$150,000.00 – $160,000.00 / año",
-   "additional_location": "Ventura, CA(Hybrid)"
+   "additional_location": "Ventura, CA(Hybrid)",
+   "remote_status": "Hybrid"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "edit",
    "salary": "ok",
-   "additional_location": "proposed"
+   "additional_location": "proposed",
+   "remote_status": "proposed"
   }
  },
  {
@@ -3347,14 +3455,16 @@
    "location": "Ventura, CA + Reno, NV",
    "experience": "5+ years",
    "salary": "$155,000.00 – $175,000.00 / año",
-   "additional_location": "Ventura, CA or Reno, NV (Hybrid)"
+   "additional_location": "Ventura, CA or Reno, NV (Hybrid)",
+   "remote_status": "Hybrid"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
    "salary": "ok",
-   "additional_location": "proposed"
+   "additional_location": "proposed",
+   "remote_status": "proposed"
   }
  },
  {
@@ -3411,14 +3521,16 @@
    "location": "Ventura, CA",
    "experience": "1+ years",
    "salary": "$25.90 – $26.90 / hora",
-   "additional_location": "Ventura, CA"
+   "additional_location": "Ventura, CA",
+   "remote_status": "Onsite"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
    "salary": "ok",
-   "additional_location": "proposed"
+   "additional_location": "proposed",
+   "remote_status": "proposed"
   }
  },
  {
@@ -3476,14 +3588,16 @@
    "location": "West Valley City, UT",
    "experience": "1+ years",
    "salary": "$20.40 / hora",
-   "additional_location": "West Valley City, UT"
+   "additional_location": "West Valley City, UT",
+   "remote_status": "Onsite"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
    "salary": "ok",
-   "additional_location": "proposed"
+   "additional_location": "proposed",
+   "remote_status": "proposed"
   }
  },
  {
@@ -3541,14 +3655,16 @@
    "location": "Salt Lake City, UT",
    "experience": "5+ years",
    "salary": "$90,000.00 – $100,000.00 / año",
-   "additional_location": "Salt Lake City, UT"
+   "additional_location": "Salt Lake City, UT",
+   "remote_status": "Onsite"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
    "salary": "ok",
-   "additional_location": "proposed"
+   "additional_location": "proposed",
+   "remote_status": "proposed"
   }
  },
  {
@@ -3606,14 +3722,16 @@
    "location": "Jackson, WY",
    "experience": "1+ years",
    "salary": "$27.00 / hora",
-   "additional_location": "Jackson, WY"
+   "additional_location": "Jackson, WY",
+   "remote_status": "Onsite"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
    "salary": "ok",
-   "additional_location": "proposed"
+   "additional_location": "proposed",
+   "remote_status": "proposed"
   }
  },
  {
@@ -3671,14 +3789,16 @@
    "location": "San Francisco, CA",
    "experience": "Entry-level",
    "salary": "$21.00 / hora",
-   "additional_location": "San Francisco, CA"
+   "additional_location": "San Francisco, CA",
+   "remote_status": "Onsite"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
    "salary": "ok",
-   "additional_location": "proposed"
+   "additional_location": "proposed",
+   "remote_status": "proposed"
   }
  },
  {
@@ -3736,14 +3856,16 @@
    "location": "Tukwila, WA",
    "experience": "Entry-level",
    "salary": "$22.00 / hora",
-   "additional_location": "Tukwila, WA"
+   "additional_location": "Tukwila, WA",
+   "remote_status": "Onsite"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
    "salary": "ok",
-   "additional_location": "proposed"
+   "additional_location": "proposed",
+   "remote_status": "proposed"
   }
  },
  {
@@ -3801,14 +3923,16 @@
    "location": "North Conway, NH",
    "experience": "Entry-level",
    "salary": "$19.00 / hora",
-   "additional_location": "North Conway, NH"
+   "additional_location": "North Conway, NH",
+   "remote_status": "Onsite"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
    "salary": "ok",
-   "additional_location": "proposed"
+   "additional_location": "proposed",
+   "remote_status": "proposed"
   }
  },
  {
@@ -3866,14 +3990,16 @@
    "location": "Castle Rock, CO",
    "experience": "Entry-level",
    "salary": "$20.00 / hora",
-   "additional_location": "Castle Rock, CO"
+   "additional_location": "Castle Rock, CO",
+   "remote_status": "Onsite"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
    "salary": "ok",
-   "additional_location": "proposed"
+   "additional_location": "proposed",
+   "remote_status": "proposed"
   }
  },
  {
@@ -3931,14 +4057,16 @@
    "location": "Jackson, WY",
    "experience": "Entry-level",
    "salary": "$23.00 / hora",
-   "additional_location": "Jackson, WY"
+   "additional_location": "Jackson, WY",
+   "remote_status": "Onsite"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
    "salary": "ok",
-   "additional_location": "proposed"
+   "additional_location": "proposed",
+   "remote_status": "proposed"
   }
  },
  {
@@ -3990,14 +4118,16 @@
    "location": "Bend, OR",
    "experience": "1+ years",
    "salary": "$65,000.00 – $70,000.00 / año",
-   "additional_location": "Bend, OR"
+   "additional_location": "Bend, OR",
+   "remote_status": "Onsite"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
    "salary": "ok",
-   "additional_location": "proposed"
+   "additional_location": "proposed",
+   "remote_status": "proposed"
   }
  },
  {
@@ -4055,14 +4185,16 @@
    "location": "Boise, ID",
    "experience": "1+ years",
    "salary": "$65,000.00 – $70,000.00 / año",
-   "additional_location": "Boise, ID"
+   "additional_location": "Boise, ID",
+   "remote_status": "Onsite"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
    "salary": "ok",
-   "additional_location": "proposed"
+   "additional_location": "proposed",
+   "remote_status": "proposed"
   }
  },
  {
@@ -4120,14 +4252,16 @@
    "location": "Tigard, OR",
    "experience": "1+ years",
    "salary": "$20.50 / hora",
-   "additional_location": "Tigard, OR"
+   "additional_location": "Tigard, OR",
+   "remote_status": "Onsite"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
    "salary": "ok",
-   "additional_location": "proposed"
+   "additional_location": "proposed",
+   "remote_status": "proposed"
   }
  },
  {
@@ -4184,14 +4318,16 @@
    "location": "Antwerp, VAN, BE",
    "experience": "5+ years",
    "salary": "$58,464.00 – $73,080.00 / año",
-   "additional_location": "Antwerp, Belgium"
+   "additional_location": "Antwerp, Belgium",
+   "remote_status": "Onsite"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
    "salary": "target",
-   "additional_location": "proposed"
+   "additional_location": "proposed",
+   "remote_status": "proposed"
   }
  }
 ]
