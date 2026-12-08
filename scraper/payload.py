@@ -115,7 +115,7 @@ def build_payload(job: Dict) -> Dict:
     remote_status = job.get("remote_status")
 
     # jobTypeId is non-nullable server-side; resolve_job_type always returns a real type
-    # (text first, then JSON-LD employmentType, else part-time).
+    # (text first, then JSON-LD employmentType, else full-time).
     text_type = text_job_type((job.get("page_fields") or {}).get("job type"),
                               [job.get("raw_title"), role_line(description)], job.get("employment_type"))
     job_type_id = JOB_TYPE_MAP[resolve_job_type(job.get("raw_employment_type"), text_type)]

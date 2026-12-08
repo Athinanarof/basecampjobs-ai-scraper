@@ -7,14 +7,15 @@ Rules (see tests/test_job_type.py):
 - The posting's text (AI-read text_type) wins over JSON-LD employmentType,
   unless the text says nothing.
 - TEMPORARY -> Seasonal; full vs part from the text, then JSON-LD, else part-time.
-- No signal at all -> part-time.
+- No signal at all -> full-time.
 """
 import re
 from typing import List, Optional, Union
 
 _HOURS = ("full-time", "part-time")
 _EXPLICIT = ("freelance", "internship", "seasonal-full-time", "seasonal-part-time")
-DEFAULT = "part-time"
+DEFAULT = "full-time"  # nothing says the job type
+SEASONAL_HOURS_DEFAULT = "part-time"  # seasonal, hours not stated
 
 
 def _jsonld_values(jsonld: Union[str, List[str], None]) -> set:
@@ -95,11 +96,11 @@ def resolve_job_type(jsonld: Union[str, List[str], None], text_type: Optional[st
     if text_type in _HOURS:
         return f"seasonal-{text_type}" if temporary else text_type
     if text_type == "seasonal":
-        return f"seasonal-{jsonld_hours or DEFAULT}"
+        return f"seasonal-{jsonld_hours or SEASONAL_HOURS_DEFAULT}"
 
     # Text says nothing, fall back to JSON-LD.
     if temporary:
-        return f"seasonal-{jsonld_hours or DEFAULT}"
+        return f"seasonal-{jsonld_hours or SEASONAL_HOURS_DEFAULT}"
     if "CONTRACTOR" in values:
         return "freelance"
     if "INTERN" in values:

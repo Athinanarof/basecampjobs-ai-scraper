@@ -46,15 +46,15 @@ class ResolveJobTypeTest(unittest.TestCase):
         self.assertJobType(None, "freelance", "freelance")
         self.assertJobType(None, "seasonal-part-time", "seasonal-part-time")
 
-    def test_no_signal_is_part_time(self):
-        self.assertJobType(None, None, "part-time")
-        self.assertJobType("", None, "part-time")
-        self.assertJobType([], None, "part-time")
+    def test_no_signal_is_full_time(self):
+        self.assertJobType(None, None, "full-time")
+        self.assertJobType("", None, "full-time")
+        self.assertJobType([], None, "full-time")
 
     def test_unmapped_values_never_become_other(self):
         for jsonld in ("VOLUNTEER", "PER_DIEM", "OTHER", "something new"):
-            self.assertJobType(jsonld, None, "part-time")
-        self.assertJobType(None, "other", "part-time")
+            self.assertJobType(jsonld, None, "full-time")
+        self.assertJobType(None, "other", "full-time")
 
     def test_jsonld_format_variants(self):
         self.assertJobType("full_time", None, "full-time")
@@ -129,9 +129,9 @@ class PayloadJobTypeTest(unittest.TestCase):
     def test_temporary_from_jsonld(self):
         self.assertEqual(self._job_type_id(raw_employment_type="TEMPORARY"), JOB_TYPE_MAP["seasonal-part-time"])
 
-    def test_no_signal_is_part_time_not_other(self):
-        self.assertEqual(self._job_type_id(), JOB_TYPE_MAP["part-time"])
-        self.assertEqual(self._job_type_id(employment_type="other"), JOB_TYPE_MAP["part-time"])
+    def test_no_signal_is_full_time_not_other(self):
+        self.assertEqual(self._job_type_id(), JOB_TYPE_MAP["full-time"])
+        self.assertEqual(self._job_type_id(employment_type="other"), JOB_TYPE_MAP["full-time"])
 
     def test_job_type_label_beats_ai(self):
         # Cotopaxi Boulder: the AI said part-time in one run, the label says temporary.
