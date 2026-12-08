@@ -1,8 +1,10 @@
 """
 Pay for payload.py: the AI reads it from the posting, code checks it.
 
-The AI's value is kept only when its quote is in the posting, both amounts appear in that
-quote, the period is one Basecamp accepts, and min <= max. Otherwise JSON-LD baseSalary
+When a posting gives several rates or ranges (per location, state or shift), the AI returns
+one range for the whole job: the lowest to the highest amount. Its value is kept only when
+its quote is in the posting (several places joined by " | ", each in the posting), both
+amounts appear in the quote, the period is one Basecamp accepts, and min <= max. Otherwise JSON-LD baseSalary
 is used when it fits, else nothing. Amounts are kept as the posting states them; the
 currency is stored but not sent (Basecamp has no currency field).
 """
@@ -73,7 +75,9 @@ def _ai_salary(salary: Dict, description: str) -> Optional[Dict]:
     period = (salary.get("period") or "").strip().lower()
     if low is None or high is None or low > high or period not in PERIODS:
         return None
-    if not (quote and _plain(quote) in _plain(description)):
+    # Several rates in different places come as "part | part"; each must be in the posting.
+    parts = [p for p in (q.strip() for q in quote.split(" | ")) if p]
+    if not parts or not all(_plain(p) in _plain(description) for p in parts):
         return None
     in_quote = _numbers(quote)
     if re.search(r"\d\s*[kK]\b", quote):  # "$65-70k": the k applies to both amounts

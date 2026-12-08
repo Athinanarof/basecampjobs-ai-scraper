@@ -35,9 +35,9 @@ Each entry must have:
                  lat, lng (the city's latitude and longitude in decimal degrees, e.g. Antwerp 51.22, 4.40),
                  quote (the exact words from the posting that name this location, copied character for character))
   salary        (object or null — the base pay the posting states for this job; null if it states none. Not bonuses, incentives, commission or benefits.
-                 If it gives different pay per location, the pay for this job's location; if that isn't clear, the first one.
+                 If it gives several rates or ranges for the job (per location, state or shift, e.g. "$22.05 (day) or $24.05 (swing)"), one range for the whole job: min = the lowest amount, max = the highest.
                  min, max (numbers as written, e.g. 58464 and 73080; one amount → min = max), period ("hour" | "day" | "week" | "month" | "year"),
-                 currency (ISO 4217, e.g. "USD", "EUR", "PLN"), quote (the exact words from the posting that contain both amounts, copied character for character))
+                 currency (ISO 4217, e.g. "USD", "EUR", "PLN"), quote (the exact words from the posting that contain both amounts, copied character for character; if the two amounts are in different places, copy each place, separated by " | "))
   introduction  (string or null — a fresh 1-2 sentence plain-text summary of the role, written by you, not copied verbatim from the posting)
   employment_type ("full-time" | "part-time" | "freelance" | "seasonal-full-time" | "seasonal-part-time" | "internship" | "seasonal" | null — only what the posting text explicitly says, never guess; "freelance" only for 1099 / independent contractor / freelance work; a fixed-term or temporary contract with an end date is "seasonal", not "freelance"; "seasonal" covers seasonal/temporary work when hours aren't stated; null if the text doesn't say)
   remote_status ("onsite" | "hybrid" | "remote-in-region" | "remote-anywhere" | "on-the-road" | null — default to "onsite" if a physical work location is given and nothing suggests otherwise; "on-the-road" means travel is a core part of the job, e.g. field reps, regional roles requiring regular travel)

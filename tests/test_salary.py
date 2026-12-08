@@ -39,6 +39,21 @@ class AiSalaryTest(unittest.TestCase):
         self.assertKept("Salario: 58.464,00 € - 73.080,00 € al año",
                         _ai(58464, 73080, "year", "58.464,00 € - 73.080,00 €", "EUR"), (58464.0, 73080.0, "year"))
 
+    def test_alternative_rates_become_one_range(self):
+        text = "Compensation: Hiring Rate: $22.05 (day) or $24.05 (swing)/hour"  # Patagonia
+        self.assertKept(text, _ai(22.05, 24.05, "hour", "$22.05 (day) or $24.05 (swing)"), (22.05, 24.05, "hour"))
+
+    def test_ranges_in_different_places_join_with_a_bar(self):
+        text = ("Colorado: Employees can expect a salary of between $100,000 to $130,000.\n\n"
+                "California: the salary range is $115,000 to $140,000.")  # Outside, pay by state
+        quote = "between $100,000 to $130,000 | $115,000 to $140,000"
+        self.assertKept(text, _ai(100000, 140000, "year", quote), (100000.0, 140000.0, "year"))
+
+    def test_every_quoted_place_must_be_in_the_posting(self):
+        text = "Colorado: Employees can expect a salary of between $100,000 to $130,000."
+        quote = "between $100,000 to $130,000 | $115,000 to $140,000"
+        self.assertEqual(resolve_salary(_ai(100000, 140000, "year", quote), text), EMPTY)
+
     def test_quote_must_be_in_the_posting(self):
         self.assertEqual(resolve_salary(_ai(22, 28, "hour", "$22 - $28 per hour"), "Pay: $22.00 - $28.00 hourly"), EMPTY)
 
