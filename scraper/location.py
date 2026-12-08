@@ -3,9 +3,11 @@ Structured job locations (city, state code, country, lat/lng) for payload.py.
 
 The AI reads each location from the posting, with lat/lng for core's 40 km candidate
 matching. Code keeps it only when its quote is in the posting and its country and state
-are real ISO codes. States are codes without the country prefix ("CA", "VAN") because
-web's job board and candidate matching compare codes. A city is never returned without
-a state, since web would render "City, null".
+are real ISO codes (a state code that isn't real is looked up by the state's name).
+States are codes without the country prefix ("CA", "VAN") because web's job board and
+candidate matching compare codes. A city is never returned without a state, since web
+would render "City, null". A state without a city, or a country alone, is accepted when
+the posting names it; for a country alone payload.py marks the job as remote in it.
 
 When the AI gives nothing usable, JSON-LD is the fallback. For US/Canada it's looked up
 in scraper/data/cities_us_ca.tsv, which turns store names ("Chicago Mag Mile, IL Store")
@@ -15,6 +17,7 @@ import csv
 import logging
 import os
 import re
+import unicodedata
 from functools import lru_cache
 from typing import Dict, List, Optional, Tuple
 
@@ -41,10 +44,15 @@ def _states() -> Dict[str, Tuple[str, str, str]]:
 _ABBREVIATIONS = {"st": "saint", "ste": "sainte", "mt": "mount", "ft": "fort"}
 
 
+def _no_accents(text: str) -> str:
+    """"São Paulo" -> "Sao Paulo"."""
+    return "".join(c for c in unicodedata.normalize("NFKD", text) if not unicodedata.combining(c))
+
+
 def _city_key(name: str) -> str:
     """Spelling-insensitive key: "St George" == "St. George" == "Saint George",
-    "Bailey's Crossroads" == "Baileys Crossroads" (GeoNames' spellings)."""
-    words = re.sub(r"[.'’]", "", name.lower()).split()
+    "Bailey's Crossroads" == "Baileys Crossroads" (GeoNames' spellings), "São Paulo" == "Sao Paulo"."""
+    words = re.sub(r"[.'’]", "", _no_accents(name).lower()).split()
     return " ".join(_ABBREVIATIONS.get(w, w) for w in words)
 
 
@@ -124,9 +132,16 @@ def _parse_text(text: str) -> List[Dict]:
     return locations
 
 
+def location_label_line(job: Dict) -> str:
+    """The page's own location label (Workday "locations ASIA > BGD > Dhaka > ..."), shown
+    to the AI and accepted in its quotes: some postings name the place only there."""
+    label = (job.get("page_fields") or {}).get("locations")
+    return f"Location (page label): {label}\n" if label else ""
+
+
 def _plain(text: str) -> str:
-    """Comparable text: no markdown emphasis, straight quotes, single spaces, lowercase."""
-    text = re.sub(r"[*_`]", "", text or "").replace("’", "'").replace("\xa0", " ")
+    """Comparable text: no markdown emphasis or accents, straight quotes, single spaces, lowercase."""
+    text = re.sub(r"[*_`]", "", _no_accents(text or "")).replace("’", "'").replace("\xa0", " ")
     return re.sub(r"\s+", " ", text).strip().lower()
 
 
@@ -139,29 +154,86 @@ def _coordinate(value, limit: float) -> Optional[float]:
     return number if -limit <= number <= limit else None
 
 
+def _only_countries(quote: str, country_names: set) -> bool:
+    """True when the quote names this country and nothing but countries, e.g. "Poland / Austria"."""
+    text = _plain(quote)
+    if not any(name in text for name in country_names):
+        return False
+    for word in re.findall(r"[^\W\d_]+(?:[ '-][^\W\d_]+)*", text):
+        if word not in ("and", "or", "remote") and word not in _country_names():
+            return False
+    return True
+
+
+@lru_cache(maxsize=1)
+def _country_names() -> set:
+    """Every country's names, comparable; not codes, since "MT" or "ID" can be US states."""
+    return {_plain(getattr(c, attr)) for c in pycountry.countries
+            for attr in ("name", "common_name", "official_name") if getattr(c, attr, None)}
+
+
+def _subdivision(country: str, code: str, name: str):
+    """The ISO region by its code; if the code isn't real, by the name the AI gave.
+    When several regions share the name (Dhaka division and district), the top-level one."""
+    subdivision = pycountry.subdivisions.get(code=f"{country}-{code}") if code else None
+    if subdivision or not name:
+        return subdivision
+    name = _plain(name)
+    matches = [s for s in pycountry.subdivisions.get(country_code=country) or []
+               if name in (_plain(s.name), _plain(f"{s.name} {s.type}"))]
+    return min(matches, key=lambda s: (name != _plain(f"{s.name} {s.type}"), bool(s.parent_code)), default=None)
+
+
+def _names_region(quote: str, subdivision) -> bool:
+    """True when the quote names the region, by its code ("WA") or its name ("Washington")."""
+    code = subdivision.code.split("-", 1)[1]
+    return bool(re.search(rf"\b{re.escape(code)}\b", quote)) or _plain(subdivision.name) in _plain(quote)
+
+
 def _ai_location(location: Dict, description: str) -> Optional[Dict]:
     """One location the AI read, in Basecamp's format, or None when it fails a check:
     its quote must be in the posting, the city must be in the quote, and the country and
-    state must be real ISO codes (state = ISO 3166-2 without the country prefix).
-    lat/lng are the AI's; 0/0 when missing or out of range."""
+    state must be real ISO codes (state = ISO 3166-2 without the country prefix, found by
+    name when the code isn't real). A city not in the quote is dropped: the state is kept
+    when the quote names it, the country when the quote names only countries. lat/lng are
+    the AI's; 0/0 when missing or out of range, or without a city."""
     if not isinstance(location, dict):
         return None
     city = (location.get("city") or "").strip()
     quote = location.get("quote") or ""
     country = (location.get("country_code") or "").strip().upper()
     state = (location.get("state_code") or "").strip().upper()
-    if not (city and quote and _plain(quote) in _plain(description) and _city_key(city) in _city_key(quote)):
+    if not (quote and _plain(quote) in _plain(description)):
         return None
     country_info = pycountry.countries.get(alpha_2=country) if country else None
-    subdivision = pycountry.subdivisions.get(code=f"{country}-{state}") if country and state else None
-    if not (country_info and subdivision):
+    if not country_info:
         return None
     lat, lng = _coordinate(location.get("lat"), 90), _coordinate(location.get("lng"), 180)
     if lat is None or lng is None:
         lat = lng = 0
+    country_names = {_plain(n) for n in (country_info.name, getattr(country_info, "common_name", ""),
+                                         location.get("country_name") or "") if n}
+    country_only = {"city": None, "state": None, "state_name": None, "country": country,
+                    "country_name": country_info.name, "lat": lat, "lng": lng}
+    if (not city or _plain(city) in country_names) and not state:
+        # The AI gives only the country (sometimes as the city).
+        return country_only if any(name in _plain(quote) for name in country_names) else None
+    subdivision = _subdivision(country, state, location.get("state_name") or "")
+    if not (city and _city_key(city) in _city_key(quote)):
+        # The posting gives no city, even if the AI guessed one (e.g. the capital):
+        # keep the region when the quote names it ("United States, WA"), or the country
+        # when the quote names only countries ("Poland / Austria").
+        if subdivision and _names_region(quote, subdivision):
+            city, lat, lng = None, 0, 0
+        elif _only_countries(quote, country_names):
+            return country_only
+        else:
+            return None
+    if not subdivision:
+        return None
     return {
         "city": city,
-        "state": state,
+        "state": subdivision.code.split("-", 1)[1],
         "state_name": subdivision.name,
         "country": country,
         "country_name": country_info.name,
@@ -194,10 +266,13 @@ def _jsonld_location(jsonld_struct: Optional[Dict]) -> List[Dict]:
 def resolve_locations(ai_locations: Optional[List[Dict]], description: str,
                       jsonld_struct: Optional[Dict]) -> List[Dict]:
     """The AI's locations that pass the checks; if none do, JSON-LD when it fits; else []."""
-    locations = []
+    locations, places = [], set()
     for raw in ai_locations or []:
         location = _ai_location(raw, description)
-        if location and location not in locations:
+        # The same place twice (only lat/lng differ) is sent once.
+        place = location and (location["city"], location["state"], location["country"])
+        if location and place not in places:
+            places.add(place)
             locations.append(location)
         elif raw and not location:
             logging.info(f"Location: dropped AI value that failed the checks: {raw!r}")

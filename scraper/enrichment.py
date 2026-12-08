@@ -4,6 +4,7 @@ import logging
 from typing import Dict, List, Optional, Tuple
 from openai import OpenAI
 
+from scraper.location import location_label_line
 from scraper.salary import resolve_salary
 
 _client: OpenAI | None = None
@@ -91,7 +92,8 @@ def _enrich_batch(batch: List[Dict]) -> Tuple[List[Dict], Optional[Dict]]:
     payload = "\n\n---\n\n".join(
         f"JOB {idx + 1}\nURL: {j['url']}\n"
         f"Title: {j.get('raw_title', '')}\n"
-        f"Company: {j.get('raw_company', '')}\n\n"
+        f"Company: {j.get('raw_company', '')}\n"
+        f"{location_label_line(j)}\n"
         f"{j.get('raw_description', '')}"
         for idx, j in enumerate(batch)
     )

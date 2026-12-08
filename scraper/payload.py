@@ -19,7 +19,7 @@ from typing import Dict, List
 import markdown as _markdown
 from scraper.experience import resolve_experience
 from scraper.job_type import resolve_job_type, role_line, text_job_type
-from scraper.location import resolve_locations
+from scraper.location import location_label_line, resolve_locations
 from scraper.urls import normalize_job_url
 
 # Basecamp's public enum JobType, minus Other (6): web has no entry for it and
@@ -77,16 +77,18 @@ def _locations(job: Dict) -> List[Dict]:
     # The AI's locations (checked against the posting and ISO codes), else JSON-LD when
     # it fits Basecamp's values, else [] (scraper/location.py: resolve_locations).
     description = job.get("description") or job.get("raw_description") or ""
+    # The page's location label is part of what the AI read, so its quotes may come from it.
+    checked_text = location_label_line(job) + description
     return [{
         "city": l["city"],
         "stateOrProvince": l["state"],
         "longStateOrProvince": l["state_name"],
         "country": l["country"],
         "longCountry": l["country_name"],
-        # 0/0 when the city isn't in the table; the job still matches by state/country.
+        # 0/0 when there's no city or no known coordinates; the job still matches by state/country.
         "lat": l["lat"],
         "lng": l["lng"],
-    } for l in resolve_locations(job.get("locations"), description, job.get("location_struct"))]
+    } for l in resolve_locations(job.get("locations"), checked_text, job.get("location_struct"))]
 
 
 def _description_html(text: str) -> str:
@@ -125,6 +127,11 @@ def build_payload(job: Dict) -> Dict:
     # null into the enum), so omit the key entirely when we can't resolve one, same fix as
     # salaryCompensationId below.
     remote_status_id = REMOTE_STATUS_MAP.get(remote_status)
+    locations = _locations(job)
+    # Only countries, no state or city: the job is remote in those countries,
+    # which web shows as "Remote in Poland or Austria".
+    if locations and all(not l["city"] and not l["stateOrProvince"] for l in locations):
+        remote_status_id = REMOTE_STATUS_MAP["remote-in-region"]
 
     payload = {
         "title": title,
@@ -141,7 +148,7 @@ def build_payload(job: Dict) -> Dict:
         "description": _description_html(description),
 
         "additionalLocationInformation": location,
-        "locations": _locations(job),
+        "locations": locations,
 
         # salaryCompensationId is non-nullable server-side and has no "unknown" value.
         # Sending min/max without it shows as "undefined" in the UI (confirmed live), so

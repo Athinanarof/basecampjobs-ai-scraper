@@ -95,9 +95,10 @@ class ResolveLocationsTest(unittest.TestCase):
         self.assertEqual(resolve_locations([{**EASTPAK_AI, "city": "Brussels"}], EASTPAK_TEXT, None), [])
 
     def test_invalid_codes_are_dropped(self):
-        self.assertEqual(resolve_locations([{**EASTPAK_AI, "state_code": "ZZZ"}], EASTPAK_TEXT, None), [])
+        # A wrong code with no usable name: nothing to recover.
+        self.assertEqual(resolve_locations([{**EASTPAK_AI, "state_code": "ZZZ", "state_name": ""}], EASTPAK_TEXT, None), [])
         self.assertEqual(resolve_locations([{**EASTPAK_AI, "country_code": "ZZ"}], EASTPAK_TEXT, None), [])
-        self.assertEqual(resolve_locations([{**EASTPAK_AI, "state_code": ""}], EASTPAK_TEXT, None), [])
+        self.assertEqual(resolve_locations([{**EASTPAK_AI, "state_code": "", "state_name": ""}], EASTPAK_TEXT, None), [])
 
     def test_failed_ai_value_falls_back_to_jsonld(self):
         jsonld = {"city": "Santa Cruz", "region": "California", "country": "United States"}
@@ -110,6 +111,86 @@ class ResolveLocationsTest(unittest.TestCase):
                                   "lat": 37.1, "lng": -113.58, "quote": "St George, Utah"}],
                                 "- St George, Utah", None)
         self.assertEqual((l["city"], l["state"], l["state_name"], l["lat"], l["lng"]), ("St. George", "UT", "Utah", 37.1, -113.58))
+
+    def test_country_given_as_the_city(self):
+        # Real Altra Running posting: the AI gives the country as the city, no state.
+        text = "**Technical Representative (m/f/d) – Altra Running (Poland / Austria)**"
+        quote = "Technical Representative (m/f/d) – Altra Running (Poland / Austria)"
+        ai = [{"city": "Poland", "state_code": "", "country_code": "PL", "country_name": "Poland", "quote": quote},
+              {"city": "Austria", "state_code": "", "country_code": "AT", "country_name": "Austria", "quote": quote}]
+        self.assertEqual(_summary(resolve_locations(ai, text, None)), [(None, None, "PL"), (None, None, "AT")])
+
+    def test_city_with_accents_matches_the_quote(self):
+        # Real Specialized posting: the AI wrote "São Paulo", the posting says "Sao Paulo".
+        text = "This role is 4 days in our Sao Paulo office (not remote work)"
+        ai = [{"city": "São Paulo", "state_code": "SP", "country_code": "BR", "quote": "4 days in our Sao Paulo office (not remote work)"}]
+        self.assertEqual(_summary(resolve_locations(ai, text, None)), [("São Paulo", "SP", "BR")])
+
+    def test_invalid_region_code_is_found_by_name(self):
+        # Real runs: "GL" and "HCM" aren't ISO codes; their names are.
+        text = "based at our store in The Cotswolds, Tewkesbury."
+        ai = [{"city": "Tewkesbury", "state_code": "GL", "state_name": "Gloucestershire", "country_code": "GB",
+               "quote": "The Cotswolds, Tewkesbury."}]
+        self.assertEqual(_summary(resolve_locations(ai, text, None)), [("Tewkesbury", "GLS", "GB")])
+        text = "Location:  Ho Chi Minh City, Ho Chi Minh, Vietnam"
+        ai = [{"city": "Ho Chi Minh City", "state_code": "HCM", "state_name": "Ho Chi Minh", "country_code": "VN", "quote": text}]
+        self.assertEqual(_summary(resolve_locations(ai, text, None)), [("Ho Chi Minh City", "SG", "VN")])
+
+    def test_location_only_in_the_page_label(self):
+        # Real VF Dhaka posting: the text never names the place; the Workday label does.
+        job = {"url": "https://example.com/job", "raw_description": "Join our sourcing team.",
+               "page_fields": {"locations": "ASIA > BGD > Dhaka > Empori Financial Tower Office"},
+               "locations": [{"city": "Dhaka", "state_code": "DHA", "state_name": "Dhaka Division",
+                              "country_code": "BD", "quote": "Dhaka > Empori Financial Tower Office"}]}
+        [l] = build_payload(job)["locations"]
+        self.assertEqual((l["city"], l["country"], l["longCountry"]), ("Dhaka", "BD", "Bangladesh"))
+        self.assertEqual(build_payload({**job, "page_fields": {}})["locations"], [])
+
+    def test_invalid_region_code_and_name_is_dropped(self):
+        ai = [{**EASTPAK_AI, "state_code": "ZZZ", "state_name": "Nowhere"}]
+        self.assertEqual(resolve_locations(ai, EASTPAK_TEXT, None), [])
+
+    def test_guessed_city_falls_back_to_the_country(self):
+        # Real later run on the same posting: the AI guessed the capitals, not in the posting.
+        text = "**Technical Representative (m/f/d) – Altra Running (Poland / Austria)**"
+        ai = [{"city": "Warsaw", "state_code": "MZ", "country_code": "PL", "quote": "Poland"},
+              {"city": "Vienna", "state_code": "W", "country_code": "AT", "quote": "Austria"}]
+        self.assertEqual(_summary(resolve_locations(ai, text, None)), [(None, None, "PL"), (None, None, "AT")])
+
+    def test_country_only_needs_the_country_in_the_quote(self):
+        text = "Based in our European office."
+        ai = [{"city": "", "state_code": "", "country_code": "PL", "quote": "Based in our European office."}]
+        self.assertEqual(resolve_locations(ai, text, None), [])
+
+    def test_country_only_applies_to_every_country(self):
+        # Real Outside posting: "anywhere in the United States or Canada".
+        text = "we welcome applicants based anywhere in the United States or Canada."
+        quote = "based anywhere in the United States or Canada"
+        ai = [{"city": "United States", "state_code": "", "country_code": "US", "country_name": "United States", "quote": quote},
+              {"city": "Canada", "state_code": "", "country_code": "CA", "country_name": "Canada", "quote": quote}]
+        self.assertEqual(_summary(resolve_locations(ai, text, None)), [(None, None, "US"), (None, None, "CA")])
+
+    def test_guessed_city_keeps_the_region_named_in_the_quote(self):
+        # Real Specialized posting: the AI guessed each state's capital.
+        text = "United States, WA (Remote)United States, MT (Remote)United States, ID (Remote)"
+        ai = [{"city": "Olympia", "state_code": "WA", "country_code": "US", "lat": 47.0, "lng": -122.9, "quote": "United States, WA (Remote)"},
+              {"city": "Helena", "state_code": "MT", "country_code": "US", "lat": 46.6, "lng": -112.0, "quote": "United States, MT (Remote)"},
+              {"city": "Boise", "state_code": "ID", "country_code": "US", "lat": 43.6, "lng": -116.2, "quote": "United States, ID (Remote)"}]
+        self.assertEqual(_summary(resolve_locations(ai, text, None)), [(None, "WA", "US"), (None, "MT", "US"), (None, "ID", "US")])
+
+    def test_region_name_shared_by_two_levels_is_the_top_one(self):
+        # Real VF Dhaka posting: "DHA" isn't an ISO code; "Dhaka" is both a division and a district.
+        text = "ASIA > BGD > Dhaka > Empori Financial Tower Office"
+        ai = [{"city": "Dhaka", "state_code": "DHA", "state_name": "Dhaka", "country_code": "BD", "quote": "Dhaka > Empori Financial Tower Office"}]
+        self.assertEqual(_summary(resolve_locations(ai, text, None)), [("Dhaka", "C", "BD")])
+
+    def test_country_only_job_is_remote_in_region(self):
+        text = "Altra Running (Poland / Austria)"
+        payload = build_payload({"url": "https://example.com/job", "raw_description": text, "remote_status": "hybrid",
+                                 "locations": [{"city": "Poland", "country_code": "PL", "quote": text}]})
+        [l] = payload["locations"]
+        self.assertEqual((l["city"], l["stateOrProvince"], l["country"], l["longCountry"]), (None, None, "PL", "Poland"))
+        self.assertEqual(payload["remoteStatusId"], 3)
 
     def test_jsonld_outside_us_fits_with_real_region(self):
         [l] = resolve_locations([], "", {"city": "Antwerp", "region": "Antwerpen", "country": "Belgium"})

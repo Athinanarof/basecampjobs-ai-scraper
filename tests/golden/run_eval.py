@@ -12,6 +12,7 @@ import json
 import os
 import re
 import sys
+import unicodedata
 from datetime import datetime
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
@@ -39,6 +40,8 @@ def _platform(url):
 def _location(l):
     """"City, ST"; outside the US the country code is added, since state codes repeat
     across countries ("Montevideo, MO, UY" isn't Missouri)."""
+    if not l["city"] and not l["stateOrProvince"]:
+        return l["country"]  # a country alone: the job is remote in that country
     text = f"{l['city'] or '(sin ciudad)'}, {l['stateOrProvince']}"
     return text if l["country"] == "US" else f"{text}, {l['country']}"
 
@@ -62,8 +65,9 @@ def _format(payload):
 
 def _norm(value):
     """Formatting-insensitive comparison, e.g. "$22.05-$24.05/hora" == "$22.05 – $24.05 / hora",
-    "St George" == "St. George"."""
-    return re.sub(r"[\s$,–—\-.'’]+", "", str(value).lower().replace(".00", ""))
+    "St George" == "St. George", "São Paulo" == "Sao Paulo"."""
+    text = "".join(c for c in unicodedata.normalize("NFKD", str(value)) if not unicodedata.combining(c))
+    return re.sub(r"[\s$,–—\-.'’]+", "", text.lower().replace(".00", ""))
 
 
 def main():
