@@ -20,7 +20,7 @@ from scraper.payload import build_payload  # noqa: E402
 from scraper.salary import resolve_salary  # noqa: E402
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-FIELDS = ("job_type", "location", "experience", "salary")
+FIELDS = ("job_type", "location", "additional_location", "experience", "salary")
 JOB_TYPES = {1: "Full-time (year-round)", 2: "Part-time (year-round)", 3: "Freelance/contract (1099)",
              4: "Seasonal (part-time)", 5: "Internship/fellowship", 7: "Seasonal (full-time)"}
 EXPERIENCE = {1: "Entry-level", 2: "1+ years", 3: "3+ years", 4: "5+ years", 5: "10+ years", 6: "20+ years"}
@@ -54,6 +54,7 @@ def _format(payload):
         "location": " + ".join(_location(l) for l in payload["locations"]) or "(vacío)",
         "experience": EXPERIENCE.get(payload["qualifications"].get("yearsOfExperienceId"), "(vacío)"),
         "salary": salary,
+        "additional_location": payload.get("additionalLocationInformation") or "(vacío)",
     }
 
 

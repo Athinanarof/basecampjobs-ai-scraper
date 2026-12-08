@@ -21,7 +21,7 @@ USAGE = os.path.join(ROOT, "tests", "golden", "ai_usage.json")
 # gpt-5-mini, USD per million tokens. Check against Azure's price sheet.
 PRICE_INPUT, PRICE_OUTPUT = 0.25, 2.00
 # The AI's fields the payload reads (see INPUT_KEYS in build_golden_set.py).
-AI_FIELDS = ("employment_type", "remote_status", "is_outdoor_industry", "is_remote_considered", "locations", "salary")
+AI_FIELDS = ("employment_type", "remote_status", "is_outdoor_industry", "is_remote_considered", "location", "locations", "salary")
 
 
 def _load_settings():

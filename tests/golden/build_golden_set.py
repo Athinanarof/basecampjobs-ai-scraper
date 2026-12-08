@@ -16,9 +16,9 @@ import os
 OUT = os.path.join(os.path.dirname(__file__), "golden_set.json")
 INPUT_KEYS = ("url", "raw_title", "raw_company", "raw_location", "location_struct", "raw_description",
               "raw_employment_type", "raw_valid_through", "raw_experience", "page_fields",
-              "employment_type", "remote_status", "is_outdoor_industry", "is_remote_considered", "locations",
+              "employment_type", "remote_status", "is_outdoor_industry", "is_remote_considered", "location", "locations",
               "salary", "raw_base_salary")
-FIELDS = ("job_type", "location", "experience", "salary")
+FIELDS = ("job_type", "location", "additional_location", "experience", "salary")
 
 
 def _load_reviews(path):

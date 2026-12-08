@@ -1,99 +1,99 @@
 {
- "recorded_at": "2026-12-02T19:19:56+00:00",
+ "recorded_at": "2026-12-02T22:25:10+00:00",
  "postings": 68,
  "prompt_tokens": 89477,
- "completion_tokens": 52667,
- "reasoning_tokens": 27520,
- "max_completion_tokens_in_a_call": 4920,
+ "completion_tokens": 51522,
+ "reasoning_tokens": 26432,
+ "max_completion_tokens_in_a_call": 4820,
  "price_usd_per_million": {
   "input": 0.25,
   "output": 2.0
  },
- "cost_usd": 0.1277,
- "cost_usd_per_1000_jobs": 1.88,
+ "cost_usd": 0.1254,
+ "cost_usd_per_1000_jobs": 1.84,
  "batches": [
   {
    "batch_size": 5,
    "prompt_tokens": 5092,
-   "completion_tokens": 3467,
-   "reasoning_tokens": 1728
-  },
-  {
-   "batch_size": 5,
-   "prompt_tokens": 5803,
-   "completion_tokens": 4086,
-   "reasoning_tokens": 2304
-  },
-  {
-   "batch_size": 5,
-   "prompt_tokens": 5131,
-   "completion_tokens": 3300,
-   "reasoning_tokens": 1472
-  },
-  {
-   "batch_size": 5,
-   "prompt_tokens": 5255,
-   "completion_tokens": 3633,
+   "completion_tokens": 3610,
    "reasoning_tokens": 1856
   },
   {
    "batch_size": 5,
+   "prompt_tokens": 5803,
+   "completion_tokens": 3695,
+   "reasoning_tokens": 1920
+  },
+  {
+   "batch_size": 5,
+   "prompt_tokens": 5131,
+   "completion_tokens": 3286,
+   "reasoning_tokens": 1408
+  },
+  {
+   "batch_size": 5,
+   "prompt_tokens": 5255,
+   "completion_tokens": 3685,
+   "reasoning_tokens": 1920
+  },
+  {
+   "batch_size": 5,
    "prompt_tokens": 4867,
-   "completion_tokens": 3424,
-   "reasoning_tokens": 1664
+   "completion_tokens": 3068,
+   "reasoning_tokens": 1280
   },
   {
    "batch_size": 5,
    "prompt_tokens": 4939,
-   "completion_tokens": 3414,
-   "reasoning_tokens": 1536
+   "completion_tokens": 3894,
+   "reasoning_tokens": 2112
   },
   {
    "batch_size": 5,
    "prompt_tokens": 5024,
-   "completion_tokens": 3016,
-   "reasoning_tokens": 1216
+   "completion_tokens": 2911,
+   "reasoning_tokens": 1088
   },
   {
    "batch_size": 5,
    "prompt_tokens": 7454,
-   "completion_tokens": 3863,
-   "reasoning_tokens": 2048
+   "completion_tokens": 4511,
+   "reasoning_tokens": 2688
   },
   {
    "batch_size": 5,
    "prompt_tokens": 8041,
-   "completion_tokens": 4553,
-   "reasoning_tokens": 2560
+   "completion_tokens": 4820,
+   "reasoning_tokens": 2880
   },
   {
    "batch_size": 5,
    "prompt_tokens": 8169,
-   "completion_tokens": 4268,
-   "reasoning_tokens": 2368
+   "completion_tokens": 3682,
+   "reasoning_tokens": 1792
   },
   {
    "batch_size": 5,
    "prompt_tokens": 8576,
-   "completion_tokens": 4324,
-   "reasoning_tokens": 2240
+   "completion_tokens": 3944,
+   "reasoning_tokens": 1920
   },
   {
    "batch_size": 5,
    "prompt_tokens": 8389,
-   "completion_tokens": 4920,
-   "reasoning_tokens": 3072
+   "completion_tokens": 4108,
+   "reasoning_tokens": 2240
   },
   {
    "batch_size": 5,
    "prompt_tokens": 6997,
-   "completion_tokens": 3298,
-   "reasoning_tokens": 1472
+   "completion_tokens": 3192,
+   "reasoning_tokens": 1344
   },
   {
    "batch_size": 3,
    "prompt_tokens": 5740,
-   "completion_tokens": 3101,
+   "completion_tokens": 3116,
    "reasoning_tokens": 1984
   }
  ]

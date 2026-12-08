@@ -31,7 +31,7 @@
      "country_name": "United States",
      "lat": 39.6837,
      "lng": -75.7497,
-     "quote": "Newark, Delaware"
+     "quote": "- Newark, Delaware"
     }
    ],
    "salary": {
@@ -40,19 +40,22 @@
     "period": "hour",
     "currency": "USD",
     "quote": "$24.04 - $30.02 per hour"
-   }
+   },
+   "location": "Newark, Delaware"
   },
   "expected": {
    "job_type": "Full-time (year-round)",
    "location": "Newark, DE",
    "experience": "1+ years",
-   "salary": "$24.04 – $30.02 / hora"
+   "salary": "$24.04 – $30.02 / hora",
+   "additional_location": "Newark, Delaware"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
-   "salary": "ok"
+   "salary": "ok",
+   "additional_location": "proposed"
   }
  },
  {
@@ -87,7 +90,7 @@
      "country_name": "United States",
      "lat": 36.9741,
      "lng": -122.0308,
-     "quote": "Santa Cruz, California"
+     "quote": "- Santa Cruz, California"
     }
    ],
    "salary": {
@@ -96,19 +99,22 @@
     "period": "hour",
     "currency": "USD",
     "quote": "$17.48 - $19.80 per hour"
-   }
+   },
+   "location": "Santa Cruz, California"
   },
   "expected": {
    "job_type": "Seasonal (part-time)",
    "location": "Santa Cruz, CA",
    "experience": "1+ years",
-   "salary": "$17.48 – $19.80 / hora"
+   "salary": "$17.48 – $19.80 / hora",
+   "additional_location": "Santa Cruz, California"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
-   "salary": "ok"
+   "salary": "ok",
+   "additional_location": "proposed"
   }
  },
  {
@@ -141,9 +147,9 @@
      "state_name": "New York",
      "country_code": "US",
      "country_name": "United States",
-     "lat": 40.7506,
-     "lng": -73.6266,
-     "quote": "Carle Place, New York"
+     "lat": 40.7621,
+     "lng": -73.6408,
+     "quote": "- Carle Place, New York"
     }
    ],
    "salary": {
@@ -152,19 +158,22 @@
     "period": "hour",
     "currency": "USD",
     "quote": "$21.97 - $26.35 per hour"
-   }
+   },
+   "location": "Carle Place, New York"
   },
   "expected": {
    "job_type": "Full-time (year-round)",
    "location": "Carle Place, NY",
    "experience": "1+ years",
-   "salary": "$21.97 – $26.35 / hora"
+   "salary": "$21.97 – $26.35 / hora",
+   "additional_location": "Carle Place, New York"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
-   "salary": "ok"
+   "salary": "ok",
+   "additional_location": "proposed"
   }
  },
  {
@@ -199,7 +208,7 @@
      "country_name": "United States",
      "lat": 39.7392,
      "lng": -104.9903,
-     "quote": "Denver, Colorado"
+     "quote": "- Denver, Colorado"
     }
    ],
    "salary": {
@@ -208,19 +217,22 @@
     "period": "year",
     "currency": "USD",
     "quote": "$125,284.72 - $156,605.90 per year"
-   }
+   },
+   "location": "Denver, Colorado"
   },
   "expected": {
    "job_type": "Full-time (year-round)",
    "location": "Denver, CO",
    "experience": "3+ years",
-   "salary": "$125,284.72 – $156,605.90 / año"
+   "salary": "$125,284.72 – $156,605.90 / año",
+   "additional_location": "Denver, Colorado"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
-   "salary": "ok"
+   "salary": "ok",
+   "additional_location": "proposed"
   }
  },
  {
@@ -253,9 +265,9 @@
      "state_name": "Maine",
      "country_code": "US",
      "country_name": "United States",
-     "lat": 43.6842,
-     "lng": -70.3467,
-     "quote": "Westbrook, Maine"
+     "lat": 43.6866,
+     "lng": -70.3575,
+     "quote": "- Westbrook, Maine"
     }
    ],
    "salary": {
@@ -264,19 +276,22 @@
     "period": "hour",
     "currency": "USD",
     "quote": "$25.24 - $31.58 per hour"
-   }
+   },
+   "location": "Westbrook, Maine"
   },
   "expected": {
    "job_type": "Full-time (year-round)",
    "location": "Westbrook, ME",
    "experience": "3+ years",
-   "salary": "$25.24 – $31.58 / hora"
+   "salary": "$25.24 – $31.58 / hora",
+   "additional_location": "Westbrook, Maine"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
-   "salary": "ok"
+   "salary": "ok",
+   "additional_location": "proposed"
   }
  },
  {
@@ -320,19 +335,22 @@
     "period": "hour",
     "currency": "USD",
     "quote": "$25.24 - $31.58 per hour"
-   }
+   },
+   "location": "Colorado Springs, Colorado"
   },
   "expected": {
    "job_type": "Full-time (year-round)",
    "location": "Colorado Springs, CO",
    "experience": "3+ years",
-   "salary": "$25.24 – $31.58 / hora"
+   "salary": "$25.24 – $31.58 / hora",
+   "additional_location": "Colorado Springs, Colorado"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
-   "salary": "ok"
+   "salary": "ok",
+   "additional_location": "proposed"
   }
  },
  {
@@ -365,8 +383,8 @@
      "state_name": "Michigan",
      "country_code": "US",
      "country_name": "United States",
-     "lat": 42.8719,
-     "lng": -85.6441,
+     "lat": 42.8695,
+     "lng": -85.644,
      "quote": "- Kentwood, Michigan"
     }
    ],
@@ -376,19 +394,22 @@
     "period": "hour",
     "currency": "USD",
     "quote": "$15.32 - $17.36 per hour"
-   }
+   },
+   "location": "Kentwood, Michigan"
   },
   "expected": {
    "job_type": "Full-time (year-round)",
    "location": "Kentwood, MI",
    "experience": "1+ years",
-   "salary": "$15.32 – $17.36 / hora"
+   "salary": "$15.32 – $17.36 / hora",
+   "additional_location": "Kentwood, Michigan"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
-   "salary": "ok"
+   "salary": "ok",
+   "additional_location": "proposed"
   }
  },
  {
@@ -432,19 +453,22 @@
     "period": "hour",
     "currency": "USD",
     "quote": "$14.26 - $16.14 per hour"
-   }
+   },
+   "location": "Albuquerque, New Mexico"
   },
   "expected": {
    "job_type": "Seasonal (part-time)",
    "location": "Albuquerque, NM",
    "experience": "1+ years",
-   "salary": "$14.26 – $16.14 / hora"
+   "salary": "$14.26 – $16.14 / hora",
+   "additional_location": "Albuquerque, New Mexico"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
-   "salary": "ok"
+   "salary": "ok",
+   "additional_location": "proposed"
   }
  },
  {
@@ -477,8 +501,8 @@
      "state_name": "Arizona",
      "country_code": "US",
      "country_name": "United States",
-     "lat": 33.4359,
-     "lng": -112.3576,
+     "lat": 33.4356,
+     "lng": -112.3496,
      "quote": "- Goodyear, Arizona"
     }
    ],
@@ -488,19 +512,22 @@
     "period": "hour",
     "currency": "USD",
     "quote": "$17.84 - $19.99 per hour"
-   }
+   },
+   "location": "Goodyear, Arizona"
   },
   "expected": {
    "job_type": "Full-time (year-round)",
    "location": "Goodyear, AZ",
    "experience": "1+ years",
-   "salary": "$17.84 – $19.99 / hora"
+   "salary": "$17.84 – $19.99 / hora",
+   "additional_location": "Goodyear, Arizona"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
-   "salary": "ok"
+   "salary": "ok",
+   "additional_location": "proposed"
   }
  },
  {
@@ -539,24 +566,27 @@
     }
    ],
    "salary": {
-    "min": 85400,
-    "max": 136700,
+    "min": 85400.0,
+    "max": 136700.0,
     "period": "year",
     "currency": "USD",
     "quote": "$85,400.00 - $136,700.00 per year"
-   }
+   },
+   "location": "Seattle, Washington"
   },
   "expected": {
    "job_type": "Full-time (year-round)",
    "location": "Seattle, WA",
    "experience": "5+ years",
-   "salary": "$85,400.00 – $136,700.00 / año"
+   "salary": "$85,400.00 – $136,700.00 / año",
+   "additional_location": "Seattle, Washington"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
-   "salary": "ok"
+   "salary": "ok",
+   "additional_location": "proposed"
   }
  },
  {
@@ -595,24 +625,27 @@
     }
    ],
    "salary": {
-    "min": 125300,
-    "max": 212900,
+    "min": 125300.0,
+    "max": 212900.0,
     "period": "year",
     "currency": "USD",
     "quote": "$125,300.00 - $212,900.00 per year"
-   }
+   },
+   "location": "Seattle, Washington"
   },
   "expected": {
    "job_type": "Full-time (year-round)",
    "location": "Seattle, WA",
    "experience": "3+ years",
-   "salary": "$125,300.00 – $212,900.00 / año"
+   "salary": "$125,300.00 – $212,900.00 / año",
+   "additional_location": "Seattle, Washington"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "edit",
-   "salary": "ok"
+   "salary": "ok",
+   "additional_location": "proposed"
   }
  },
  {
@@ -651,24 +684,27 @@
     }
    ],
    "salary": {
-    "min": 125300,
-    "max": 212900,
+    "min": 125300.0,
+    "max": 212900.0,
     "period": "year",
     "currency": "USD",
     "quote": "$125,300.00 - $212,900.00 per year"
-   }
+   },
+   "location": "Seattle, Washington"
   },
   "expected": {
    "job_type": "Full-time (year-round)",
    "location": "Seattle, WA",
    "experience": "5+ years",
-   "salary": "$125,300.00 – $212,900.00 / año"
+   "salary": "$125,300.00 – $212,900.00 / año",
+   "additional_location": "Seattle, Washington"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "edit",
-   "salary": "ok"
+   "salary": "ok",
+   "additional_location": "proposed"
   }
  },
  {
@@ -701,7 +737,7 @@
      "state_name": "Arizona",
      "country_code": "US",
      "country_name": "United States",
-     "lat": 33.4358,
+     "lat": 33.4353,
      "lng": -112.3578,
      "quote": "- Goodyear, Arizona"
     }
@@ -711,20 +747,23 @@
     "max": 26.44,
     "period": "hour",
     "currency": "USD",
-    "quote": "$23.32 - $26.44 per hour"
-   }
+    "quote": "**Monday - Thursday 2:45PM-1:30AM, $23.32 - $26.44 (Plus 7% Shift Differential)**"
+   },
+   "location": "Goodyear, Arizona"
   },
   "expected": {
    "job_type": "Full-time (year-round)",
    "location": "Goodyear, AZ",
    "experience": "1+ years",
-   "salary": "$23.32 – $26.44 / hora"
+   "salary": "$23.32 – $26.44 / hora",
+   "additional_location": "Goodyear, Arizona"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
-   "salary": "ok"
+   "salary": "ok",
+   "additional_location": "proposed"
   }
  },
  {
@@ -768,19 +807,22 @@
     "period": "hour",
     "currency": "USD",
     "quote": "$17.48 - $19.79 per hour"
-   }
+   },
+   "location": "Marina Del Rey, California"
   },
   "expected": {
    "job_type": "Part-time (year-round)",
    "location": "Marina del Rey, CA",
    "experience": "1+ years",
-   "salary": "$17.48 – $19.79 / hora"
+   "salary": "$17.48 – $19.79 / hora",
+   "additional_location": "Marina Del Rey, California"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
-   "salary": "ok"
+   "salary": "ok",
+   "additional_location": "proposed"
   }
  },
  {
@@ -824,19 +866,22 @@
     "period": "year",
     "currency": "USD",
     "quote": "$87,087.73 - $108,909.74 per year"
-   }
+   },
+   "location": "Spokane, Washington"
   },
   "expected": {
    "job_type": "Full-time (year-round)",
    "location": "Spokane, WA",
    "experience": "3+ years",
-   "salary": "$87,087.73 – $108,909.74 / año"
+   "salary": "$87,087.73 – $108,909.74 / año",
+   "additional_location": "Spokane, Washington"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
-   "salary": "ok"
+   "salary": "ok",
+   "additional_location": "proposed"
   }
  },
  {
@@ -869,9 +914,9 @@
      "state_name": "California",
      "country_code": "US",
      "country_name": "United States",
-     "lat": 37.9251,
-     "lng": -122.5227,
-     "quote": "- Corte Madera, California"
+     "lat": 37.9352,
+     "lng": -122.5201,
+     "quote": "Corte Madera, California"
     }
    ],
    "salary": {
@@ -880,19 +925,22 @@
     "period": "hour",
     "currency": "USD",
     "quote": "$19.46 - $22.05 per hour"
-   }
+   },
+   "location": "Corte Madera, California"
   },
   "expected": {
    "job_type": "Seasonal (part-time)",
    "location": "Corte Madera, CA",
    "experience": "1+ years",
-   "salary": "$19.46 – $22.05 / hora"
+   "salary": "$19.46 – $22.05 / hora",
+   "additional_location": "Corte Madera, California"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
-   "salary": "ok"
+   "salary": "ok",
+   "additional_location": "proposed"
   }
  },
  {
@@ -927,7 +975,7 @@
      "country_name": "United States",
      "lat": 36.0331,
      "lng": -86.7828,
-     "quote": "- Brentwood, Tennessee"
+     "quote": "Brentwood, Tennessee"
     }
    ],
    "salary": {
@@ -936,19 +984,22 @@
     "period": "hour",
     "currency": "USD",
     "quote": "$14.26 - $16.14 per hour"
-   }
+   },
+   "location": "Brentwood, Tennessee"
   },
   "expected": {
    "job_type": "Full-time (year-round)",
    "location": "Brentwood, TN",
    "experience": "1+ years",
-   "salary": "$14.26 – $16.14 / hora"
+   "salary": "$14.26 – $16.14 / hora",
+   "additional_location": "Brentwood, Tennessee"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
-   "salary": "ok"
+   "salary": "ok",
+   "additional_location": "proposed"
   }
  },
  {
@@ -983,7 +1034,7 @@
      "country_name": "United States",
      "lat": 37.0965,
      "lng": -113.5684,
-     "quote": "- St George, Utah"
+     "quote": "St George, Utah"
     }
    ],
    "salary": {
@@ -992,19 +1043,22 @@
     "period": "hour",
     "currency": "USD",
     "quote": "$20.90 - $26.09 per hour"
-   }
+   },
+   "location": "St George, Utah"
   },
   "expected": {
    "job_type": "Full-time (year-round)",
    "location": "St. George, UT",
    "experience": "1+ years",
-   "salary": "$20.90 – $26.09 / hora"
+   "salary": "$20.90 – $26.09 / hora",
+   "additional_location": "St George, Utah"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
-   "salary": "ok"
+   "salary": "ok",
+   "additional_location": "proposed"
   }
  },
  {
@@ -1039,7 +1093,7 @@
      "country_name": "United States",
      "lat": 45.4312,
      "lng": -122.7715,
-     "quote": "- Tigard, Oregon"
+     "quote": "Tigard, Oregon"
     }
    ],
    "salary": {
@@ -1048,19 +1102,22 @@
     "period": "hour",
     "currency": "USD",
     "quote": "$20.87 - $25.03 per hour"
-   }
+   },
+   "location": "Tigard, Oregon"
   },
   "expected": {
    "job_type": "Full-time (year-round)",
    "location": "Tigard, OR",
    "experience": "1+ years",
-   "salary": "$20.87 – $25.03 / hora"
+   "salary": "$20.87 – $25.03 / hora",
+   "additional_location": "Tigard, Oregon"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
-   "salary": "ok"
+   "salary": "ok",
+   "additional_location": "proposed"
   }
  },
  {
@@ -1095,7 +1152,7 @@
      "country_name": "United States",
      "lat": 47.6062,
      "lng": -122.3321,
-     "quote": "- Seattle, Washington"
+     "quote": "Seattle, Washington"
     }
    ],
    "salary": {
@@ -1104,19 +1161,22 @@
     "period": "year",
     "currency": "USD",
     "quote": "$98,300.00 - $157,400.00 per year"
-   }
+   },
+   "location": "Seattle, Washington"
   },
   "expected": {
    "job_type": "Full-time (year-round)",
    "location": "Seattle, WA",
    "experience": "5+ years",
-   "salary": "$98,300.00 – $157,400.00 / año"
+   "salary": "$98,300.00 – $157,400.00 / año",
+   "additional_location": "Seattle, Washington"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
-   "salary": "ok"
+   "salary": "ok",
+   "additional_location": "proposed"
   }
  },
  {
@@ -1160,19 +1220,22 @@
     "period": "hour",
     "currency": "USD",
     "quote": "$19.19 - $21.77 per hour"
-   }
+   },
+   "location": "Burbank, California"
   },
   "expected": {
    "job_type": "Seasonal (part-time)",
    "location": "Burbank, CA",
    "experience": "1+ years",
-   "salary": "$19.19 – $21.77 / hora"
+   "salary": "$19.19 – $21.77 / hora",
+   "additional_location": "Burbank, California"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
-   "salary": "ok"
+   "salary": "ok",
+   "additional_location": "proposed"
   }
  },
  {
@@ -1216,19 +1279,22 @@
     "period": "hour",
     "currency": "USD",
     "quote": "$14.26 - $16.14 per hour"
-   }
+   },
+   "location": "College Station, Texas"
   },
   "expected": {
    "job_type": "Seasonal (part-time)",
    "location": "College Station, TX",
    "experience": "1+ years",
-   "salary": "$14.26 – $16.14 / hora"
+   "salary": "$14.26 – $16.14 / hora",
+   "additional_location": "College Station, Texas"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
-   "salary": "ok"
+   "salary": "ok",
+   "additional_location": "proposed"
   }
  },
  {
@@ -1262,7 +1328,7 @@
      "country_code": "US",
      "country_name": "United States",
      "lat": 37.09653,
-     "lng": -113.56842,
+     "lng": -113.56841,
      "quote": "- St George, Utah"
     }
    ],
@@ -1272,19 +1338,22 @@
     "period": "hour",
     "currency": "USD",
     "quote": "$20.90 - $26.09 per hour"
-   }
+   },
+   "location": "St George, Utah"
   },
   "expected": {
    "job_type": "Full-time (year-round)",
    "location": "St. George, UT",
    "experience": "1+ years",
-   "salary": "$20.90 – $26.09 / hora"
+   "salary": "$20.90 – $26.09 / hora",
+   "additional_location": "St George, Utah"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
-   "salary": "ok"
+   "salary": "ok",
+   "additional_location": "proposed"
   }
  },
  {
@@ -1317,8 +1386,8 @@
      "state_name": "Massachusetts",
      "country_code": "US",
      "country_name": "United States",
-     "lat": 42.5246,
-     "lng": -71.0788,
+     "lat": 42.52509,
+     "lng": -71.07895,
      "quote": "- Reading, Massachusetts"
     }
    ],
@@ -1328,19 +1397,22 @@
     "period": "hour",
     "currency": "USD",
     "quote": "$18.40 - $20.83 per hour"
-   }
+   },
+   "location": "Reading, Massachusetts"
   },
   "expected": {
    "job_type": "Seasonal (part-time)",
    "location": "Reading, MA",
    "experience": "1+ years",
-   "salary": "$18.40 – $20.83 / hora"
+   "salary": "$18.40 – $20.83 / hora",
+   "additional_location": "Reading, Massachusetts"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
-   "salary": "ok"
+   "salary": "ok",
+   "additional_location": "proposed"
   }
  },
  {
@@ -1374,7 +1446,7 @@
      "country_code": "US",
      "country_name": "United States",
      "lat": 42.2796,
-     "lng": -71.4162,
+     "lng": -71.41617,
      "quote": "- Framingham, Massachusetts"
     }
    ],
@@ -1384,19 +1456,22 @@
     "period": "hour",
     "currency": "USD",
     "quote": "$18.40 - $20.83 per hour"
-   }
+   },
+   "location": "Framingham, Massachusetts"
   },
   "expected": {
    "job_type": "Seasonal (part-time)",
    "location": "Framingham, MA",
    "experience": "1+ years",
-   "salary": "$18.40 – $20.83 / hora"
+   "salary": "$18.40 – $20.83 / hora",
+   "additional_location": "Framingham, Massachusetts"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
-   "salary": "ok"
+   "salary": "ok",
+   "additional_location": "proposed"
   }
  },
  {
@@ -1429,8 +1504,8 @@
      "state_name": "Utah",
      "country_code": "US",
      "country_name": "United States",
-     "lat": 40.5765,
-     "lng": -111.8625,
+     "lat": 40.572963,
+     "lng": -111.862208,
      "quote": "- Sandy, Utah"
     }
    ],
@@ -1440,19 +1515,22 @@
     "period": "hour",
     "currency": "USD",
     "quote": "$18.31 - $21.96 per hour"
-   }
+   },
+   "location": "Sandy, Utah"
   },
   "expected": {
    "job_type": "Full-time (year-round)",
    "location": "Sandy, UT",
    "experience": "1+ years",
-   "salary": "$18.31 – $21.96 / hora"
+   "salary": "$18.31 – $21.96 / hora",
+   "additional_location": "Sandy, Utah"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
-   "salary": "ok"
+   "salary": "ok",
+   "additional_location": "proposed"
   }
  },
  {
@@ -1485,7 +1563,7 @@
      "state_name": "Minnesota",
      "country_code": "US",
      "country_name": "United States",
-     "lat": 45.0726,
+     "lat": 45.0725,
      "lng": -93.4558,
      "quote": "- Maple Grove, Minnesota"
     }
@@ -1496,19 +1574,22 @@
     "period": "hour",
     "currency": "USD",
     "quote": "$18.01 - $20.43 per hour"
-   }
+   },
+   "location": "Maple Grove, Minnesota"
   },
   "expected": {
    "job_type": "Full-time (year-round)",
    "location": "Maple Grove, MN",
    "experience": "1+ years",
-   "salary": "$18.01 – $20.43 / hora"
+   "salary": "$18.01 – $20.43 / hora",
+   "additional_location": "Maple Grove, Minnesota"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
-   "salary": "ok"
+   "salary": "ok",
+   "additional_location": "proposed"
   }
  },
  {
@@ -1541,8 +1622,8 @@
      "state_name": "Missouri",
      "country_code": "US",
      "country_name": "United States",
-     "lat": 38.6639,
-     "lng": -90.6166,
+     "lat": 38.6636,
+     "lng": -90.6299,
      "quote": "- Chesterfield, Missouri"
     }
    ],
@@ -1552,19 +1633,22 @@
     "period": "hour",
     "currency": "USD",
     "quote": "$15.32 - $17.36 per hour"
-   }
+   },
+   "location": "Chesterfield, Missouri"
   },
   "expected": {
    "job_type": "Seasonal (part-time)",
    "location": "Chesterfield, MO",
    "experience": "1+ years",
-   "salary": "$15.32 – $17.36 / hora"
+   "salary": "$15.32 – $17.36 / hora",
+   "additional_location": "Chesterfield, Missouri"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
-   "salary": "ok"
+   "salary": "ok",
+   "additional_location": "proposed"
   }
  },
  {
@@ -1597,8 +1681,8 @@
      "state_name": "Montana",
      "country_code": "US",
      "country_name": "United States",
-     "lat": 48.1953,
-     "lng": -114.3103,
+     "lat": 48.1956,
+     "lng": -114.312,
      "quote": "- Kalispell, Montana"
     }
    ],
@@ -1608,19 +1692,22 @@
     "period": "hour",
     "currency": "USD",
     "quote": "$19.31 - $21.96 per hour"
-   }
+   },
+   "location": "Kalispell, Montana"
   },
   "expected": {
    "job_type": "Full-time (year-round)",
    "location": "Kalispell, MT",
    "experience": "1+ years",
-   "salary": "$19.31 – $21.96 / hora"
+   "salary": "$19.31 – $21.96 / hora",
+   "additional_location": "Kalispell, Montana"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
-   "salary": "ok"
+   "salary": "ok",
+   "additional_location": "proposed"
   }
  },
  {
@@ -1653,8 +1740,8 @@
      "state_name": "Virginia",
      "country_code": "US",
      "country_name": "United States",
-     "lat": 38.8476,
-     "lng": -77.1338,
+     "lat": 38.8473,
+     "lng": -77.1343,
      "quote": "- Bailey's Crossroads, Virginia"
     }
    ],
@@ -1664,19 +1751,22 @@
     "period": "hour",
     "currency": "USD",
     "quote": "$18.40 - $20.83 per hour"
-   }
+   },
+   "location": "Bailey's Crossroads, Virginia"
   },
   "expected": {
    "job_type": "Seasonal (part-time)",
    "location": "Bailey's Crossroads, VA",
    "experience": "1+ years",
-   "salary": "$18.40 – $20.83 / hora"
+   "salary": "$18.40 – $20.83 / hora",
+   "additional_location": "Bailey's Crossroads, Virginia"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
-   "salary": "ok"
+   "salary": "ok",
+   "additional_location": "proposed"
   }
  },
  {
@@ -1709,9 +1799,9 @@
      "state_name": "Texas",
      "country_code": "US",
      "country_name": "United States",
-     "lat": 29.4241,
-     "lng": -98.4936,
-     "quote": "- San Antonio, Texas"
+     "lat": 29.42412,
+     "lng": -98.49363,
+     "quote": "San Antonio, Texas"
     }
    ],
    "salary": {
@@ -1720,19 +1810,22 @@
     "period": "hour",
     "currency": "USD",
     "quote": "$14.26 - $16.14 per hour"
-   }
+   },
+   "location": "San Antonio, Texas"
   },
   "expected": {
    "job_type": "Seasonal (part-time)",
    "location": "San Antonio, TX",
    "experience": "1+ years",
-   "salary": "$14.26 – $16.14 / hora"
+   "salary": "$14.26 – $16.14 / hora",
+   "additional_location": "San Antonio, Texas"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
-   "salary": "ok"
+   "salary": "ok",
+   "additional_location": "proposed"
   }
  },
  {
@@ -1765,9 +1858,9 @@
      "state_name": "Ohio",
      "country_code": "US",
      "country_name": "United States",
-     "lat": 41.4642,
-     "lng": -81.5095,
-     "quote": "- Beachwood, Ohio"
+     "lat": 41.46458,
+     "lng": -81.47951,
+     "quote": "Beachwood, Ohio"
     }
    ],
    "salary": {
@@ -1776,19 +1869,22 @@
     "period": "hour",
     "currency": "USD",
     "quote": "$25.24 - $31.58 per hour"
-   }
+   },
+   "location": "Beachwood, Ohio"
   },
   "expected": {
    "job_type": "Full-time (year-round)",
    "location": "Beachwood, OH",
    "experience": "3+ years",
-   "salary": "$25.24 – $31.58 / hora"
+   "salary": "$25.24 – $31.58 / hora",
+   "additional_location": "Beachwood, Ohio"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
-   "salary": "ok"
+   "salary": "ok",
+   "additional_location": "proposed"
   }
  },
  {
@@ -1821,9 +1917,9 @@
      "state_name": "Washington",
      "country_code": "US",
      "country_name": "United States",
-     "lat": 47.6101,
-     "lng": -122.2015,
-     "quote": "- Bellevue, Washington"
+     "lat": 47.61014,
+     "lng": -122.20152,
+     "quote": "Bellevue, Washington"
     }
    ],
    "salary": {
@@ -1832,19 +1928,22 @@
     "period": "hour",
     "currency": "USD",
     "quote": "$30.29 - $37.89 per hour"
-   }
+   },
+   "location": "Bellevue, Washington"
   },
   "expected": {
    "job_type": "Full-time (year-round)",
    "location": "Bellevue, WA",
    "experience": "3+ years",
-   "salary": "$30.29 – $37.89 / hora"
+   "salary": "$30.29 – $37.89 / hora",
+   "additional_location": "Bellevue, Washington"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
-   "salary": "ok"
+   "salary": "ok",
+   "additional_location": "proposed"
   }
  },
  {
@@ -1877,9 +1976,9 @@
      "state_name": "Maine",
      "country_code": "US",
      "country_name": "United States",
-     "lat": 43.6834,
-     "lng": -70.3669,
-     "quote": "- Westbrook, Maine"
+     "lat": 43.68449,
+     "lng": -70.36916,
+     "quote": "Westbrook, Maine"
     }
    ],
    "salary": {
@@ -1888,19 +1987,22 @@
     "period": "hour",
     "currency": "USD",
     "quote": "$25.24 - $31.58 per hour"
-   }
+   },
+   "location": "Westbrook, Maine"
   },
   "expected": {
    "job_type": "Full-time (year-round)",
    "location": "Westbrook, ME",
    "experience": "1+ years",
-   "salary": "$25.24 – $31.58 / hora"
+   "salary": "$25.24 – $31.58 / hora",
+   "additional_location": "Westbrook, Maine"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "edit",
-   "salary": "ok"
+   "salary": "ok",
+   "additional_location": "proposed"
   }
  },
  {
@@ -1933,9 +2035,9 @@
      "state_name": "New Hampshire",
      "country_code": "US",
      "country_name": "United States",
-     "lat": 44.057,
-     "lng": -71.121,
-     "quote": "- North Conway, New Hampshire"
+     "lat": 44.05374,
+     "lng": -71.11673,
+     "quote": "North Conway, New Hampshire"
     }
    ],
    "salary": {
@@ -1944,19 +2046,22 @@
     "period": "year",
     "currency": "USD",
     "quote": "$81,034.10 - $101,287.06 per year"
-   }
+   },
+   "location": "North Conway, New Hampshire"
   },
   "expected": {
    "job_type": "Full-time (year-round)",
    "location": "North Conway, NH",
    "experience": "3+ years",
-   "salary": "$81,034.10 – $101,287.06 / año"
+   "salary": "$81,034.10 – $101,287.06 / año",
+   "additional_location": "North Conway, New Hampshire"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
-   "salary": "ok"
+   "salary": "ok",
+   "additional_location": "proposed"
   }
  },
  {
@@ -1989,30 +2094,33 @@
      "state_name": "Colorado",
      "country_code": "US",
      "country_name": "United States",
-     "lat": 40.014986,
-     "lng": -105.270546,
-     "quote": "Boulder, Colorado"
+     "lat": 40.01499,
+     "lng": -105.27055,
+     "quote": "- Boulder, Colorado"
     }
    ],
    "salary": {
     "min": 28.77,
-    "max": 36.0,
+    "max": 36,
     "period": "hour",
     "currency": "USD",
     "quote": "$28.77 - $36.00 per hour"
-   }
+   },
+   "location": "Boulder, Colorado"
   },
   "expected": {
    "job_type": "Full-time (year-round)",
    "location": "Boulder, CO",
    "experience": "3+ years",
-   "salary": "$28.77 – $36.00 / hora"
+   "salary": "$28.77 – $36.00 / hora",
+   "additional_location": "Boulder, Colorado"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
-   "salary": "ok"
+   "salary": "ok",
+   "additional_location": "proposed"
   }
  },
  {
@@ -2045,9 +2153,9 @@
      "state_name": "Colorado",
      "country_code": "US",
      "country_name": "United States",
-     "lat": 39.6269,
+     "lat": 39.6272,
      "lng": -106.0433,
-     "quote": "Dillon, Colorado"
+     "quote": "- Dillon, Colorado"
     }
    ],
    "salary": {
@@ -2056,19 +2164,22 @@
     "period": "hour",
     "currency": "USD",
     "quote": "$19.40 - $20.83 per hour"
-   }
+   },
+   "location": "Dillon, Colorado"
   },
   "expected": {
    "job_type": "Full-time (year-round)",
    "location": "Dillon, CO",
    "experience": "1+ years",
-   "salary": "$19.40 – $20.83 / hora"
+   "salary": "$19.40 – $20.83 / hora",
+   "additional_location": "Dillon, Colorado"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
-   "salary": "ok"
+   "salary": "ok",
+   "additional_location": "proposed"
   }
  },
  {
@@ -2096,7 +2207,7 @@
     "time left to apply": "End Date: November 4, 2026 (6 days left to apply)",
     "job requisition id": "JOB-REQ-11903"
    },
-   "employment_type": "seasonal",
+   "employment_type": "seasonal-part-time",
    "remote_status": "onsite",
    "is_outdoor_industry": true,
    "is_remote_considered": false,
@@ -2118,19 +2229,22 @@
     "period": "hour",
     "currency": "CAD",
     "quote": "$20.40-$22.40 CAD per hour"
-   }
+   },
+   "location": "Kelowna, B.C. Canada Store"
   },
   "expected": {
    "job_type": "Seasonal (part-time)",
    "location": "Kelowna, BC, CA",
    "experience": "1+ years",
-   "salary": "$20.40 – $22.40 / hora"
+   "salary": "$20.40 – $22.40 / hora",
+   "additional_location": "Kelowna, B.C. Canada Store"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
-   "salary": "ok"
+   "salary": "ok",
+   "additional_location": "proposed"
   }
  },
  {
@@ -2158,7 +2272,7 @@
     "time left to apply": "End Date: October 31, 2026 (2 days left to apply)",
     "job requisition id": "JOB-REQ-11899"
    },
-   "employment_type": "seasonal",
+   "employment_type": "seasonal-part-time",
    "remote_status": "onsite",
    "is_outdoor_industry": true,
    "is_remote_considered": false,
@@ -2169,8 +2283,8 @@
      "state_name": "Illinois",
      "country_code": "US",
      "country_name": "United States",
-     "lat": 41.8917,
-     "lng": -87.6245,
+     "lat": 41.8781,
+     "lng": -87.6298,
      "quote": "Chicago Mag Mile, IL Store"
     }
    ],
@@ -2180,19 +2294,22 @@
     "period": "hour",
     "currency": "USD",
     "quote": "$20.75-$22.75 USD per hour"
-   }
+   },
+   "location": "Chicago Mag Mile, IL Store"
   },
   "expected": {
    "job_type": "Seasonal (part-time)",
    "location": "Chicago, IL",
    "experience": "1+ years",
-   "salary": "$20.75 – $22.75 / hora"
+   "salary": "$20.75 – $22.75 / hora",
+   "additional_location": "Chicago Mag Mile, IL Store"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
-   "salary": "ok"
+   "salary": "ok",
+   "additional_location": "proposed"
   }
  },
  {
@@ -2241,19 +2358,22 @@
     "period": "year",
     "currency": "USD",
     "quote": "Target Hiring Range: $102,200-$109,900 USD Annual"
-   }
+   },
+   "location": "Ventura, CA (Hybrid)"
   },
   "expected": {
    "job_type": "Full-time (year-round)",
    "location": "Ventura, CA",
    "experience": "3+ years",
-   "salary": "$102,200.00 – $109,900.00 / año"
+   "salary": "$102,200.00 – $109,900.00 / año",
+   "additional_location": "Ventura, CA (Hybrid)"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
-   "salary": "ok"
+   "salary": "ok",
+   "additional_location": "proposed"
   }
  },
  {
@@ -2291,9 +2411,9 @@
      "state_name": "California",
      "country_code": "US",
      "country_name": "United States",
-     "lat": 34.274647,
-     "lng": -119.229021,
-     "quote": "Location: Ventura, CA (Hybrid)"
+     "lat": 34.27465,
+     "lng": -119.22903,
+     "quote": "Ventura, CA (Hybrid)"
     }
    ],
    "salary": {
@@ -2301,20 +2421,23 @@
     "max": 111500,
     "period": "year",
     "currency": "USD",
-    "quote": "**Hiring range**: $99,500 - $111,500 USD Annual At Patagonia, pay ranges are assigned to a job based on the location specific market median of similar jobs, according to 3rd party salary benchmark surveys. Individual pay within that range can vary for several reasons including skills/capabilities, experience, and available budget."
-   }
+    "quote": "Hiring range: $99,500 - $111,500 USD Annual At Patagonia, pay ranges are assigned to a job based on the location specific market median of similar jobs, according to 3rd party salary benchmark surveys."
+   },
+   "location": "Ventura, CA (Hybrid)"
   },
   "expected": {
    "job_type": "Full-time (year-round)",
    "location": "Ventura, CA",
    "experience": "3+ years",
-   "salary": "$99,500.00 – $111,500.00 / año"
+   "salary": "$99,500.00 – $111,500.00 / año",
+   "additional_location": "Ventura, CA (Hybrid)"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
-   "salary": "ok"
+   "salary": "ok",
+   "additional_location": "proposed"
   }
  },
  {
@@ -2342,7 +2465,7 @@
     "time left to apply": "End Date: October 31, 2026 (2 days left to apply)",
     "job requisition id": "JOB-REQ-11888"
    },
-   "employment_type": "seasonal",
+   "employment_type": "seasonal-part-time",
    "remote_status": "onsite",
    "is_outdoor_industry": true,
    "is_remote_considered": false,
@@ -2353,9 +2476,9 @@
      "state_name": "California",
      "country_code": "US",
      "country_name": "United States",
-     "lat": 34.274647,
-     "lng": -119.229021,
-     "quote": "Location: Fletcher Chouinard Designs, Ventura CA Store"
+     "lat": 34.27465,
+     "lng": -119.22903,
+     "quote": "Fletcher Chouinard Designs, Ventura CA Store"
     }
    ],
    "salary": {
@@ -2363,20 +2486,23 @@
     "max": 27.9,
     "period": "hour",
     "currency": "USD",
-    "quote": "**Pay Range:** $25.90-$27.90 per hour"
-   }
+    "quote": "Pay Range: $25.90-$27.90 per hour"
+   },
+   "location": "Fletcher Chouinard Designs, Ventura CA Store"
   },
   "expected": {
    "job_type": "Seasonal (part-time)",
    "location": "Ventura, CA",
    "experience": "1+ years",
-   "salary": "$25.90 – $27.90 / hora"
+   "salary": "$25.90 – $27.90 / hora",
+   "additional_location": "Fletcher Chouinard Designs, Ventura CA Store"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
-   "salary": "ok"
+   "salary": "ok",
+   "additional_location": "proposed"
   }
  },
  {
@@ -2414,9 +2540,9 @@
      "state_name": "California",
      "country_code": "US",
      "country_name": "United States",
-     "lat": 34.274647,
-     "lng": -119.229021,
-     "quote": "Location: Ventura, CA (Hybrid)"
+     "lat": 34.27465,
+     "lng": -119.22903,
+     "quote": "Ventura, CA (Hybrid)"
     }
    ],
    "salary": {
@@ -2425,19 +2551,22 @@
     "period": "year",
     "currency": "USD",
     "quote": "Hiring Range: $114,900 - $128,800 USD Annual"
-   }
+   },
+   "location": "Ventura, CA (Hybrid)"
   },
   "expected": {
    "job_type": "Full-time (year-round)",
    "location": "Ventura, CA",
    "experience": "5+ years",
-   "salary": "$114,900.00 – $128,800.00 / año"
+   "salary": "$114,900.00 – $128,800.00 / año",
+   "additional_location": "Ventura, CA (Hybrid)"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
-   "salary": "ok"
+   "salary": "ok",
+   "additional_location": "proposed"
   }
  },
  {
@@ -2475,9 +2604,9 @@
      "state_name": "Nevada",
      "country_code": "US",
      "country_name": "United States",
-     "lat": 39.529631,
-     "lng": -119.813803,
-     "quote": "Location: Reno, NV or Verdi, NV, On-site"
+     "lat": 39.52963,
+     "lng": -119.8138,
+     "quote": "Reno, NV"
     },
     {
      "city": "Verdi",
@@ -2485,9 +2614,9 @@
      "state_name": "Nevada",
      "country_code": "US",
      "country_name": "United States",
-     "lat": 39.573,
-     "lng": -119.993,
-     "quote": "Location: Reno, NV or Verdi, NV, On-site"
+     "lat": 39.604,
+     "lng": -119.997,
+     "quote": "Verdi, NV"
     }
    ],
    "salary": {
@@ -2495,20 +2624,23 @@
     "max": 22.05,
     "period": "hour",
     "currency": "USD",
-    "quote": "Hiring Rate: $22.05 (day) or $24.05 (swing)"
-   }
+    "quote": "Compensation: Hiring Rate: $22.05 (day) or $24.05 (swing)"
+   },
+   "location": "Reno, NV or Verdi, NV, On-site"
   },
   "expected": {
    "job_type": "Seasonal (full-time)",
    "location": "Reno, NV + Verdi, NV",
    "experience": "1+ years",
-   "salary": "$22.05 – $24.05 / hora"
+   "salary": "$22.05 – $24.05 / hora",
+   "additional_location": "Reno, NV or Verdi, NV, On-site"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
-   "salary": "ok"
+   "salary": "ok",
+   "additional_location": "proposed"
   }
  },
  {
@@ -2546,9 +2678,9 @@
      "state_name": "Nevada",
      "country_code": "US",
      "country_name": "United States",
-     "lat": 39.529631,
-     "lng": -119.813803,
-     "quote": "Location: Reno, Nevada"
+     "lat": 39.52963,
+     "lng": -119.8138,
+     "quote": "Reno, Nevada"
     }
    ],
    "salary": {
@@ -2557,19 +2689,22 @@
     "period": "hour",
     "currency": "USD",
     "quote": "Compensation: $24.50"
-   }
+   },
+   "location": "Reno, Nevada"
   },
   "expected": {
    "job_type": "Full-time (year-round)",
    "location": "Reno, NV",
    "experience": "1+ years",
-   "salary": "$24.50 / hora"
+   "salary": "$24.50 / hora",
+   "additional_location": "Reno, Nevada"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
-   "salary": "ok"
+   "salary": "ok",
+   "additional_location": "proposed"
   }
  },
  {
@@ -2609,28 +2744,31 @@
      "country_name": "United States",
      "lat": 39.5296,
      "lng": -119.8138,
-     "quote": "Reno, NV"
+     "quote": "Location:Reno, NV"
     }
    ],
    "salary": {
-    "min": 26,
-    "max": 26,
+    "min": 26.0,
+    "max": 26.0,
     "period": "hour",
     "currency": "USD",
     "quote": "$26.00 Hourly"
-   }
+   },
+   "location": "Reno, NV"
   },
   "expected": {
    "job_type": "Part-time (year-round)",
    "location": "Reno, NV",
    "experience": "1+ years",
-   "salary": "$26.00 / hora"
+   "salary": "$26.00 / hora",
+   "additional_location": "Reno, NV"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
-   "salary": "ok"
+   "salary": "ok",
+   "additional_location": "proposed"
   }
  },
  {
@@ -2679,19 +2817,22 @@
     "period": "year",
     "currency": "USD",
     "quote": "Reno Hiring Range — $140,960 - $165,500 USD Annual"
-   }
+   },
+   "location": "Reno, NV"
   },
   "expected": {
    "job_type": "Full-time (year-round)",
    "location": "Reno, NV",
    "experience": "5+ years",
-   "salary": "$140,960.00 – $165,500.00 / año"
+   "salary": "$140,960.00 – $165,500.00 / año",
+   "additional_location": "Reno, NV"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "edit",
-   "salary": "ok"
+   "salary": "ok",
+   "additional_location": "proposed"
   }
  },
  {
@@ -2740,19 +2881,22 @@
     "period": "year",
     "currency": "USD",
     "quote": "Hiring range: $125,000 - $135,000 USD Annual"
-   }
+   },
+   "location": "Ventura, CA"
   },
   "expected": {
    "job_type": "Full-time (year-round)",
    "location": "Ventura, CA",
    "experience": "5+ years",
-   "salary": "$125,000.00 – $135,000.00 / año"
+   "salary": "$125,000.00 – $135,000.00 / año",
+   "additional_location": "Ventura, CA"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
-   "salary": "ok"
+   "salary": "ok",
+   "additional_location": "proposed"
   }
  },
  {
@@ -2801,19 +2945,22 @@
     "period": "year",
     "currency": "USD",
     "quote": "$66,000 to $74,000 USD Annual"
-   }
+   },
+   "location": "Reno, NV"
   },
   "expected": {
    "job_type": "Full-time (year-round)",
    "location": "Reno, NV",
    "experience": "1+ years",
-   "salary": "$66,000.00 – $74,000.00 / año"
+   "salary": "$66,000.00 – $74,000.00 / año",
+   "additional_location": "Reno, NV"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
-   "salary": "ok"
+   "salary": "ok",
+   "additional_location": "proposed"
   }
  },
  {
@@ -2861,20 +3008,23 @@
     "max": 115000,
     "period": "year",
     "currency": "USD",
-    "quote": "Hiring Range: $110,000-$115,000 USD Annual"
-   }
+    "quote": "$110,000-$115,000 USD Annual"
+   },
+   "location": "Ventura, CA"
   },
   "expected": {
    "job_type": "Full-time (year-round)",
    "location": "Ventura, CA",
    "experience": "5+ years",
-   "salary": "$110,000.00 – $115,000.00 / año"
+   "salary": "$110,000.00 – $115,000.00 / año",
+   "additional_location": "Ventura, CA"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
-   "salary": "ok"
+   "salary": "ok",
+   "additional_location": "proposed"
   }
  },
  {
@@ -2912,8 +3062,8 @@
      "state_name": "California",
      "country_code": "US",
      "country_name": "United States",
-     "lat": 34.274648,
-     "lng": -119.229028,
+     "lat": 34.2746,
+     "lng": -119.229,
      "quote": "Ventura, CA (Hybrid)"
     }
    ],
@@ -2923,19 +3073,22 @@
     "period": "year",
     "currency": "USD",
     "quote": "Hiring Range: $118,800 - $135,000 USD Annual"
-   }
+   },
+   "location": "Ventura, CA (Hybrid)"
   },
   "expected": {
    "job_type": "Full-time (year-round)",
    "location": "Ventura, CA",
    "experience": "5+ years",
-   "salary": "$118,800.00 – $135,000.00 / año"
+   "salary": "$118,800.00 – $135,000.00 / año",
+   "additional_location": "Ventura, CA (Hybrid)"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
-   "salary": "ok"
+   "salary": "ok",
+   "additional_location": "proposed"
   }
  },
  {
@@ -2973,8 +3126,8 @@
      "state_name": "California",
      "country_code": "US",
      "country_name": "United States",
-     "lat": 34.274648,
-     "lng": -119.229028,
+     "lat": 34.2746,
+     "lng": -119.229,
      "quote": "Ventura, CA (Hybrid)"
     }
    ],
@@ -2984,19 +3137,22 @@
     "period": "year",
     "currency": "USD",
     "quote": "Hiring Range: $102,000 - $111,000 USD Annual"
-   }
+   },
+   "location": "Ventura, CA (Hybrid)"
   },
   "expected": {
    "job_type": "Full-time (year-round)",
    "location": "Ventura, CA",
    "experience": "3+ years",
-   "salary": "$102,000.00 – $111,000.00 / año"
+   "salary": "$102,000.00 – $111,000.00 / año",
+   "additional_location": "Ventura, CA (Hybrid)"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
-   "salary": "ok"
+   "salary": "ok",
+   "additional_location": "proposed"
   }
  },
  {
@@ -3034,8 +3190,8 @@
      "state_name": "California",
      "country_code": "US",
      "country_name": "United States",
-     "lat": 34.274648,
-     "lng": -119.229028,
+     "lat": 34.2746,
+     "lng": -119.229,
      "quote": "Ventura, CA - Hybrid"
     }
    ],
@@ -3044,20 +3200,23 @@
     "max": 165000,
     "period": "year",
     "currency": "USD",
-    "quote": "$148,500-165,000 USD Annual"
-   }
+    "quote": "Hiring range: $148,500-165,000 USD Annual"
+   },
+   "location": "Ventura, CA - Hybrid"
   },
   "expected": {
    "job_type": "Full-time (year-round)",
    "location": "Ventura, CA",
    "experience": "10+ years",
-   "salary": "$148,500.00 – $165,000.00 / año"
+   "salary": "$148,500.00 – $165,000.00 / año",
+   "additional_location": "Ventura, CA - Hybrid"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
-   "salary": "ok"
+   "salary": "ok",
+   "additional_location": "proposed"
   }
  },
  {
@@ -3095,8 +3254,8 @@
      "state_name": "California",
      "country_code": "US",
      "country_name": "United States",
-     "lat": 34.274648,
-     "lng": -119.229028,
+     "lat": 34.2746,
+     "lng": -119.229,
      "quote": "Ventura, CA(Hybrid)"
     }
    ],
@@ -3106,19 +3265,22 @@
     "period": "year",
     "currency": "USD",
     "quote": "Hiring range:$150,000 - $160,000 USD Annual"
-   }
+   },
+   "location": "Ventura, CA(Hybrid)"
   },
   "expected": {
    "job_type": "Full-time (year-round)",
    "location": "Ventura, CA",
    "experience": "1+ years",
-   "salary": "$150,000.00 – $160,000.00 / año"
+   "salary": "$150,000.00 – $160,000.00 / año",
+   "additional_location": "Ventura, CA(Hybrid)"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "edit",
-   "salary": "ok"
+   "salary": "ok",
+   "additional_location": "proposed"
   }
  },
  {
@@ -3156,8 +3318,8 @@
      "state_name": "California",
      "country_code": "US",
      "country_name": "United States",
-     "lat": 34.274648,
-     "lng": -119.229028,
+     "lat": 34.2746,
+     "lng": -119.229,
      "quote": "Ventura, CA"
     },
     {
@@ -3166,9 +3328,9 @@
      "state_name": "Nevada",
      "country_code": "US",
      "country_name": "United States",
-     "lat": 39.529633,
-     "lng": -119.813803,
-     "quote": "Reno, NV"
+     "lat": 39.5296,
+     "lng": -119.8138,
+     "quote": "Reno, NV (Hybrid)"
     }
    ],
    "salary": {
@@ -3177,19 +3339,22 @@
     "period": "year",
     "currency": "USD",
     "quote": "Hiring Range: $155,000 - $175,000USDAnnual"
-   }
+   },
+   "location": "Ventura, CA or Reno, NV (Hybrid)"
   },
   "expected": {
    "job_type": "Full-time (year-round)",
    "location": "Ventura, CA + Reno, NV",
    "experience": "5+ years",
-   "salary": "$155,000.00 – $175,000.00 / año"
+   "salary": "$155,000.00 – $175,000.00 / año",
+   "additional_location": "Ventura, CA or Reno, NV (Hybrid)"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
-   "salary": "ok"
+   "salary": "ok",
+   "additional_location": "proposed"
   }
  },
  {
@@ -3227,8 +3392,8 @@
      "state_name": "California",
      "country_code": "US",
      "country_name": "United States",
-     "lat": 34.2746,
-     "lng": -119.229,
+     "lat": 34.2805,
+     "lng": -119.2931,
      "quote": "Location: Ventura, CA"
     }
    ],
@@ -3237,20 +3402,23 @@
     "max": 26.9,
     "period": "hour",
     "currency": "USD",
-    "quote": "$25.90 - $26.90 USD per hour"
-   }
+    "quote": "Compensation Range: $25.90 - $26.90 USD per hour"
+   },
+   "location": "Ventura, CA"
   },
   "expected": {
    "job_type": "Seasonal (part-time)",
    "location": "Ventura, CA",
    "experience": "1+ years",
-   "salary": "$25.90 – $26.90 / hora"
+   "salary": "$25.90 – $26.90 / hora",
+   "additional_location": "Ventura, CA"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
-   "salary": "ok"
+   "salary": "ok",
+   "additional_location": "proposed"
   }
  },
  {
@@ -3300,19 +3468,22 @@
     "period": "hour",
     "currency": "USD",
     "quote": "Job Compensation: $20.40/hour"
-   }
+   },
+   "location": "West Valley City, UT"
   },
   "expected": {
    "job_type": "Full-time (year-round)",
    "location": "West Valley City, UT",
    "experience": "1+ years",
-   "salary": "$20.40 / hora"
+   "salary": "$20.40 / hora",
+   "additional_location": "West Valley City, UT"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
-   "salary": "ok"
+   "salary": "ok",
+   "additional_location": "proposed"
   }
  },
  {
@@ -3362,19 +3533,22 @@
     "period": "year",
     "currency": "USD",
     "quote": "Job Compensation: $90-100k plus annual bonus potential"
-   }
+   },
+   "location": "Salt Lake City, UT"
   },
   "expected": {
    "job_type": "Full-time (year-round)",
    "location": "Salt Lake City, UT",
    "experience": "5+ years",
-   "salary": "$90,000.00 – $100,000.00 / año"
+   "salary": "$90,000.00 – $100,000.00 / año",
+   "additional_location": "Salt Lake City, UT"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
-   "salary": "ok"
+   "salary": "ok",
+   "additional_location": "proposed"
   }
  },
  {
@@ -3424,19 +3598,22 @@
     "period": "hour",
     "currency": "USD",
     "quote": "Job Compensation: $27.00/hr plus bonus potential"
-   }
+   },
+   "location": "Jackson, WY"
   },
   "expected": {
    "job_type": "Full-time (year-round)",
    "location": "Jackson, WY",
    "experience": "1+ years",
-   "salary": "$27.00 / hora"
+   "salary": "$27.00 / hora",
+   "additional_location": "Jackson, WY"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
-   "salary": "ok"
+   "salary": "ok",
+   "additional_location": "proposed"
   }
  },
  {
@@ -3486,19 +3663,22 @@
     "period": "hour",
     "currency": "USD",
     "quote": "Job Compensation: $21.00/hr plus bonus potential"
-   }
+   },
+   "location": "San Francisco, CA"
   },
   "expected": {
    "job_type": "Part-time (year-round)",
    "location": "San Francisco, CA",
    "experience": "Entry-level",
-   "salary": "$21.00 / hora"
+   "salary": "$21.00 / hora",
+   "additional_location": "San Francisco, CA"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
-   "salary": "ok"
+   "salary": "ok",
+   "additional_location": "proposed"
   }
  },
  {
@@ -3537,30 +3717,33 @@
      "state_name": "Washington",
      "country_code": "US",
      "country_name": "United States",
-     "lat": 47.4739,
-     "lng": -122.2601,
+     "lat": 47.470378,
+     "lng": -122.257,
      "quote": "Tukwila, WA"
     }
    ],
    "salary": {
-    "min": 22.0,
-    "max": 22.0,
+    "min": 22,
+    "max": 22,
     "period": "hour",
     "currency": "USD",
     "quote": "Job Compensation: $22.00/hr plus bonus potential"
-   }
+   },
+   "location": "Tukwila, WA"
   },
   "expected": {
    "job_type": "Seasonal (part-time)",
    "location": "Tukwila, WA",
    "experience": "Entry-level",
-   "salary": "$22.00 / hora"
+   "salary": "$22.00 / hora",
+   "additional_location": "Tukwila, WA"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
-   "salary": "ok"
+   "salary": "ok",
+   "additional_location": "proposed"
   }
  },
  {
@@ -3599,30 +3782,33 @@
      "state_name": "New Hampshire",
      "country_code": "US",
      "country_name": "United States",
-     "lat": 44.0526,
-     "lng": -71.121,
+     "lat": 44.0532,
+     "lng": -71.1188,
      "quote": "North Conway, NH"
     }
    ],
    "salary": {
-    "min": 19.0,
-    "max": 19.0,
+    "min": 19,
+    "max": 19,
     "period": "hour",
     "currency": "USD",
     "quote": "Job Compensation: $19.00/hr plus bonus potential"
-   }
+   },
+   "location": "North Conway, NH"
   },
   "expected": {
    "job_type": "Seasonal (part-time)",
    "location": "North Conway, NH",
    "experience": "Entry-level",
-   "salary": "$19.00 / hora"
+   "salary": "$19.00 / hora",
+   "additional_location": "North Conway, NH"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
-   "salary": "ok"
+   "salary": "ok",
+   "additional_location": "proposed"
   }
  },
  {
@@ -3667,24 +3853,27 @@
     }
    ],
    "salary": {
-    "min": 20.0,
-    "max": 20.0,
+    "min": 20,
+    "max": 20,
     "period": "hour",
     "currency": "USD",
     "quote": "Job Compensation: $20.00/hr plus bonus potential"
-   }
+   },
+   "location": "Castle Rock, CO"
   },
   "expected": {
    "job_type": "Seasonal (part-time)",
    "location": "Castle Rock, CO",
    "experience": "Entry-level",
-   "salary": "$20.00 / hora"
+   "salary": "$20.00 / hora",
+   "additional_location": "Castle Rock, CO"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
-   "salary": "ok"
+   "salary": "ok",
+   "additional_location": "proposed"
   }
  },
  {
@@ -3729,24 +3918,27 @@
     }
    ],
    "salary": {
-    "min": 23.0,
-    "max": 23.0,
+    "min": 23,
+    "max": 23,
     "period": "hour",
     "currency": "USD",
     "quote": "Job Compensation: $23.00/hr plus bonus potential"
-   }
+   },
+   "location": "Jackson, WY"
   },
   "expected": {
    "job_type": "Part-time (year-round)",
    "location": "Jackson, WY",
    "experience": "Entry-level",
-   "salary": "$23.00 / hora"
+   "salary": "$23.00 / hora",
+   "additional_location": "Jackson, WY"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
-   "salary": "ok"
+   "salary": "ok",
+   "additional_location": "proposed"
   }
  },
  {
@@ -3790,19 +3982,22 @@
     "period": "year",
     "currency": "USD",
     "quote": "Job Compensation: $65-70k annually plus bonus potential"
-   }
+   },
+   "location": "Bend, OR"
   },
   "expected": {
    "job_type": "Full-time (year-round)",
    "location": "Bend, OR",
    "experience": "1+ years",
-   "salary": "$65,000.00 – $70,000.00 / año"
+   "salary": "$65,000.00 – $70,000.00 / año",
+   "additional_location": "Bend, OR"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
-   "salary": "ok"
+   "salary": "ok",
+   "additional_location": "proposed"
   }
  },
  {
@@ -3852,19 +4047,22 @@
     "period": "year",
     "currency": "USD",
     "quote": "Job Compensation: $65-70k plus bonus potential"
-   }
+   },
+   "location": "Boise, ID"
   },
   "expected": {
    "job_type": "Full-time (year-round)",
    "location": "Boise, ID",
    "experience": "1+ years",
-   "salary": "$65,000.00 – $70,000.00 / año"
+   "salary": "$65,000.00 – $70,000.00 / año",
+   "additional_location": "Boise, ID"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
-   "salary": "ok"
+   "salary": "ok",
+   "additional_location": "proposed"
   }
  },
  {
@@ -3903,7 +4101,7 @@
      "state_name": "Oregon",
      "country_code": "US",
      "country_name": "United States",
-     "lat": 45.4312,
+     "lat": 45.4323,
      "lng": -122.7713,
      "quote": "Tigard, OR"
     }
@@ -3914,19 +4112,22 @@
     "period": "hour",
     "currency": "USD",
     "quote": "Job Compensation: $20.50/hr plus bonus potential"
-   }
+   },
+   "location": "Tigard, OR"
   },
   "expected": {
    "job_type": "Part-time (year-round)",
    "location": "Tigard, OR",
    "experience": "1+ years",
-   "salary": "$20.50 / hora"
+   "salary": "$20.50 / hora",
+   "additional_location": "Tigard, OR"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
-   "salary": "ok"
+   "salary": "ok",
+   "additional_location": "proposed"
   }
  },
  {
@@ -3974,20 +4175,23 @@
     "max": 73080,
     "period": "year",
     "currency": "EUR",
-    "quote": "Hiring Range: €58,464.00 EUR - €73,080.00 EUR\nannually"
-   }
+    "quote": "Hiring Range: €58,464.00 EUR - €73,080.00 EUR"
+   },
+   "location": "Antwerp, Belgium"
   },
   "expected": {
    "job_type": "Full-time (year-round)",
    "location": "Antwerp, VAN, BE",
    "experience": "5+ years",
-   "salary": "$58,464.00 – $73,080.00 / año"
+   "salary": "$58,464.00 – $73,080.00 / año",
+   "additional_location": "Antwerp, Belgium"
   },
   "status": {
    "job_type": "ok",
    "location": "ok",
    "experience": "ok",
-   "salary": "target"
+   "salary": "target",
+   "additional_location": "proposed"
   }
  }
 ]
