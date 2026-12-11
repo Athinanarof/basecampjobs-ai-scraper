@@ -203,12 +203,13 @@ Runs all steps end-to-end except push: ATS fetch → Firecrawl scrape → dedup 
 
 Two checks, both offline (no API keys, no credits), plus one script to refresh the AI's saved answers:
 
-**Unit tests**: rules for each field, one case at a time.
+**Unit tests**: rules for each field, one case at a time, plus the whole nightly run.
 ```powershell
 .venv\Scripts\python.exe -m unittest discover tests
 ```
+`tests/test_pipeline.py` runs the real `function_app._run()` with Firecrawl, the AI, Azure Storage and Basecamp replaced by the fakes in `tests/fake_services.py`. Tests marked `expectedFailure` are known problems: once one is fixed, the suite fails until its mark is removed.
 
-**Golden set (eval)**: 68 real job postings, saved with the correct answer for job type, location, experience and pay, checked by a person. It answers one question: *did my change break a posting that used to come out right?*
+**Golden set (eval)**: 68 real job postings, saved with the correct answer for job type, remote status, location, additional location, experience and pay, checked by a person. It answers one question: *did my change break a posting that used to come out right?*
 
 Each posting in `tests/golden/golden_set.json` stores:
 1. **The page text**, saved when it was added (`input`). The site is never visited again.
@@ -288,6 +289,7 @@ basecampjobs-ai-scraper/
 │   └── writer.py            # Azure Table Storage job writer
 ├── tests/
 │   ├── test_*.py            # Unit tests
+│   ├── fake_services.py     # Fakes of every external service, for test_pipeline.py
 │   └── golden/              # Golden set eval (golden_set.json, run_eval.py, record_ai.py, build_golden_set.py)
 └── .github/
     └── workflows/
